@@ -1,1138 +1,9 @@
 {
- "generado": "2026-11-28T06:52:43+00:00",
+ "generado": "2026-11-29T06:47:46+00:00",
  "ventana_dias": 180,
- "total_nuevas": 13,
+ "total_nuevas": 0,
  "total_historico": 440,
- "nuevas": [
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963220",
-   "fuente": "agregadas",
-   "expediente": "A/SUM-041805/2026",
-   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/adquisicion-licencias-programa-software-adobe-o-equivalentes",
-   "updated": "2026-11-28T00:26:07.643+01:00",
-   "titulo": "Adquisición de Licencias del programa de software Adobe o equivalentes",
-   "objeto": "La adquisición de 9 licencias del programa de software Adobe Creative Cloud Pro o equivalentes y 1 licencia de Adobe Stock o equivalentes, para su uso por las unidades que integran el Organismo Autónomo Boletín Oficial de la Comunidad de Madrid. Asimismo, se incluye tanto el soporte técnico como el software de las actualizaciones a las nuevas versiones.",
-   "estado": "EV",
-   "organo": "Organismo Autónomo Mercantil Boletín Oficial de la Comunidad de Madrid",
-   "organo_nif": "",
-   "organo_dir3": "",
-   "organo_id_plataforma": "A13037564",
-   "organo_tipo": "",
-   "organo_actividad": "",
-   "organo_ciudad": "",
-   "organo_cp": "",
-   "organo_perfil_url": "https://contratos-publicos.comunidad.madrid/perfil-contratante/publicidad-contrataciones",
-   "jerarquia": "Consejería de Presidencia, Justicia y Administración Local",
-   "plataforma_agregada": "Comunidad de Madrid",
-   "plataforma_agregada_id": "121",
-   "valor_estimado": 32432.7,
-   "presupuesto_sin_iva": 32432.7,
-   "presupuesto_con_iva": null,
-   "tipo_contrato": "1",
-   "subtipo_contrato": "",
-   "cpv": "72268000",
-   "cpvs": "72268000",
-   "lugar_nuts": "ES300",
-   "lugar_texto": "",
-   "lugar_ciudad": "",
-   "procedimiento": "9",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-11-27T23:59:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "",
-   "adjudicatario": "",
-   "adjudicatario_nif": "",
-   "importe_adjudicacion": null,
-   "num_licitadores": null,
-   "pliego_administrativo_url": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/pcap_adobe_fdo.pdf",
-   "pliego_tecnico_url": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/ppt_adobe_fdo.pdf",
-   "fecha_primera_publicacion": "2026-11-19",
-   "fecha_anuncio_licitacion": "2026-11-19",
-   "ultimo_anuncio": "DOC_CN",
-   "fecha_ultimo_anuncio": "2026-11-19",
-   "anuncios": [
-    {
-     "tipo": "DOC_CN",
-     "medio": "PCPCM – Perfil contratante",
-     "fecha": "2026-11-19"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-19"
-    }
-   ],
-   "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
-   "estado_anterior": "PUB",
-   "updated_anterior": "2026-11-19T13:26:15.302+01:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Pendiente de adjudicación",
-   "tipo_contrato_label": "Suministros",
-   "procedimiento_label": "Abierto simplificado",
-   "resultado_label": "",
-   "ultimo_anuncio_label": "Anuncio de licitación",
-   "organo_actividad_label": "",
-   "sector": "Comunidades autónomas",
-   "administracion": "Comunidad de Madrid",
-   "entidad": "Consejería de Presidencia, Justicia y Administración Local",
-   "novedad": "actualizado",
-   "motivos": {
-    "tecnologia": "CPV 72268000",
-    "cercania": "lugar de ejecución ES300",
-    "nube": "cloud"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20714388",
-   "fuente": "agregadas",
-   "expediente": "6325",
-   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3682967/es_doc/index.html",
-   "updated": "2026-11-27T17:11:56.232+01:00",
-   "titulo": "Servicio tipo SaaS de SAP Business Data Cloud",
-   "objeto": "Servicio tipo SaaS de SAP Business Data Cloud",
-   "estado": "EV",
-   "organo": "LANTIK-Diputado Foral y Presidente/a",
-   "organo_nif": "",
-   "organo_dir3": "",
-   "organo_id_plataforma": "18505_18506_27237",
-   "organo_tipo": "",
-   "organo_actividad": "",
-   "organo_ciudad": "",
-   "organo_cp": "",
-   "organo_perfil_url": "",
-   "jerarquia": "LANTIK > LANTIK",
-   "plataforma_agregada": "Gobierno Vasco",
-   "plataforma_agregada_id": "63",
-   "valor_estimado": 1357411.08,
-   "presupuesto_sin_iva": 1357411.08,
-   "presupuesto_con_iva": null,
-   "tipo_contrato": "1",
-   "subtipo_contrato": "",
-   "cpv": "48000000",
-   "cpvs": "48000000",
-   "lugar_nuts": "ES213",
-   "lugar_texto": "",
-   "lugar_ciudad": "",
-   "procedimiento": "1",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-11-17T12:00:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "",
-   "adjudicatario": "",
-   "adjudicatario_nif": "",
-   "importe_adjudicacion": null,
-   "num_licitadores": null,
-   "pliego_administrativo_url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14033691&R01HNoPortal=true",
-   "pliego_tecnico_url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14033692&R01HNoPortal=true",
-   "fecha_primera_publicacion": "2026-10-18",
-   "fecha_anuncio_licitacion": "2026-10-18",
-   "ultimo_anuncio": "DOC_CN",
-   "fecha_ultimo_anuncio": "2026-11-27",
-   "anuncios": [
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-10-18"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-17"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-27"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "DOUE",
-     "fecha": "2026-10-19"
-    }
-   ],
-   "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
-   "estado_anterior": "EV",
-   "updated_anterior": "2026-11-17T13:11:33.787+01:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Pendiente de adjudicación",
-   "tipo_contrato_label": "Suministros",
-   "procedimiento_label": "Abierto",
-   "resultado_label": "",
-   "ultimo_anuncio_label": "Anuncio de licitación",
-   "organo_actividad_label": "",
-   "sector": "Comunidades autónomas",
-   "administracion": "Gobierno Vasco",
-   "entidad": "LANTIK",
-   "novedad": "actualizado",
-   "motivos": {
-    "tecnologia": "CPV 48000000",
-    "tamano": "1.357.411 €",
-    "nube": "saas"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19695822",
-   "fuente": "placsp",
-   "expediente": "eAJ-0042/2026",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jCLH%2FoT0keM%2Bk2oCbDosIw%3D%3D",
-   "updated": "2026-11-27T15:21:06.668+01:00",
-   "titulo": "Servicios Cloud y de soporte para sistemas en la nube",
-   "objeto": "Servicios Cloud y de soporte para sistemas en la nube",
-   "estado": "ADJ",
-   "organo": "Promotur Turismo Canarias S.A.",
-   "organo_nif": "A35845593",
-   "organo_dir3": "",
-   "organo_id_plataforma": "51090520152812",
-   "organo_tipo": "10",
-   "organo_actividad": "1",
-   "organo_ciudad": "Las Palmas de Gran Canaria",
-   "organo_cp": "35008",
-   "organo_perfil_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=xI%2F1lvJGTe0uf4aBO%2BvQlQ%3D%3D",
-   "jerarquia": "Sector Público > OTRAS ENTIDADES DEL SECTOR PÚBLICO > SOCIEDADES, FUNDACIONES Y CONSORCIOS COMUNIDADES AUTÓNOMAS > Canarias > Promotur Turismo Canarias S.A.",
-   "plataforma_agregada": "",
-   "plataforma_agregada_id": "",
-   "valor_estimado": 9825000.0,
-   "presupuesto_sin_iva": 6000000.0,
-   "presupuesto_con_iva": 6420000.0,
-   "tipo_contrato": "2",
-   "subtipo_contrato": "27",
-   "cpv": "72000000",
-   "cpvs": "72000000;72611000;72500000;72250000;72300000;72514000;72222300;72600000",
-   "lugar_nuts": "ES70",
-   "lugar_texto": "",
-   "lugar_ciudad": "",
-   "procedimiento": "1",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-06-17T23:59:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "8",
-   "adjudicatario": "EMERGYA DIGITAL SOLUTIONS, S.L.U.",
-   "adjudicatario_nif": "B91414136",
-   "importe_adjudicacion": 6000000.0,
-   "num_licitadores": 8,
-   "pliego_administrativo_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OBwYu5/l/Jnz7dLgE3OgDZ2FnfDH/uWeJ67M5ZQMkzltjOisFHhTvmLZw%2BKCoVX4zRKysLIJdwaW/ElOsJAC3fcHbUyNlaonu/Vumt1T10GCx2e6p7hqtlp2aFupgHMr",
-   "pliego_tecnico_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=swiOQQ0qDFXvb5FdvGU8MafeXAl/EGzxx2kNl2Kc8ELief60k528Ch0T%2BTGDzjffcr3mVq3cwirDa0o0ivAvhYp48ldPvt0MT5%2BwrJIChssZyAJWGsSt0OzTSTyw9JAs",
-   "fecha_primera_publicacion": "2026-05-17",
-   "fecha_anuncio_licitacion": "2026-05-17",
-   "ultimo_anuncio": "DOC_CAN_ADJ",
-   "fecha_ultimo_anuncio": "2026-11-27",
-   "anuncios": [
-    {
-     "tipo": "DOC_CN",
-     "medio": "DOUE",
-     "fecha": "2026-05-18"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "DOUE",
-     "fecha": "2026-05-19"
-    },
-    {
-     "tipo": "DOC_CAN_ADJ",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-27"
-    },
-    {
-     "tipo": "DOC_CD",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-05-18"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-05-17"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-05-18"
-    }
-   ],
-   "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
-   "estado_anterior": "EV",
-   "updated_anterior": "2026-11-17T11:42:20.101+01:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Adjudicada",
-   "tipo_contrato_label": "Servicios",
-   "procedimiento_label": "Abierto",
-   "resultado_label": "Adjudicado",
-   "ultimo_anuncio_label": "Anuncio de adjudicación",
-   "organo_actividad_label": "Justicia",
-   "sector": "Otras entidades del sector público",
-   "administracion": "SOCIEDADES, FUNDACIONES Y CONSORCIOS COMUNIDADES AUTÓNOMAS",
-   "entidad": "Canarias › Promotur Turismo Canarias S.A.",
-   "novedad": "actualizado",
-   "motivos": {
-    "tecnologia": "CPV 72000000",
-    "nube": "nube"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20715722",
-   "fuente": "placsp",
-   "expediente": "2665/2026",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Un3sd4KxtlsQyBAnWzHfCg%3D%3D",
-   "updated": "2026-11-27T14:16:22.326+01:00",
-   "titulo": "Suministro de una herramienta integral de administración electrónica en la modalidad de “Software as a Service” (SaaS)",
-   "objeto": "Suministro de una herramienta integral de administración electrónica en la modalidad de “Software as a Service” (SaaS)",
-   "estado": "ADJ",
-   "organo": "Alcaldía del Ayuntamiento de O Pereiro de Aguiar",
-   "organo_nif": "P3205900H",
-   "organo_dir3": "L01320586",
-   "organo_id_plataforma": "31398660183626",
-   "organo_tipo": "3",
-   "organo_actividad": "1",
-   "organo_ciudad": "O Pereiro de Aguiar",
-   "organo_cp": "32710",
-   "organo_perfil_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=PNXpSW6eG7Muf4aBO%2BvQlQ%3D%3D",
-   "jerarquia": "Sector Público > ENTIDADES LOCALES > Galicia > Ourense > Ayuntamientos > Pereiro de Aguiar, O",
-   "plataforma_agregada": "",
-   "plataforma_agregada_id": "",
-   "valor_estimado": 142600.0,
-   "presupuesto_sin_iva": 142600.0,
-   "presupuesto_con_iva": 172546.0,
-   "tipo_contrato": "1",
-   "subtipo_contrato": "2",
-   "cpv": "48000000",
-   "cpvs": "48000000",
-   "lugar_nuts": "ES113",
-   "lugar_texto": "Ourense",
-   "lugar_ciudad": "O Pereiro de Aguiar",
-   "procedimiento": "9",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-11-03T23:59:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "8",
-   "adjudicatario": "ESPUBLICO SERVICIOS PARA LA ADMINISTRACIÓN S.A.",
-   "adjudicatario_nif": "A50878842",
-   "importe_adjudicacion": 124000.0,
-   "num_licitadores": 1,
-   "pliego_administrativo_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CkuWkX0F54K1E/Rc0V1kiqEYz1ReBpHmegg4KxG4wgm1aFEEQhkvXREGvelx/r/juZt3sRaHiyGCCugCFHCvh4h0rMfONiZKI0F9NByBa1pt/o8fNevwsujgRzaBbugn",
-   "pliego_tecnico_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pEx6RMcl7%2BO20N4OFQORWpgn/m7rmqgBTOptHG93lCHKQwXP6pcM%2BVGvH9GdGI2HWq8/Mmpd89ZPIzuk5unz4oaUXhtfrFWOZ/keaWSkpi4ZyAJWGsSt0OzTSTyw9JAs",
-   "fecha_primera_publicacion": "2026-10-19",
-   "fecha_anuncio_licitacion": "2026-10-19",
-   "ultimo_anuncio": "DOC_CAN_ADJ",
-   "fecha_ultimo_anuncio": "2026-11-27",
-   "anuncios": [
-    {
-     "tipo": "DOC_CAN_ADJ",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-27"
-    },
-    {
-     "tipo": "DOC_CD",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-10-19"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-10-19"
-    }
-   ],
-   "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
-   "estado_anterior": "PUB",
-   "updated_anterior": "2026-10-19T12:34:39.000+02:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Adjudicada",
-   "tipo_contrato_label": "Suministros",
-   "procedimiento_label": "Abierto simplificado",
-   "resultado_label": "Adjudicado",
-   "ultimo_anuncio_label": "Anuncio de adjudicación",
-   "organo_actividad_label": "Justicia",
-   "sector": "Entidades locales",
-   "administracion": "Galicia",
-   "entidad": "Ourense › Ayuntamientos › Pereiro de Aguiar, O",
-   "novedad": "actualizado",
-   "motivos": {
-    "tecnologia": "CPV 48000000",
-    "tamano": "142.600 €",
-    "nube": "saas"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19972647",
-   "fuente": "placsp",
-   "expediente": "1777908R",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ReWcXBMw0j2S81gZFETWmA%3D%3D",
-   "updated": "2026-11-27T13:31:48.605+01:00",
-   "titulo": "Contrato mixto de suministro y servicio de implantación del sistema integral de gestión económico-financiera, contable, tributaria y recaudatoria en modalidad SaaS para el Ayuntamiento de Villena, sus organismos autónomos y la Comunidad de usuarios de vertidos del Alto Vinalopó.",
-   "objeto": "Contrato mixto de suministro y servicio de implantación del sistema integral de gestión económico-financiera, contable, tributaria y recaudatoria en modalidad SaaS para el Ayuntamiento de Villena, sus organismos autónomos y la Comunidad de usuarios de vertidos del Alto Vinalopó.",
-   "estado": "ADJ",
-   "organo": "Pleno del Ayuntamiento de Villena",
-   "organo_nif": "P0314000A",
-   "organo_dir3": "L01031409",
-   "organo_id_plataforma": "31377610181521",
-   "organo_tipo": "3",
-   "organo_actividad": "1",
-   "organo_ciudad": "Villena",
-   "organo_cp": "03400",
-   "organo_perfil_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=NKxbMiF0%2B5Smq21uxhbaVQ%3D%3D",
-   "jerarquia": "Sector Público > ENTIDADES LOCALES > Comunidad Valenciana > Alicante > Ayuntamientos > Villena",
-   "plataforma_agregada": "",
-   "plataforma_agregada_id": "",
-   "valor_estimado": 434226.45,
-   "presupuesto_sin_iva": 326545.1,
-   "presupuesto_con_iva": 395119.57,
-   "tipo_contrato": "1",
-   "subtipo_contrato": "2",
-   "cpv": "48000000",
-   "cpvs": "48000000;48612000;72130000;72416000;48443000;48211000",
-   "lugar_nuts": "ES521",
-   "lugar_texto": "Alicante/Alacant",
-   "lugar_ciudad": "Villena",
-   "procedimiento": "1",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-08-23T23:59:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "8",
-   "adjudicatario": "ATM GRUPO MAGGIOLI S.L.",
-   "adjudicatario_nif": "B28798775",
-   "importe_adjudicacion": 325000.0,
-   "num_licitadores": 2,
-   "pliego_administrativo_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8rfTpKz2i6SN%2BzN7UcGuu98XESCl2vK77s2T6T8pfpHxknFhwzWwxfOLUBYkb3htHrHe/2VixLLpvl/y1j4ruA46V5QsP0ptov6KIzyWLAffdyQgZAdTm3EfcUAC7CJ6",
-   "pliego_tecnico_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Mho3GUO9E4aIBcHF8tEicWXdBSJ1%2BjW4Wb7PS37WZ/F%2BRdIYU7Ru6FyG2oiZkhfTXWsu0EhwULIq5KM7pnnMt%2BswEZ8SCWL4vmsSNBl6qSi1aXEvq3KHa/AEHgtDrQw0",
-   "fecha_primera_publicacion": "2026-07-02",
-   "fecha_anuncio_licitacion": "2026-07-02",
-   "ultimo_anuncio": "DOC_CAN_ADJ",
-   "fecha_ultimo_anuncio": "2026-11-27",
-   "anuncios": [
-    {
-     "tipo": "DOC_CN",
-     "medio": "DOUE",
-     "fecha": "2026-07-02"
-    },
-    {
-     "tipo": "DOC_CAN_ADJ",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-27"
-    },
-    {
-     "tipo": "DOC_CD",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-07-03"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-07-02"
-    }
-   ],
-   "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
-   "estado_anterior": "EV",
-   "updated_anterior": "2026-10-30T08:31:13.540+01:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Adjudicada",
-   "tipo_contrato_label": "Suministros",
-   "procedimiento_label": "Abierto",
-   "resultado_label": "Adjudicado",
-   "ultimo_anuncio_label": "Anuncio de adjudicación",
-   "organo_actividad_label": "Justicia",
-   "sector": "Entidades locales",
-   "administracion": "Comunidad Valenciana",
-   "entidad": "Alicante › Ayuntamientos › Villena",
-   "novedad": "actualizado",
-   "motivos": {
-    "tecnologia": "CPV 48000000",
-    "tamano": "326.545 €",
-    "nube": "saas"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20797838",
-   "fuente": "placsp",
-   "expediente": "23/2026",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4H7TmQdIwKl%2BF6L2uCfUWg%3D%3D",
-   "updated": "2026-11-27T13:17:57.713+01:00",
-   "titulo": "Servicio de implantación, configuración, puesta en marcha y mantenimiento de una plataforma de administración electrónica en modalidad Software como Servicio (SaaS) para el Justicia de Aragón",
-   "objeto": "Servicio de implantación, configuración, puesta en marcha y mantenimiento de una plataforma de administración electrónica en modalidad Software como Servicio (SaaS) para el Justicia de Aragón",
-   "estado": "EV",
-   "organo": "El Justicia de Aragón",
-   "organo_nif": "S5090001H",
-   "organo_dir3": "",
-   "organo_id_plataforma": "51115010155261",
-   "organo_tipo": "2",
-   "organo_actividad": "1",
-   "organo_ciudad": "Zaragoza",
-   "organo_cp": "50001",
-   "organo_perfil_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=yWciTQvrKtUSugstABGr5A%3D%3D",
-   "jerarquia": "Sector Público > OTRAS ENTIDADES DEL SECTOR PÚBLICO > INSTITUCIONES INDEPENDIENTES > Aragón",
-   "plataforma_agregada": "",
-   "plataforma_agregada_id": "",
-   "valor_estimado": 38556.0,
-   "presupuesto_sin_iva": 25704.0,
-   "presupuesto_con_iva": 31101.84,
-   "tipo_contrato": "2",
-   "subtipo_contrato": "7",
-   "cpv": "72600000",
-   "cpvs": "72600000;72267000;72268000",
-   "lugar_nuts": "ES243",
-   "lugar_texto": "Zaragoza",
-   "lugar_ciudad": "Zaragoza",
-   "procedimiento": "1",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-11-19T20:00:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "",
-   "adjudicatario": "",
-   "adjudicatario_nif": "",
-   "importe_adjudicacion": null,
-   "num_licitadores": null,
-   "pliego_administrativo_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9dJJGAQWeLvUvt9yL1H%2BHFymOFFEZuCQOKW0fb1QYeHECQ4LKtnHCFFpDYcUlhpV9l9VBj3IHijTQUOQC6AOALcJHRY8qWHvt9iDIW1Ct9t7QB3HKyQaFUExmUVQCerk",
-   "pliego_tecnico_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Dg1QrP8VtyF76ndnASg5vRKr%2BrxdLPgRJpFMkYFAQHMBr3CfBTKsYcNXdlPf5pc2i8ssfEVOBbagIRPfq79AwTS0iE0Bf5ze9dTHJu4w8fqHAj0WEJrB5sP7amrh2jBD",
-   "fecha_primera_publicacion": "2026-10-28",
-   "fecha_anuncio_licitacion": "2026-10-28",
-   "ultimo_anuncio": "DOC_CD",
-   "fecha_ultimo_anuncio": "2026-10-28",
-   "anuncios": [
-    {
-     "tipo": "DOC_CD",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-10-28"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-10-28"
-    }
-   ],
-   "first_seen_at": "2026-10-29T07:16:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
-   "estado_anterior": "EV",
-   "updated_anterior": "2026-11-24T13:24:38.452+01:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Pendiente de adjudicación",
-   "tipo_contrato_label": "Servicios",
-   "procedimiento_label": "Abierto",
-   "resultado_label": "",
-   "ultimo_anuncio_label": "Anuncio de pliegos",
-   "organo_actividad_label": "Justicia",
-   "sector": "Otras entidades del sector público",
-   "administracion": "INSTITUCIONES INDEPENDIENTES",
-   "entidad": "Aragón",
-   "novedad": "actualizado",
-   "motivos": {
-    "tecnologia": "CPV 72600000",
-    "nube": "saas"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017813",
-   "fuente": "placsp",
-   "expediente": "2026/8620",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jmowZN%2FFvaReKgd8LfVV9g%3D%3D",
-   "updated": "2026-11-27T11:50:50.005+01:00",
-   "titulo": "servicio de firma electrónica biométrica en \r\nmodalidad SaaS, destinado a la firma manuscrita de documentos electrónicos por parte de la \r\nciudadanía y otros firmantes en los procedimientos administrativos",
-   "objeto": "servicio de firma electrónica biométrica en \r\nmodalidad SaaS, destinado a la firma manuscrita de documentos electrónicos por parte de la \r\nciudadanía y otros firmantes en los procedimientos administrativos",
-   "estado": "PUB",
-   "organo": "Alcaldía del Ayuntamiento de Tarifa",
-   "organo_nif": "P1103500C",
-   "organo_dir3": "L01110355",
-   "organo_id_plataforma": "31081890151949",
-   "organo_tipo": "3",
-   "organo_actividad": "1",
-   "organo_ciudad": "Tarifa",
-   "organo_cp": "11380",
-   "organo_perfil_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=aqOKcg%2BUeNOrz3GQd5r6SQ%3D%3D",
-   "jerarquia": "Sector Público > ENTIDADES LOCALES > Andalucía > Cádiz > Ayuntamientos > Tarifa",
-   "plataforma_agregada": "",
-   "plataforma_agregada_id": "",
-   "valor_estimado": 11720.0,
-   "presupuesto_sin_iva": 11720.0,
-   "presupuesto_con_iva": 14181.2,
-   "tipo_contrato": "2",
-   "subtipo_contrato": "7",
-   "cpv": "72267100",
-   "cpvs": "72267100",
-   "lugar_nuts": "ES612",
-   "lugar_texto": "Cádiz",
-   "lugar_ciudad": "TARIFA",
-   "procedimiento": "14",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-12-15T19:00:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "",
-   "adjudicatario": "",
-   "adjudicatario_nif": "",
-   "importe_adjudicacion": null,
-   "num_licitadores": null,
-   "pliego_administrativo_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/mNn4AHu2o3CtC59VT2JVrd7fPsqkTfBDA29hGLUAz4IXqT5dLGvRsixCnFHZGmnblFQWGoG/magsup%2BqI19rceqexWPw2SVfttNJq5jrrAC1/zDIE0Kw/PWNnLS0Z0z",
-   "pliego_tecnico_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2LNl4IwSo4mbAZXN2d11UZjIFp09U76dQVS2k2cNA0KbMiUbaJWp43kv9RVpK7%2BgQmGRh63uF/cHnc%2BX7UKcv7lfdnCfuEven3%2B/q04esWfVTD3T98KC0nSgQFM0q%2B5s",
-   "fecha_primera_publicacion": "2026-11-27",
-   "fecha_anuncio_licitacion": "2026-11-27",
-   "ultimo_anuncio": "DOC_CD",
-   "fecha_ultimo_anuncio": "2026-11-27",
-   "anuncios": [
-    {
-     "tipo": "DOC_CD",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-27"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-27"
-    }
-   ],
-   "first_seen_at": "2026-11-28T06:51:05+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
-   "estado_anterior": "",
-   "updated_anterior": "",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "En plazo",
-   "tipo_contrato_label": "Servicios",
-   "procedimiento_label": "14",
-   "resultado_label": "",
-   "ultimo_anuncio_label": "Anuncio de pliegos",
-   "organo_actividad_label": "Justicia",
-   "sector": "Entidades locales",
-   "administracion": "Andalucía",
-   "entidad": "Cádiz › Ayuntamientos › Tarifa",
-   "novedad": "nuevo",
-   "motivos": {
-    "tecnologia": "CPV 72267100",
-    "nube": "saas"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20605391",
-   "fuente": "agregadas",
-   "expediente": "27059",
-   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso743895/es_doc/index.html",
-   "updated": "2026-11-27T11:13:03.708+01:00",
-   "titulo": "Adquisición de suscripciones de software en la nube para la gestión del canal de denuncias",
-   "objeto": "Adquisición de suscripciones de software en la nube para la gestión del canal de denuncias",
-   "estado": "EV",
-   "organo": "Centro de Cálculo de Álava, S.A.-Centro de Cálculo de Álava, S.A.",
-   "organo_nif": "",
-   "organo_dir3": "",
-   "organo_id_plataforma": "16666_16667_16668",
-   "organo_tipo": "",
-   "organo_actividad": "",
-   "organo_ciudad": "",
-   "organo_cp": "",
-   "organo_perfil_url": "",
-   "jerarquia": "Centro de Cálculo de Álava, S.A. > Centro de Cálculo de Álava, S.A.",
-   "plataforma_agregada": "Gobierno Vasco",
-   "plataforma_agregada_id": "63",
-   "valor_estimado": 81818.19,
-   "presupuesto_sin_iva": 81818.19,
-   "presupuesto_con_iva": null,
-   "tipo_contrato": "2",
-   "subtipo_contrato": "",
-   "cpv": "48000000",
-   "cpvs": "48000000",
-   "lugar_nuts": "ES211",
-   "lugar_texto": "",
-   "lugar_ciudad": "",
-   "procedimiento": "1",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-10-19T10:00:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "",
-   "adjudicatario": "",
-   "adjudicatario_nif": "",
-   "importe_adjudicacion": null,
-   "num_licitadores": null,
-   "pliego_administrativo_url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14027504&R01HNoPortal=true",
-   "pliego_tecnico_url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14027506&R01HNoPortal=true",
-   "fecha_primera_publicacion": "2026-10-02",
-   "fecha_anuncio_licitacion": "2026-10-02",
-   "ultimo_anuncio": "DOC_CN",
-   "fecha_ultimo_anuncio": "2026-11-27",
-   "anuncios": [
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-10-02"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-10-19"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-10-21"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-10-27"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-02"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-27"
-    }
-   ],
-   "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
-   "estado_anterior": "EV",
-   "updated_anterior": "2026-11-02T11:11:28.360+01:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Pendiente de adjudicación",
-   "tipo_contrato_label": "Servicios",
-   "procedimiento_label": "Abierto",
-   "resultado_label": "",
-   "ultimo_anuncio_label": "Anuncio de licitación",
-   "organo_actividad_label": "",
-   "sector": "Comunidades autónomas",
-   "administracion": "Gobierno Vasco",
-   "entidad": "Centro de Cálculo de Álava, S.A.",
-   "novedad": "actualizado",
-   "motivos": {
-    "tecnologia": "CPV 48000000",
-    "nube": "nube"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957976",
-   "fuente": "placsp",
-   "expediente": "0630/2026",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mVETaJhKIS79pbnDwlaUlg%3D%3D",
-   "updated": "2026-11-27T11:06:54.864+01:00",
-   "titulo": "Suscripción de licencias SAP ANALYTICS CLOUD  para la Empresa Metropolitana de Abastecimiento y Saneamiento de Aguas de Sevilla, S.A. (EMASESA) 2027",
-   "objeto": "Suscripción de licencias SAP ANALYTICS CLOUD  para la Empresa Metropolitana de Abastecimiento y Saneamiento de Aguas de Sevilla, S.A. (EMASESA) 2027",
-   "estado": "EV",
-   "organo": "Consejería Delegada de la Empresa Metropolitana de Abastecimiento y Saneamiento de Aguas de Sevilla S.A. (EMASESA)",
-   "organo_nif": "A41039496",
-   "organo_dir3": "",
-   "organo_id_plataforma": "51021260145886",
-   "organo_tipo": "11",
-   "organo_actividad": "110",
-   "organo_ciudad": "Sevilla",
-   "organo_cp": "41003",
-   "organo_perfil_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=e0VUm7dgcVoQK2TEfXGy%2BA%3D%3D",
-   "jerarquia": "Sector Público > OTRAS ENTIDADES DEL SECTOR PÚBLICO > SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES > Andalucía > Sevilla > Empresa Metropolitana de Abastecimiento y Saneamiento de Aguas de Sevilla S.A. (EMASESA)",
-   "plataforma_agregada": "",
-   "plataforma_agregada_id": "",
-   "valor_estimado": 45122.09,
-   "presupuesto_sin_iva": 45122.09,
-   "presupuesto_con_iva": 54597.73,
-   "tipo_contrato": "1",
-   "subtipo_contrato": "2",
-   "cpv": "48218000",
-   "cpvs": "48218000",
-   "lugar_nuts": "ES618",
-   "lugar_texto": "Sevilla",
-   "lugar_ciudad": "Sevilla",
-   "procedimiento": "9",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-11-26T10:00:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "",
-   "adjudicatario": "",
-   "adjudicatario_nif": "",
-   "importe_adjudicacion": null,
-   "num_licitadores": null,
-   "pliego_administrativo_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rWXs6MNGOYAo5blCdJxRGCaRaeorNeaKc%2B6skRpR64OV1HlyYYKWu3SkTFif5vIwGWFpR23ItP0iDkYjgLAFzCiFtCjglsRcSMQUsF9T6wNt/o8fNevwsujgRzaBbugn",
-   "pliego_tecnico_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=68gt1Oz//x2FOPIJUvGWDmbigeKSRlglEYjtgWQyDKS9hOYu4qLm2ddkMc9qDX4d%2BWyVpqXX4pAu00XVsZWVPIThBHGAJvSejgvw6lr/55vVTD3T98KC0nSgQFM0q%2B5s",
-   "fecha_primera_publicacion": "2026-11-18",
-   "fecha_anuncio_licitacion": "2026-11-18",
-   "ultimo_anuncio": "DOC_CD",
-   "fecha_ultimo_anuncio": "2026-11-18",
-   "anuncios": [
-    {
-     "tipo": "DOC_CD",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-18"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-18"
-    }
-   ],
-   "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
-   "estado_anterior": "PUB",
-   "updated_anterior": "2026-11-18T13:11:19.521+01:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Pendiente de adjudicación",
-   "tipo_contrato_label": "Suministros",
-   "procedimiento_label": "Abierto simplificado",
-   "resultado_label": "",
-   "ultimo_anuncio_label": "Anuncio de pliegos",
-   "organo_actividad_label": "Agua",
-   "sector": "Otras entidades del sector público",
-   "administracion": "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
-   "entidad": "Andalucía › Sevilla › Empresa Metropolitana de Abastecimiento y Saneamiento de Aguas de Sevilla S.A. (EMASESA)",
-   "novedad": "actualizado",
-   "motivos": {
-    "tecnologia": "CPV 48218000",
-    "nube": "cloud"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906468",
-   "fuente": "placsp",
-   "expediente": "13324/2026 PAS",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=j7APSE8P2i4zjChw4z%2FXvw%3D%3D",
-   "updated": "2026-11-27T10:50:56.597+01:00",
-   "titulo": "Suministro y servicios para la migración a la modalidad SAAS, implantación y mantenimiento de la plataforma de gestión de RRHH del Ayto. Huesca",
-   "objeto": "Suministro y servicios para la migración a la modalidad SAAS, implantación y mantenimiento de la plataforma de gestión de RRHH del Ayto. Huesca",
-   "estado": "PUB",
-   "organo": "Alcaldía del Ayuntamiento de Huesca",
-   "organo_nif": "P2217300I",
-   "organo_dir3": "L01221259",
-   "organo_id_plataforma": "31013930145153",
-   "organo_tipo": "3",
-   "organo_actividad": "1",
-   "organo_ciudad": "Huesca",
-   "organo_cp": "22002",
-   "organo_perfil_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=YD2iFo4oZPcQK2TEfXGy%2BA%3D%3D",
-   "jerarquia": "Sector Público > ENTIDADES LOCALES > Aragón > Huesca > Ayuntamientos > Huesca",
-   "plataforma_agregada": "",
-   "plataforma_agregada_id": "",
-   "valor_estimado": 136603.28,
-   "presupuesto_sin_iva": 64527.62,
-   "presupuesto_con_iva": 78078.42,
-   "tipo_contrato": "1",
-   "subtipo_contrato": "2",
-   "cpv": "48450000",
-   "cpvs": "48450000;72267000;72611000",
-   "lugar_nuts": "ES241",
-   "lugar_texto": "Huesca",
-   "lugar_ciudad": "Huesca",
-   "procedimiento": "9",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-11-30T23:59:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "",
-   "adjudicatario": "",
-   "adjudicatario_nif": "",
-   "importe_adjudicacion": null,
-   "num_licitadores": null,
-   "pliego_administrativo_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Xgggvi2sVN1IqGPAFf3aQjHCH5oBCiGn3dLSic3xEivVtJJAd3Eb5YTHze0hBRJfrNl6iWO4zZ0aE/6wov%2BGohuckosWzPuDpmVIobJcovKCx2e6p7hqtlp2aFupgHMr",
-   "pliego_tecnico_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=iJM4yKuImUAuEuCBJ0q9dfBrAj7FkJ4IMLjFY3JsztHlr7Cv6ln/WqQzUV2yftD6LlCGjtdFGozqlL0b4WVyh/BCy6jYmk0FxxbD/Ia5wL4C1/zDIE0Kw/PWNnLS0Z0z",
-   "fecha_primera_publicacion": "2026-11-13",
-   "fecha_anuncio_licitacion": "2026-11-13",
-   "ultimo_anuncio": "DOC_CD",
-   "fecha_ultimo_anuncio": "2026-11-13",
-   "anuncios": [
-    {
-     "tipo": "DOC_CD",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-13"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-13"
-    }
-   ],
-   "first_seen_at": "2026-11-14T06:43:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
-   "estado_anterior": "PUB",
-   "updated_anterior": "2026-11-13T10:24:49.812+01:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "En plazo",
-   "tipo_contrato_label": "Suministros",
-   "procedimiento_label": "Abierto simplificado",
-   "resultado_label": "",
-   "ultimo_anuncio_label": "Anuncio de pliegos",
-   "organo_actividad_label": "Justicia",
-   "sector": "Entidades locales",
-   "administracion": "Aragón",
-   "entidad": "Huesca › Ayuntamientos › Huesca",
-   "novedad": "actualizado",
-   "motivos": {
-    "tecnologia": "CPV 48450000",
-    "nube": "saas"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20338265",
-   "fuente": "placsp",
-   "expediente": "DNA 311/2026",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eTy4j6KKdQk2wEhQbcAqug%3D%3D",
-   "updated": "2026-11-27T10:15:47.376+01:00",
-   "titulo": "Implantación del sistema corporativo de gestión de activos digitales (DAM) en ADOBE Experience Manager Assets Cloud Service",
-   "objeto": "Implantación del sistema corporativo de gestión de activos digitales (DAM) en ADOBE Experience Manager Assets Cloud Service",
-   "estado": "EV",
-   "organo": "Dirección Económico-Financiera de ENAIRE",
-   "organo_nif": "Q2822001J",
-   "organo_dir3": "EA0002581",
-   "organo_id_plataforma": "50494010087781",
-   "organo_tipo": "6",
-   "organo_actividad": "101",
-   "organo_ciudad": "Madrid",
-   "organo_cp": "28022",
-   "organo_perfil_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=nlGqItpTlKgQK2TEfXGy%2BA%3D%3D",
-   "jerarquia": "Sector Público > OTRAS ENTIDADES DEL SECTOR PÚBLICO > SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES > Ministerio de Transportes y Movilidad Sostenible > ENAIRE",
-   "plataforma_agregada": "",
-   "plataforma_agregada_id": "",
-   "valor_estimado": 1054266.5,
-   "presupuesto_sin_iva": 544666.58,
-   "presupuesto_con_iva": 659046.56,
-   "tipo_contrato": "2",
-   "subtipo_contrato": "27",
-   "cpv": "72212218",
-   "cpvs": "72212218",
-   "lugar_nuts": "ES300",
-   "lugar_texto": "Madrid",
-   "lugar_ciudad": "",
-   "procedimiento": "1",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-09-28T23:59:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "",
-   "adjudicatario": "",
-   "adjudicatario_nif": "",
-   "importe_adjudicacion": null,
-   "num_licitadores": null,
-   "pliego_administrativo_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ywjSOl4/gDtMzprHn4WKGXOpAS7qY0Wmu%2BRqkiS9U1gnBDrpKPN3ztpoendyHuEydtTgEEYmVhVFxXwRcruHb/euYu2AOS2OdM6sV16Sk45t/o8fNevwsujgRzaBbugn",
-   "pliego_tecnico_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9oRzIphzYTf6mVr0kamnZHvNPBWPXvZoHN6VMEAB7dFPfQ0780NhEfWx5zCH92cib7Gd3woqRkraCVDPewNxDOqPRPCaDFbWeNR%2BP8COIoUC1/zDIE0Kw/PWNnLS0Z0z",
-   "fecha_primera_publicacion": "2026-08-24",
-   "fecha_anuncio_licitacion": "2026-08-24",
-   "ultimo_anuncio": "DOC_CN",
-   "fecha_ultimo_anuncio": "2026-08-25",
-   "anuncios": [
-    {
-     "tipo": "DOC_CN",
-     "medio": "DOUE",
-     "fecha": "2026-08-25"
-    },
-    {
-     "tipo": "DOC_CD",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-08-25"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-08-24"
-    }
-   ],
-   "first_seen_at": "2026-11-04T06:41:34+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
-   "estado_anterior": "EV",
-   "updated_anterior": "2026-11-05T10:09:27.212+01:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Pendiente de adjudicación",
-   "tipo_contrato_label": "Servicios",
-   "procedimiento_label": "Abierto",
-   "resultado_label": "",
-   "ultimo_anuncio_label": "Anuncio de licitación",
-   "organo_actividad_label": "Aeropuertos",
-   "sector": "Otras entidades del sector público",
-   "administracion": "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES",
-   "entidad": "Ministerio de Transportes y Movilidad Sostenible › ENAIRE",
-   "novedad": "actualizado",
-   "motivos": {
-    "tecnologia": "CPV 72212218",
-    "tamano": "544.667 €",
-    "cercania": "lugar de ejecución ES300",
-    "nube": "cloud"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20132685",
-   "fuente": "agregadas",
-   "expediente": "CTTI-2026-111",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/6d5d183f-ae26-43b1-8e99-cdbebea46e71/300950227",
-   "updated": "2026-11-27T10:02:37.574+01:00",
-   "titulo": "El presente acuerdo marco (AM) tiene como objeto la homologación de un único proveedor para la prestación de los servicios de nube pública para la Generalitat de Cataluña y su sector público sobre una región de nube pública soberana europeo en Cataluña.",
-   "objeto": "El presente acuerdo marco (AM) tiene como objeto la homologación de un único proveedor para la prestación de los servicios de nube pública para la Generalitat de Cataluña y su sector público sobre una región de nube pública soberana europeo en Cataluña.",
-   "estado": "RES",
-   "organo": "Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI)",
-   "organo_nif": "",
-   "organo_dir3": "",
-   "organo_id_plataforma": "11110",
-   "organo_tipo": "",
-   "organo_actividad": "",
-   "organo_ciudad": "",
-   "organo_cp": "",
-   "organo_perfil_url": "https://contractaciopublica.cat/perfil/CTTI",
-   "jerarquia": "Departament de la Presidència > Departaments i sector públic de la Generalitat de Catalunya",
-   "plataforma_agregada": "Generalitat de Catalunya",
-   "plataforma_agregada_id": "62",
-   "valor_estimado": 397171080.0,
-   "presupuesto_sin_iva": 330975900.0,
-   "presupuesto_con_iva": null,
-   "tipo_contrato": "2",
-   "subtipo_contrato": "",
-   "cpv": "72000000",
-   "cpvs": "72000000;72250000;72317000",
-   "lugar_nuts": "ES51",
-   "lugar_texto": "",
-   "lugar_ciudad": "",
-   "procedimiento": "1",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-08-10T12:00:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "9",
-   "adjudicatario": "T-SYSTEMS ITC IBERIA SAU",
-   "adjudicatario_nif": "A81608077",
-   "importe_adjudicacion": 0.0,
-   "num_licitadores": 3,
-   "pliego_administrativo_url": "https://contractaciopublica.cat/portal-api/descarrega-document/302515049/2D9553179203EDD76D6C5C1A768EC60F",
-   "pliego_tecnico_url": "https://contractaciopublica.cat/portal-api/descarrega-document/302515050/4962F641BB7D72BA048CCF861306E17A",
-   "fecha_primera_publicacion": "2026-07-07",
-   "fecha_anuncio_licitacion": "2026-07-07",
-   "ultimo_anuncio": "DOC_FORM",
-   "fecha_ultimo_anuncio": "2026-11-27",
-   "anuncios": [
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-07-07"
-    },
-    {
-     "tipo": "DOC_CAN_ADJ",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-02"
-    },
-    {
-     "tipo": "DOC_FORM",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-27"
-    },
-    {
-     "tipo": "DOC_FORM",
-     "medio": "DOUE",
-     "fecha": "2026-11-27"
-    }
-   ],
-   "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
-   "estado_anterior": "ADJ",
-   "updated_anterior": "2026-11-02T10:02:59.423+01:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Resuelta",
-   "tipo_contrato_label": "Servicios",
-   "procedimiento_label": "Abierto",
-   "resultado_label": "Formalizado",
-   "ultimo_anuncio_label": "Anuncio de formalización",
-   "organo_actividad_label": "",
-   "sector": "Comunidades autónomas",
-   "administracion": "Generalitat de Catalunya",
-   "entidad": "Departament de la Presidència",
-   "novedad": "actualizado",
-   "motivos": {
-    "tecnologia": "CPV 72000000",
-    "nube": "nube publica"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20558293",
-   "fuente": "agregadas",
-   "expediente": "127-2026",
-   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-suscripcion-modalidad-saas-licencias-carteleria-digital-deneva-ds-canal",
-   "updated": "2026-11-27T08:41:22.340+01:00",
-   "titulo": "Suministro para la suscripción en modalidad SAAS de licencias de cartelería digital deneva DS para Canal de Isabel II, S.A., M.P.",
-   "objeto": "&nbsp;Suministro para la suscripción en modalidad SAAS de licencias de cartelería digital deneva DS para Canal de Isabel II, S.A., M.P.",
-   "estado": "EV",
-   "organo": "Canal de Isabel II, S.A.",
-   "organo_nif": "",
-   "organo_dir3": "",
-   "organo_id_plataforma": "A13037475",
-   "organo_tipo": "",
-   "organo_actividad": "",
-   "organo_ciudad": "",
-   "organo_cp": "",
-   "organo_perfil_url": "https://contratos-publicos.comunidad.madrid/perfil-contratante/publicidad-contrataciones",
-   "jerarquia": "Consejería de Medio Ambiente, Agricultura e Interior",
-   "plataforma_agregada": "Comunidad de Madrid",
-   "plataforma_agregada_id": "121",
-   "valor_estimado": 181440.0,
-   "presupuesto_sin_iva": 133380.0,
-   "presupuesto_con_iva": null,
-   "tipo_contrato": "1",
-   "subtipo_contrato": "",
-   "cpv": "72268000",
-   "cpvs": "72268000",
-   "lugar_nuts": "ES300",
-   "lugar_texto": "",
-   "lugar_ciudad": "",
-   "procedimiento": "1",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-09-24T23:59:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "",
-   "adjudicatario": "",
-   "adjudicatario_nif": "",
-   "importe_adjudicacion": null,
-   "num_licitadores": null,
-   "pliego_administrativo_url": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/pcap_fdo_cs.pdf",
-   "pliego_tecnico_url": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/2026_127_2_ppt_cs.pdf",
-   "fecha_primera_publicacion": "2026-09-07",
-   "fecha_anuncio_licitacion": "2026-09-07",
-   "ultimo_anuncio": "DOC_CN",
-   "fecha_ultimo_anuncio": "2026-09-07",
-   "anuncios": [
-    {
-     "tipo": "DOC_CN",
-     "medio": "PCPCM – Perfil contratante",
-     "fecha": "2026-09-07"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-09-07"
-    }
-   ],
-   "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
-   "estado_anterior": "EV",
-   "updated_anterior": "2026-11-10T10:11:10.545+01:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Pendiente de adjudicación",
-   "tipo_contrato_label": "Suministros",
-   "procedimiento_label": "Abierto",
-   "resultado_label": "",
-   "ultimo_anuncio_label": "Anuncio de licitación",
-   "organo_actividad_label": "",
-   "sector": "Comunidades autónomas",
-   "administracion": "Comunidad de Madrid",
-   "entidad": "Consejería de Medio Ambiente, Agricultura e Interior",
-   "novedad": "actualizado",
-   "motivos": {
-    "tecnologia": "CPV 72268000",
-    "tamano": "133.380 €",
-    "cercania": "lugar de ejecución ES300",
-    "nube": "saas"
-   }
-  }
- ],
+ "nuevas": [],
  "historico": [
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963220",
@@ -1194,7 +65,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-19T13:26:15.302+01:00",
    "baja_fecha": "",
@@ -1208,7 +79,7 @@
    "sector": "Comunidades autónomas",
    "administracion": "Comunidad de Madrid",
    "entidad": "Consejería de Presidencia, Justicia y Administración Local",
-   "novedad": "actualizado",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72268000",
     "cercania": "lugar de ejecución ES300",
@@ -1285,7 +156,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-17T13:11:33.787+01:00",
    "baja_fecha": "",
@@ -1299,7 +170,7 @@
    "sector": "Comunidades autónomas",
    "administracion": "Gobierno Vasco",
    "entidad": "LANTIK",
-   "novedad": "actualizado",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
     "tamano": "1.357.411 €",
@@ -1386,7 +257,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-17T11:42:20.101+01:00",
    "baja_fecha": "",
@@ -1400,7 +271,7 @@
    "sector": "Otras entidades del sector público",
    "administracion": "SOCIEDADES, FUNDACIONES Y CONSORCIOS COMUNIDADES AUTÓNOMAS",
    "entidad": "Canarias › Promotur Turismo Canarias S.A.",
-   "novedad": "actualizado",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72000000",
     "nube": "nube"
@@ -1471,7 +342,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-19T12:34:39.000+02:00",
    "baja_fecha": "",
@@ -1485,7 +356,7 @@
    "sector": "Entidades locales",
    "administracion": "Galicia",
    "entidad": "Ourense › Ayuntamientos › Pereiro de Aguiar, O",
-   "novedad": "actualizado",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
     "tamano": "142.600 €",
@@ -1562,7 +433,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-30T08:31:13.540+01:00",
    "baja_fecha": "",
@@ -1576,7 +447,7 @@
    "sector": "Entidades locales",
    "administracion": "Comunidad Valenciana",
    "entidad": "Alicante › Ayuntamientos › Villena",
-   "novedad": "actualizado",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
     "tamano": "326.545 €",
@@ -1643,7 +514,7 @@
     }
    ],
    "first_seen_at": "2026-10-29T07:16:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-24T13:24:38.452+01:00",
    "baja_fecha": "",
@@ -1657,7 +528,7 @@
    "sector": "Otras entidades del sector público",
    "administracion": "INSTITUCIONES INDEPENDIENTES",
    "entidad": "Aragón",
-   "novedad": "actualizado",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72600000",
     "nube": "saas"
@@ -1723,7 +594,7 @@
     }
    ],
    "first_seen_at": "2026-11-28T06:51:05+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1737,7 +608,7 @@
    "sector": "Entidades locales",
    "administracion": "Andalucía",
    "entidad": "Cádiz › Ayuntamientos › Tarifa",
-   "novedad": "nuevo",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72267100",
     "nube": "saas"
@@ -1823,7 +694,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-02T11:11:28.360+01:00",
    "baja_fecha": "",
@@ -1837,7 +708,7 @@
    "sector": "Comunidades autónomas",
    "administracion": "Gobierno Vasco",
    "entidad": "Centro de Cálculo de Álava, S.A.",
-   "novedad": "actualizado",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
     "nube": "nube"
@@ -1903,7 +774,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-18T13:11:19.521+01:00",
    "baja_fecha": "",
@@ -1917,7 +788,7 @@
    "sector": "Otras entidades del sector público",
    "administracion": "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
    "entidad": "Andalucía › Sevilla › Empresa Metropolitana de Abastecimiento y Saneamiento de Aguas de Sevilla S.A. (EMASESA)",
-   "novedad": "actualizado",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48218000",
     "nube": "cloud"
@@ -1983,7 +854,7 @@
     }
    ],
    "first_seen_at": "2026-11-14T06:43:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-13T10:24:49.812+01:00",
    "baja_fecha": "",
@@ -1997,7 +868,7 @@
    "sector": "Entidades locales",
    "administracion": "Aragón",
    "entidad": "Huesca › Ayuntamientos › Huesca",
-   "novedad": "actualizado",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48450000",
     "nube": "saas"
@@ -2068,7 +939,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:34+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-05T10:09:27.212+01:00",
    "baja_fecha": "",
@@ -2082,7 +953,7 @@
    "sector": "Otras entidades del sector público",
    "administracion": "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES",
    "entidad": "Ministerio de Transportes y Movilidad Sostenible › ENAIRE",
-   "novedad": "actualizado",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72212218",
     "tamano": "544.667 €",
@@ -2160,7 +1031,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-02T10:02:59.423+01:00",
    "baja_fecha": "",
@@ -2174,7 +1045,7 @@
    "sector": "Comunidades autónomas",
    "administracion": "Generalitat de Catalunya",
    "entidad": "Departament de la Presidència",
-   "novedad": "actualizado",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72000000",
     "nube": "nube publica"
@@ -2240,7 +1111,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-10T10:11:10.545+01:00",
    "baja_fecha": "",
@@ -2254,7 +1125,7 @@
    "sector": "Comunidades autónomas",
    "administracion": "Comunidad de Madrid",
    "entidad": "Consejería de Medio Ambiente, Agricultura e Interior",
-   "novedad": "actualizado",
+   "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72268000",
     "tamano": "133.380 €",
@@ -2322,7 +1193,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-04T18:01:30.866+01:00",
    "baja_fecha": "",
@@ -2402,7 +1273,7 @@
     }
    ],
    "first_seen_at": "2026-10-27T07:19:32+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-19T14:05:20.335+01:00",
    "baja_fecha": "",
@@ -2477,7 +1348,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -2559,7 +1430,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -2640,7 +1511,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -2716,7 +1587,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-30T14:07:35.465+01:00",
    "baja_fecha": "",
@@ -2807,7 +1678,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-09T12:54:54.413+02:00",
    "baja_fecha": "",
@@ -2892,7 +1763,7 @@
     }
    ],
    "first_seen_at": "2026-11-05T06:42:35+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-04T12:59:04.279+01:00",
    "baja_fecha": "",
@@ -2977,7 +1848,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:17:49+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3057,7 +1928,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3142,7 +2013,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-16T15:26:10.278+01:00",
    "baja_fecha": "",
@@ -3222,7 +2093,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3297,7 +2168,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-13T10:02:55.716+01:00",
    "baja_fecha": "",
@@ -3379,7 +2250,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:17:49+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3455,7 +2326,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:17:49+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3535,7 +2406,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3615,7 +2486,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:50:50+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-20T10:59:01.314+01:00",
    "baja_fecha": "",
@@ -3706,7 +2577,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3801,7 +2672,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3881,7 +2752,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:55:16+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-16T12:23:35.223+01:00",
    "baja_fecha": "",
@@ -3961,7 +2832,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4041,7 +2912,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4127,7 +2998,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-10T13:08:52.930+01:00",
    "baja_fecha": "",
@@ -4252,7 +3123,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-23T08:31:36.570+01:00",
    "baja_fecha": "",
@@ -4339,7 +3210,7 @@
     }
    ],
    "first_seen_at": "2026-11-13T06:48:23+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-23T12:21:21.157+01:00",
    "baja_fecha": "",
@@ -4430,7 +3301,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-11T15:39:05.236+01:00",
    "baja_fecha": "",
@@ -4510,7 +3381,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-19T14:13:28.017+01:00",
    "baja_fecha": "",
@@ -4596,7 +3467,7 @@
     }
    ],
    "first_seen_at": "2026-10-30T07:07:32+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-16T14:02:59.974+01:00",
    "baja_fecha": "",
@@ -4677,7 +3548,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-13T12:26:56.698+02:00",
    "baja_fecha": "",
@@ -4762,7 +3633,7 @@
     }
    ],
    "first_seen_at": "2026-10-28T07:17:17+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-27T16:02:15.751+01:00",
    "baja_fecha": "",
@@ -4842,7 +3713,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4923,7 +3794,7 @@
     }
    ],
    "first_seen_at": "2026-11-03T06:47:27+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-02T11:17:27.851+01:00",
    "baja_fecha": "",
@@ -5013,7 +3884,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-04T12:49:49.725+01:00",
    "baja_fecha": "",
@@ -5093,7 +3964,7 @@
     }
    ],
    "first_seen_at": "2026-11-26T06:55:39+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -5179,7 +4050,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-21T08:53:24.049+02:00",
    "baja_fecha": "",
@@ -5284,7 +4155,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -5374,7 +4245,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-18T09:18:38.031+01:00",
    "baja_fecha": "",
@@ -5455,7 +4326,7 @@
     }
    ],
    "first_seen_at": "2026-10-29T07:16:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-12T10:23:01.141+01:00",
    "baja_fecha": "",
@@ -5536,7 +4407,7 @@
     }
    ],
    "first_seen_at": "2026-10-24T07:11:19+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-26T11:00:03.897+01:00",
    "baja_fecha": "",
@@ -5632,7 +4503,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-09T12:08:54.890+01:00",
    "baja_fecha": "",
@@ -5712,7 +4583,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -5803,7 +4674,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-20T10:49:13.112+01:00",
    "baja_fecha": "",
@@ -5888,7 +4759,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-19T09:00:00.000+02:00",
    "baja_fecha": "2026-10-13T08:35:08.087+02:00",
@@ -5979,7 +4850,7 @@
     }
    ],
    "first_seen_at": "2026-10-29T07:16:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-23T13:55:05.092+01:00",
    "baja_fecha": "",
@@ -6060,7 +4931,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-05T12:41:06.194+01:00",
    "baja_fecha": "",
@@ -6136,7 +5007,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -6217,7 +5088,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -6292,7 +5163,7 @@
     }
    ],
    "first_seen_at": "2026-11-26T06:55:39+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -6377,7 +5248,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-16T13:50:18.465+01:00",
    "baja_fecha": "",
@@ -6477,7 +5348,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-06T09:00:00.000+01:00",
    "baja_fecha": "",
@@ -6553,7 +5424,7 @@
     }
    ],
    "first_seen_at": "2026-10-27T07:19:32+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-26T12:05:07.445+01:00",
    "baja_fecha": "",
@@ -6643,7 +5514,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-23T11:16:48.498+01:00",
    "baja_fecha": "",
@@ -6738,7 +5609,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-06T14:00:25.615+01:00",
    "baja_fecha": "",
@@ -6838,7 +5709,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-09T13:30:27.167+01:00",
    "baja_fecha": "",
@@ -6924,7 +5795,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-19T14:03:50.987+01:00",
    "baja_fecha": "",
@@ -7019,7 +5890,7 @@
     }
    ],
    "first_seen_at": "2026-10-27T07:17:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-23T10:12:17.757+01:00",
    "baja_fecha": "",
@@ -7096,7 +5967,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-18T14:05:39.747+01:00",
    "baja_fecha": "",
@@ -7177,7 +6048,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-21T12:30:49.708+02:00",
    "baja_fecha": "",
@@ -7252,7 +6123,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-19T14:18:08.199+01:00",
    "baja_fecha": "",
@@ -7338,7 +6209,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-06T13:41:58.614+02:00",
    "baja_fecha": "",
@@ -7419,7 +6290,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-16T14:50:42.024+01:00",
    "baja_fecha": "",
@@ -7495,7 +6366,7 @@
     }
    ],
    "first_seen_at": "2026-11-24T06:55:27+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -7580,7 +6451,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-04T10:03:45.734+01:00",
    "baja_fecha": "",
@@ -7660,7 +6531,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-20T14:06:06.928+01:00",
    "baja_fecha": "",
@@ -7745,7 +6616,7 @@
     }
    ],
    "first_seen_at": "2026-11-03T06:47:27+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-16T14:16:16.872+01:00",
    "baja_fecha": "",
@@ -7825,7 +6696,7 @@
     }
    ],
    "first_seen_at": "2026-11-24T06:53:51+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -7901,7 +6772,7 @@
     }
    ],
    "first_seen_at": "2026-11-24T06:53:51+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -7982,7 +6853,7 @@
     }
    ],
    "first_seen_at": "2026-11-24T06:53:51+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -8057,7 +6928,7 @@
     }
    ],
    "first_seen_at": "2026-11-24T06:53:51+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -8137,7 +7008,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-26T12:17:07.524+01:00",
    "baja_fecha": "",
@@ -8217,7 +7088,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-06T09:41:24.252+01:00",
    "baja_fecha": "",
@@ -8292,7 +7163,7 @@
     }
    ],
    "first_seen_at": "2026-11-24T06:55:27+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -8387,7 +7258,7 @@
     }
    ],
    "first_seen_at": "2026-11-11T06:47:51+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-10T17:01:59.412+01:00",
    "baja_fecha": "",
@@ -8478,7 +7349,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-11T13:35:25.495+01:00",
    "baja_fecha": "",
@@ -8560,7 +7431,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-05T14:24:58.980+01:00",
    "baja_fecha": "",
@@ -8650,7 +7521,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-19T10:56:07.795+02:00",
    "baja_fecha": "",
@@ -8736,7 +7607,7 @@
     }
    ],
    "first_seen_at": "2026-11-23T07:05:07+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-22T07:56:40.311+01:00",
    "baja_fecha": "",
@@ -8818,7 +7689,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-18T11:44:58.593+01:00",
    "baja_fecha": "",
@@ -8903,7 +7774,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:33+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-05T22:00:02.197+01:00",
    "baja_fecha": "",
@@ -8983,7 +7854,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:52:12+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -9058,7 +7929,7 @@
     }
    ],
    "first_seen_at": "2026-11-07T06:40:40+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-06T13:59:41.420+01:00",
    "baja_fecha": "",
@@ -9138,7 +8009,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-16T10:05:32.031+01:00",
    "baja_fecha": "",
@@ -9244,7 +8115,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:50:50+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -9330,7 +8201,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-06T09:30:44.944+01:00",
    "baja_fecha": "",
@@ -9431,7 +8302,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-23T10:36:44.821+02:00",
    "baja_fecha": "",
@@ -9513,7 +8384,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-19T12:24:25.995+01:00",
    "baja_fecha": "",
@@ -9609,7 +8480,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-16T13:11:31.186+01:00",
    "baja_fecha": "",
@@ -9689,7 +8560,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:50:50+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -9781,7 +8652,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-17T11:15:55.383+01:00",
    "baja_fecha": "",
@@ -9856,7 +8727,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:50:50+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -9941,7 +8812,7 @@
     }
    ],
    "first_seen_at": "2026-10-29T07:20:07+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-28T12:02:25.956+01:00",
    "baja_fecha": "",
@@ -10016,7 +8887,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:52:12+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -10091,7 +8962,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-19T13:42:05.849+01:00",
    "baja_fecha": "",
@@ -10182,7 +9053,7 @@
     }
    ],
    "first_seen_at": "2026-11-03T06:47:27+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-02T10:39:46.342+01:00",
    "baja_fecha": "",
@@ -10272,7 +9143,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-16T08:41:08.499+02:00",
    "baja_fecha": "",
@@ -10367,7 +9238,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:50:50+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -10457,7 +9328,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-13T12:19:20.761+01:00",
    "baja_fecha": "",
@@ -10547,7 +9418,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-18T11:53:11.853+01:00",
    "baja_fecha": "",
@@ -10658,7 +9529,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-10-21T09:14:21.677+02:00",
    "baja_fecha": "",
@@ -10760,7 +9631,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-22T17:18:57.737+02:00",
    "baja_fecha": "",
@@ -10847,7 +9718,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-19T12:55:54.867+01:00",
    "baja_fecha": "",
@@ -10934,7 +9805,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:50:50+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11015,7 +9886,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11122,7 +9993,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-07T17:41:31.696+02:00",
    "baja_fecha": "",
@@ -11197,7 +10068,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11287,7 +10158,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-03T09:18:57.015+01:00",
    "baja_fecha": "",
@@ -11364,7 +10235,7 @@
     }
    ],
    "first_seen_at": "2026-10-28T07:17:17+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-13T16:03:30.188+01:00",
    "baja_fecha": "",
@@ -11464,7 +10335,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-02T08:18:38.566+01:00",
    "baja_fecha": "",
@@ -11540,7 +10411,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11640,7 +10511,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11720,7 +10591,7 @@
     }
    ],
    "first_seen_at": "2026-10-30T07:04:43+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-29T13:17:35.001+01:00",
    "baja_fecha": "",
@@ -11800,7 +10671,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-07T14:29:21.160+02:00",
    "baja_fecha": "",
@@ -11885,7 +10756,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-19T09:03:59.354+02:00",
    "baja_fecha": "",
@@ -11986,7 +10857,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-14T10:25:31.195+02:00",
    "baja_fecha": "",
@@ -12082,7 +10953,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-09T12:04:03.863+01:00",
    "baja_fecha": "",
@@ -12183,7 +11054,7 @@
     }
    ],
    "first_seen_at": "2026-11-02T06:53:12+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-12T09:00:00.000+01:00",
    "baja_fecha": "",
@@ -12284,7 +11155,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-08T14:50:45.268+02:00",
    "baja_fecha": "",
@@ -12370,7 +11241,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:55:16+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-17T09:15:11.891+01:00",
    "baja_fecha": "",
@@ -12447,7 +11318,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-09T15:41:21.227+01:00",
    "baja_fecha": "",
@@ -12527,7 +11398,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-27T12:56:04.178+01:00",
    "baja_fecha": "",
@@ -12618,7 +11489,7 @@
     }
    ],
    "first_seen_at": "2026-10-24T07:11:19+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-05T13:32:56.293+01:00",
    "baja_fecha": "",
@@ -12699,7 +11570,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -12790,7 +11661,7 @@
     }
    ],
    "first_seen_at": "2026-11-05T06:42:52+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-04T07:25:58.684+01:00",
    "baja_fecha": "",
@@ -12867,7 +11738,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T07:02:37+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-02T12:02:31.120+01:00",
    "baja_fecha": "",
@@ -12953,7 +11824,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-08T16:05:28.410+02:00",
    "baja_fecha": "",
@@ -13044,7 +11915,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-16T12:57:42.237+01:00",
    "baja_fecha": "",
@@ -13135,7 +12006,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -13210,7 +12081,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -13311,7 +12182,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -13392,7 +12263,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -13468,7 +12339,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-11T16:03:11.499+01:00",
    "baja_fecha": "",
@@ -13543,7 +12414,7 @@
     }
    ],
    "first_seen_at": "2026-10-30T07:07:32+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-29T14:09:10.541+01:00",
    "baja_fecha": "",
@@ -13617,7 +12488,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -13692,7 +12563,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -13778,7 +12649,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-05T13:54:36.888+02:00",
    "baja_fecha": "",
@@ -13859,7 +12730,7 @@
     }
    ],
    "first_seen_at": "2026-11-11T06:47:51+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-13T11:23:50.218+01:00",
    "baja_fecha": "",
@@ -13945,7 +12816,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-30T14:09:47.452+01:00",
    "baja_fecha": "",
@@ -14051,7 +12922,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-14T21:16:33.068+02:00",
    "baja_fecha": "",
@@ -14142,7 +13013,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-27T09:06:46.298+01:00",
    "baja_fecha": "",
@@ -14224,7 +13095,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -14311,7 +13182,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-21T14:02:21.911+02:00",
    "baja_fecha": "",
@@ -14391,7 +13262,7 @@
     }
    ],
    "first_seen_at": "2026-10-30T07:04:43+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-12T14:46:33.554+01:00",
    "baja_fecha": "",
@@ -14481,7 +13352,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-19T11:54:02.776+02:00",
    "baja_fecha": "",
@@ -14557,7 +13428,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:55:16+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -14632,7 +13503,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-11T14:05:11.008+01:00",
    "baja_fecha": "",
@@ -14792,7 +13663,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-10T09:15:45.385+01:00",
    "baja_fecha": "",
@@ -14873,7 +13744,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-30T13:52:09.940+01:00",
    "baja_fecha": "",
@@ -14953,7 +13824,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:56:37+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -15063,7 +13934,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:55:16+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -15138,7 +14009,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:56:37+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -15217,7 +14088,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:55:16+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -15308,7 +14179,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-04T15:29:02.114+01:00",
    "baja_fecha": "",
@@ -15398,7 +14269,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-11T12:18:10.638+01:00",
    "baja_fecha": "",
@@ -15484,7 +14355,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-13T16:03:14.547+01:00",
    "baja_fecha": "",
@@ -15574,7 +14445,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-14T11:06:49.566+02:00",
    "baja_fecha": "",
@@ -15675,7 +14546,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-21T15:12:10.337+02:00",
    "baja_fecha": "",
@@ -15756,7 +14627,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:55:16+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -15852,7 +14723,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-15T16:10:29.775+01:00",
    "baja_fecha": "",
@@ -15938,7 +14809,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-05T09:32:06.697+01:00",
    "baja_fecha": "",
@@ -16018,7 +14889,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-19T10:06:15.384+02:00",
    "baja_fecha": "",
@@ -16098,7 +14969,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:55:16+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -16174,7 +15045,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-23T14:07:49.832+02:00",
    "baja_fecha": "",
@@ -16255,7 +15126,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-20T07:36:02.486+02:00",
    "baja_fecha": "",
@@ -16360,7 +15231,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-09T12:06:11.426+02:00",
    "baja_fecha": "",
@@ -16446,7 +15317,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-12T11:23:50.104+01:00",
    "baja_fecha": "",
@@ -16527,7 +15398,7 @@
     }
    ],
    "first_seen_at": "2026-11-14T06:43:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -16607,7 +15478,7 @@
     }
    ],
    "first_seen_at": "2026-11-14T06:44:13+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -16692,7 +15563,7 @@
     }
    ],
    "first_seen_at": "2026-11-14T06:43:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -16768,7 +15639,7 @@
     }
    ],
    "first_seen_at": "2026-11-14T06:43:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -16843,7 +15714,7 @@
     }
    ],
    "first_seen_at": "2026-11-14T06:43:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -16949,7 +15820,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-23T09:21:33.240+02:00",
    "baja_fecha": "",
@@ -17030,7 +15901,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-20T10:24:56.876+02:00",
    "baja_fecha": "",
@@ -17111,7 +15982,7 @@
     }
    ],
    "first_seen_at": "2026-11-14T06:43:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -17193,7 +16064,7 @@
     }
    ],
    "first_seen_at": "2026-11-14T06:43:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -17275,7 +16146,7 @@
     }
    ],
    "first_seen_at": "2026-11-14T06:43:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -17357,7 +16228,7 @@
     }
    ],
    "first_seen_at": "2026-11-14T06:43:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -17453,7 +16324,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-09T12:25:12.253+01:00",
    "baja_fecha": "",
@@ -17534,7 +16405,7 @@
     }
    ],
    "first_seen_at": "2026-11-13T06:48:23+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PRE",
    "updated_anterior": "2026-11-12T12:31:59.124+01:00",
    "baja_fecha": "",
@@ -17620,7 +16491,7 @@
     }
    ],
    "first_seen_at": "2026-11-12T06:50:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-11T18:25:38.275+01:00",
    "baja_fecha": "",
@@ -17701,7 +16572,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-21T11:13:55.321+02:00",
    "baja_fecha": "",
@@ -17776,7 +16647,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-03T14:24:31.192+01:00",
    "baja_fecha": "",
@@ -17851,7 +16722,7 @@
     }
    ],
    "first_seen_at": "2026-11-13T06:49:13+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -17936,7 +16807,7 @@
     }
    ],
    "first_seen_at": "2026-11-07T06:40:40+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-06T13:08:39.315+01:00",
    "baja_fecha": "",
@@ -18016,7 +16887,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-05T09:52:59.655+01:00",
    "baja_fecha": "",
@@ -18096,7 +16967,7 @@
     }
    ],
    "first_seen_at": "2026-11-13T06:49:13+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -18176,7 +17047,7 @@
     }
    ],
    "first_seen_at": "2026-11-13T06:48:23+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -18271,7 +17142,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-03T10:27:09.471+01:00",
    "baja_fecha": "",
@@ -18353,7 +17224,7 @@
     }
    ],
    "first_seen_at": "2026-11-13T06:48:23+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -18452,7 +17323,7 @@
     }
    ],
    "first_seen_at": "2026-11-13T06:48:23+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -18539,7 +17410,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-05T09:36:40.649+01:00",
    "baja_fecha": "",
@@ -18625,7 +17496,7 @@
     }
    ],
    "first_seen_at": "2026-11-12T06:51:32+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -18710,7 +17581,7 @@
     }
    ],
    "first_seen_at": "2026-11-11T06:47:51+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-10T14:49:16.207+01:00",
    "baja_fecha": "",
@@ -18790,7 +17661,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-22T13:02:14.998+02:00",
    "baja_fecha": "",
@@ -18875,7 +17746,7 @@
     }
    ],
    "first_seen_at": "2026-11-12T06:51:32+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -18955,7 +17826,7 @@
     }
    ],
    "first_seen_at": "2026-11-12T06:51:32+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -19035,7 +17906,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-03T16:03:01.226+01:00",
    "baja_fecha": "",
@@ -19121,7 +17992,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-05T16:03:36.044+01:00",
    "baja_fecha": "",
@@ -19206,7 +18077,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-04T09:04:42.513+01:00",
    "baja_fecha": "",
@@ -19312,7 +18183,7 @@
     }
    ],
    "first_seen_at": "2026-11-12T06:50:33+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -19418,7 +18289,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-14T10:56:52.088+02:00",
    "baja_fecha": "",
@@ -19499,7 +18370,7 @@
     }
    ],
    "first_seen_at": "2026-10-27T07:19:32+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-26T13:26:32.093+01:00",
    "baja_fecha": "",
@@ -19585,7 +18456,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-09T19:09:21.918+01:00",
    "baja_fecha": "",
@@ -19677,7 +18548,7 @@
     }
    ],
    "first_seen_at": "2026-11-07T06:40:40+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-06T14:16:55.409+01:00",
    "baja_fecha": "",
@@ -19778,7 +18649,7 @@
     }
    ],
    "first_seen_at": "2026-10-28T07:13:56+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-29T11:13:04.611+01:00",
    "baja_fecha": "",
@@ -19859,7 +18730,7 @@
     }
    ],
    "first_seen_at": "2026-11-11T06:47:51+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -19959,7 +18830,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-20T13:26:43.613+02:00",
    "baja_fecha": "",
@@ -20045,7 +18916,7 @@
     }
    ],
    "first_seen_at": "2026-11-11T06:48:48+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -20130,7 +19001,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-09T10:02:38.756+01:00",
    "baja_fecha": "",
@@ -20211,7 +19082,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-14T11:59:37.005+02:00",
    "baja_fecha": "",
@@ -20301,7 +19172,7 @@
     }
    ],
    "first_seen_at": "2026-11-10T06:45:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-09T10:36:42.280+01:00",
    "baja_fecha": "",
@@ -20386,7 +19257,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:33+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-05T16:03:40.162+01:00",
    "baja_fecha": "",
@@ -20475,7 +19346,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-05T16:33:51.883+01:00",
    "baja_fecha": "",
@@ -20556,7 +19427,7 @@
     }
    ],
    "first_seen_at": "2026-11-10T06:45:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -20647,7 +19518,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-03T12:15:38.065+01:00",
    "baja_fecha": "",
@@ -20732,7 +19603,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-06T14:05:14.494+01:00",
    "baja_fecha": "",
@@ -20807,7 +19678,7 @@
     }
    ],
    "first_seen_at": "2026-11-10T06:46:14+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -20893,7 +19764,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:33+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-05T16:03:18.839+01:00",
    "baja_fecha": "",
@@ -20983,7 +19854,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-20T16:29:13.856+02:00",
    "baja_fecha": "",
@@ -21063,7 +19934,7 @@
     }
    ],
    "first_seen_at": "2026-11-10T06:45:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -21173,7 +20044,7 @@
     }
    ],
    "first_seen_at": "2026-11-10T06:45:31+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -21274,7 +20145,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-05T09:31:58.303+01:00",
    "baja_fecha": "",
@@ -21370,7 +20241,7 @@
     }
    ],
    "first_seen_at": "2026-11-05T06:42:35+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-04T09:54:25.261+01:00",
    "baja_fecha": "",
@@ -21445,7 +20316,7 @@
     }
    ],
    "first_seen_at": "2026-11-08T06:39:42+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -21531,7 +20402,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-09T14:06:38.246+02:00",
    "baja_fecha": "",
@@ -21631,7 +20502,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-13T11:11:31.472+02:00",
    "baja_fecha": "",
@@ -21722,7 +20593,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-01T13:01:09.771+02:00",
    "baja_fecha": "",
@@ -21798,7 +20669,7 @@
     }
    ],
    "first_seen_at": "2026-11-07T06:40:40+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -21883,7 +20754,7 @@
     }
    ],
    "first_seen_at": "2026-11-07T06:40:40+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -21960,7 +20831,7 @@
     }
    ],
    "first_seen_at": "2026-11-07T06:40:40+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -22047,7 +20918,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-28T14:23:44.063+01:00",
    "baja_fecha": "",
@@ -22124,7 +20995,7 @@
     }
    ],
    "first_seen_at": "2026-11-07T06:40:40+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -22204,7 +21075,7 @@
     }
    ],
    "first_seen_at": "2026-11-07T06:40:40+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -22294,7 +21165,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-15T12:07:03.445+02:00",
    "baja_fecha": "",
@@ -22425,7 +21296,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -22531,7 +21402,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-05T12:10:36.335+02:00",
    "baja_fecha": "",
@@ -22611,7 +21482,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:33+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -22700,7 +21571,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-09-30T16:04:29.877+02:00",
    "baja_fecha": "",
@@ -22781,7 +21652,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -22861,7 +21732,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -22936,7 +21807,7 @@
     }
    ],
    "first_seen_at": "2026-11-05T06:42:52+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -23036,7 +21907,7 @@
     }
    ],
    "first_seen_at": "2026-11-05T06:42:52+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -23118,7 +21989,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-07T15:43:41.403+02:00",
    "baja_fecha": "",
@@ -23209,7 +22080,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-15T10:13:22.356+02:00",
    "baja_fecha": "",
@@ -23285,7 +22156,7 @@
     }
    ],
    "first_seen_at": "2026-11-05T06:42:52+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -23365,7 +22236,7 @@
     }
    ],
    "first_seen_at": "2026-10-24T07:11:19+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-23T13:12:19.708+02:00",
    "baja_fecha": "",
@@ -23446,7 +22317,7 @@
     }
    ],
    "first_seen_at": "2026-11-05T06:42:52+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -23542,7 +22413,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-16T07:46:00.271+02:00",
    "baja_fecha": "",
@@ -23624,7 +22495,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-26T10:10:54.684+01:00",
    "baja_fecha": "",
@@ -23709,7 +22580,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-13T12:06:06.287+02:00",
    "baja_fecha": "",
@@ -23815,7 +22686,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-03T10:35:50.951+01:00",
    "baja_fecha": "",
@@ -23912,7 +22783,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-27T15:11:44.721+01:00",
    "baja_fecha": "",
@@ -24142,7 +23013,7 @@
     }
    ],
    "first_seen_at": "2026-11-01T06:43:15+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-03T11:47:58.077+01:00",
    "baja_fecha": "",
@@ -24224,7 +23095,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-27T18:56:06.651+01:00",
    "baja_fecha": "",
@@ -24305,7 +23176,7 @@
     }
    ],
    "first_seen_at": "2026-11-03T06:48:05+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-02T14:04:57.979+01:00",
    "baja_fecha": "",
@@ -24390,7 +23261,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -24466,7 +23337,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -24541,7 +23412,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -24692,7 +23563,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-29T15:11:30.915+01:00",
    "baja_fecha": "",
@@ -24778,7 +23649,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-22T11:33:58.194+02:00",
    "baja_fecha": "",
@@ -24864,7 +23735,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-27T18:00:51.584+01:00",
    "baja_fecha": "",
@@ -24959,7 +23830,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-20T12:44:24.732+02:00",
    "baja_fecha": "",
@@ -25049,7 +23920,7 @@
     }
    ],
    "first_seen_at": "2026-11-03T06:47:27+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-02T11:15:29.770+01:00",
    "baja_fecha": "",
@@ -25134,7 +24005,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T07:02:37+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-30T10:03:52.850+01:00",
    "baja_fecha": "",
@@ -25214,7 +24085,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -25315,7 +24186,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-02T10:59:47.761+01:00",
    "baja_fecha": "",
@@ -25406,7 +24277,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-30T14:22:13.856+01:00",
    "baja_fecha": "",
@@ -25482,7 +24353,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:34+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -25573,7 +24444,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-02T12:03:41.871+01:00",
    "baja_fecha": "",
@@ -25659,7 +24530,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-30T16:05:17.708+01:00",
    "baja_fecha": "",
@@ -25739,7 +24610,7 @@
     }
    ],
    "first_seen_at": "2026-11-03T06:48:05+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -25829,7 +24700,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-02T12:25:50.073+02:00",
    "baja_fecha": "",
@@ -25930,7 +24801,7 @@
     }
    ],
    "first_seen_at": "2026-11-02T06:53:12+00:00",
-   "last_seen_at": "2026-11-28T06:51:05+00:00",
+   "last_seen_at": "2026-11-29T06:46:49+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-01T09:57:55.648+01:00",
    "baja_fecha": "",
@@ -26021,7 +24892,7 @@
     }
    ],
    "first_seen_at": "2026-11-03T06:48:05+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -26107,7 +24978,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-21T20:01:12.815+02:00",
    "baja_fecha": "",
@@ -26182,7 +25053,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T07:02:37+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -26262,7 +25133,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-11-28T06:52:29+00:00",
+   "last_seen_at": "2026-11-29T06:47:38+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-26T13:42:11.333+01:00",
    "baja_fecha": "",
