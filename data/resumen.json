@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-01T08:13:25+00:00",
- "ultima_actualizacion": "2026-12-01T08:13:25+00:00",
+ "generado": "2026-12-02T07:12:16+00:00",
+ "ultima_actualizacion": "2026-12-02T07:12:16+00:00",
  "base_de_datos": {
-  "total": 88187,
+  "total": 88579,
   "por_fuente": {
-   "agregadas": 25651,
+   "agregadas": 26043,
    "placsp": 62536
   },
   "updated_min": "2026-09-29T15:00:11.557+02:00",
-  "updated_max": "2026-12-01T02:00:04.334+01:00"
+  "updated_max": "2026-12-02T01:00:08.593+01:00"
  },
  "ventana_dias": 30,
- "seleccionadas": 612,
+ "seleccionadas": 615,
  "novedades_ultima_ejecucion": {
-  "nuevo": 1353,
-  "actualizado": 2622,
+  "nuevo": 392,
+  "actualizado": 781,
   "baja": 4
  },
- "alertas_nube": 449,
+ "alertas_nube": 454,
  "por_administracion": {
   "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES": 191,
-  "Comunidad de Madrid": 124,
+  "Comunidad de Madrid": 127,
   "Ministerio de Defensa": 59,
   "Ministerio de Hacienda": 57,
   "MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL": 23,
@@ -48,6 +48,46 @@
   "SOCIEDADES, FUNDACIONES Y CONSORCIOS COMUNIDADES AUTÓNOMAS": 1
  },
  "ejecuciones": [
+  {
+   "ejecutado_en": "2026-12-02T07:12:16+00:00",
+   "fuente": "agregadas",
+   "periodo": "202612",
+   "entradas": 2411,
+   "expedientes": 2277,
+   "nuevos": 392,
+   "actualizados": 781,
+   "bajas": 0
+  },
+  {
+   "ejecutado_en": "2026-12-02T07:12:06+00:00",
+   "fuente": "agregadas",
+   "periodo": "202611",
+   "entradas": 24245,
+   "expedientes": 15398,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 0
+  },
+  {
+   "ejecutado_en": "2026-12-02T07:10:55+00:00",
+   "fuente": "placsp",
+   "periodo": "202612",
+   "entradas": 183,
+   "expedientes": 183,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 0
+  },
+  {
+   "ejecutado_en": "2026-12-02T07:10:49+00:00",
+   "fuente": "placsp",
+   "periodo": "202611",
+   "entradas": 60554,
+   "expedientes": 39375,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 4
+  },
   {
    "ejecutado_en": "2026-12-01T08:05:28+00:00",
    "fuente": "agregadas",
@@ -207,46 +247,6 @@
    "nuevos": 885,
    "actualizados": 2133,
    "bajas": 9
-  },
-  {
-   "ejecutado_en": "2026-11-23T07:07:58+00:00",
-   "fuente": "agregadas",
-   "periodo": "202611",
-   "entradas": 17349,
-   "expedientes": 12202,
-   "nuevos": 10,
-   "actualizados": 7,
-   "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-11-23T07:05:49+00:00",
-   "fuente": "placsp",
-   "periodo": "202611",
-   "entradas": 43478,
-   "expedientes": 31021,
-   "nuevos": 98,
-   "actualizados": 73,
-   "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-11-22T06:46:26+00:00",
-   "fuente": "agregadas",
-   "periodo": "202611",
-   "entradas": 17332,
-   "expedientes": 12188,
-   "nuevos": 9,
-   "actualizados": 12,
-   "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-11-22T06:45:56+00:00",
-   "fuente": "placsp",
-   "periodo": "202611",
-   "entradas": 43307,
-   "expedientes": 30896,
-   "nuevos": 24,
-   "actualizados": 31,
-   "bajas": 0
   }
  ],
  "feeds": {
