@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-07T06:54:13+00:00",
+ "generado": "2026-12-08T06:44:12+00:00",
  "ventana_dias": 30,
- "total": 528,
+ "total": 526,
  "fuentes": {
   "agregadas": 64,
-  "placsp": 464
+  "placsp": 462
  },
  "licitaciones": [
   {
@@ -87,7 +87,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-29T10:25:57.489+01:00",
    "baja_fecha": "",
@@ -168,7 +168,7 @@
     }
    ],
    "first_seen_at": "2026-12-04T06:45:03+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -250,7 +250,7 @@
     }
    ],
    "first_seen_at": "2026-12-04T06:45:03+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -361,7 +361,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-01T08:26:17.637+01:00",
    "baja_fecha": "",
@@ -492,7 +492,7 @@
     }
    ],
    "first_seen_at": "2026-12-04T06:45:03+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -573,7 +573,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-27T08:41:22.340+01:00",
    "baja_fecha": "",
@@ -675,7 +675,7 @@
     }
    ],
    "first_seen_at": "2026-11-11T06:48:48+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-27T10:41:38.039+01:00",
    "baja_fecha": "",
@@ -796,7 +796,7 @@
     }
    ],
    "first_seen_at": "2026-11-28T06:52:29+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-27T14:12:32.836+01:00",
    "baja_fecha": "",
@@ -897,7 +897,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-19T12:42:10.262+01:00",
    "baja_fecha": "",
@@ -998,7 +998,7 @@
     }
    ],
    "first_seen_at": "2026-12-03T07:13:56+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1079,7 +1079,7 @@
     }
    ],
    "first_seen_at": "2026-12-03T07:13:56+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1180,7 +1180,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-26T13:11:14.656+01:00",
    "baja_fecha": "",
@@ -1261,7 +1261,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1362,7 +1362,7 @@
     }
    ],
    "first_seen_at": "2026-11-11T06:48:48+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-26T14:41:00.109+01:00",
    "baja_fecha": "",
@@ -1443,7 +1443,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1524,7 +1524,7 @@
     }
    ],
    "first_seen_at": "2026-11-13T06:49:13+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-01T00:25:53.099+01:00",
    "baja_fecha": "",
@@ -1615,7 +1615,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-18T10:41:12.338+01:00",
    "baja_fecha": "",
@@ -1706,7 +1706,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-20T08:41:54.715+01:00",
    "baja_fecha": "",
@@ -1787,7 +1787,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1873,7 +1873,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-07T06:54:07+00:00",
+   "last_seen_at": "2026-12-08T06:44:00+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-05T11:47:58.272+01:00",
    "baja_fecha": "",
@@ -1954,7 +1954,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T07:52:42+00:00",
-   "last_seen_at": "2026-12-07T06:54:07+00:00",
+   "last_seen_at": "2026-12-08T06:44:00+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -2035,7 +2035,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-07T06:54:07+00:00",
+   "last_seen_at": "2026-12-08T06:44:00+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-18T12:57:27.764+01:00",
    "baja_fecha": "",
@@ -2111,7 +2111,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T07:52:42+00:00",
-   "last_seen_at": "2026-12-07T06:54:07+00:00",
+   "last_seen_at": "2026-12-08T06:44:00+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -2207,7 +2207,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-07T06:54:07+00:00",
+   "last_seen_at": "2026-12-08T06:44:00+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-26T14:01:05.206+01:00",
    "baja_fecha": "",
@@ -2298,7 +2298,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-26T09:26:28.869+01:00",
    "baja_fecha": "",
@@ -4521,7 +4521,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-07T06:54:11+00:00",
+   "last_seen_at": "2026-12-08T06:44:09+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-24T08:56:02.255+01:00",
    "baja_fecha": "",
@@ -48610,198 +48610,6 @@
     "tecnologia": "CPV 72000000",
     "tamano": "462.810 €",
     "cercania": "lugar de ejecución ES300"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20292546",
-   "fuente": "placsp",
-   "expediente": "CPASU/2026/04",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gnJnKoyZHey9Hd5zqvq9cg%3D%3D",
-   "updated": "2026-11-07T18:30:18.130+01:00",
-   "titulo": "CPASU/2026/04: Adquisición de dispositivos portátiles ligeros con características avanzadas para los usuarios de la oficina móvil de la XIV Legislatura de la Asamblea de Madrid",
-   "objeto": "CPASU/2026/04: Adquisición de dispositivos portátiles ligeros con características avanzadas para los usuarios de la oficina móvil de la XIV Legislatura de la Asamblea de Madrid",
-   "estado": "EV",
-   "organo": "Mesa de la Asamblea de Madrid",
-   "organo_nif": "S7800006D",
-   "organo_dir3": "I00000081",
-   "organo_id_plataforma": "20938820137642",
-   "organo_tipo": "2",
-   "organo_actividad": "1",
-   "organo_ciudad": "Madrid",
-   "organo_cp": "28018",
-   "organo_perfil_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=8jNRuEZrl%2BwQK2TEfXGy%2BA%3D%3D",
-   "jerarquia": "Sector Público > OTRAS ENTIDADES DEL SECTOR PÚBLICO > INSTITUCIONES INDEPENDIENTES > Comunidad de Madrid > Asamblea de Madrid",
-   "plataforma_agregada": "",
-   "plataforma_agregada_id": "",
-   "valor_estimado": 650000.0,
-   "presupuesto_sin_iva": 650000.0,
-   "presupuesto_con_iva": 786500.0,
-   "tipo_contrato": "1",
-   "subtipo_contrato": "2",
-   "cpv": "30213100",
-   "cpvs": "30213100;30211400;72500000;51600000",
-   "lugar_nuts": "ES300",
-   "lugar_texto": "Madrid",
-   "lugar_ciudad": "",
-   "procedimiento": "1",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-10-19T14:00:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "",
-   "adjudicatario": "",
-   "adjudicatario_nif": "",
-   "importe_adjudicacion": null,
-   "num_licitadores": null,
-   "pliego_administrativo_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kUJ/0Ko0dvKez2pyHOspXDxq/a%2BraXDu1j4LiFR5y8RGUXnPHzItg58xe%2B7okG1wAACZUHgN8iusv4Yah4lR9KzaArD7Tyj3zHHomXSuooCCx2e6p7hqtlp2aFupgHMr",
-   "pliego_tecnico_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ejmjfkN2xrWQ3rwpe5i5BLcIEa/LLczD7myOrK7ipGKq9rc9B/cnF97TfZMuUmR6b8r2opE5dhLOz9LQ3Z2kDT3F47Z4YSMSsM4zvZ3Nddx7QB3HKyQaFUExmUVQCerk",
-   "fecha_primera_publicacion": "2026-08-13",
-   "fecha_anuncio_licitacion": "2026-10-04",
-   "ultimo_anuncio": "DOC_CN",
-   "fecha_ultimo_anuncio": "2026-10-05",
-   "anuncios": [
-    {
-     "tipo": "DOC_CN",
-     "medio": "DOUE",
-     "fecha": "2026-10-05"
-    },
-    {
-     "tipo": "DOC_PIN_RTL",
-     "medio": "DOUE",
-     "fecha": "2026-08-13"
-    },
-    {
-     "tipo": "DOC_CD",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-10-04"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-10-04"
-    },
-    {
-     "tipo": "DOC_PIN_RTL",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-08-13"
-    }
-   ],
-   "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-03T07:11:14+00:00",
-   "estado_anterior": "PUB",
-   "updated_anterior": "2026-10-09T14:28:28.533+02:00",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Pendiente de adjudicación",
-   "tipo_contrato_label": "Suministros",
-   "procedimiento_label": "Abierto",
-   "resultado_label": "",
-   "ultimo_anuncio_label": "Anuncio de licitación",
-   "organo_actividad_label": "Justicia",
-   "sector": "Otras entidades del sector público",
-   "administracion": "INSTITUCIONES INDEPENDIENTES",
-   "entidad": "Comunidad de Madrid › Asamblea de Madrid",
-   "novedad": null,
-   "motivos": {
-    "tecnologia": "CPV 72500000",
-    "tamano": "650.000 €",
-    "cercania": "lugar de ejecución ES300"
-   }
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18972629",
-   "fuente": "placsp",
-   "expediente": "2025/ETSAE0906/00004356E",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=glvNej9sKDz9pbnDwlaUlg%3D%3D",
-   "updated": "2026-11-07T09:29:42.753+01:00",
-   "titulo": "mantenimiento y adquisicion de repuestos del sistema de informacion del cenad de san gregorio (sicenad)",
-   "objeto": "mantenimiento y adquisicion de repuestos del sistema de informacion del cenad de san gregorio (sicenad)",
-   "estado": "RES",
-   "organo": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
-   "organo_nif": "S2800811H",
-   "organo_dir3": "EA0003089",
-   "organo_id_plataforma": "10000140000201",
-   "organo_tipo": "1",
-   "organo_actividad": "2",
-   "organo_ciudad": "Madrid",
-   "organo_cp": "28071",
-   "organo_perfil_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=rJ2tfh28XyQ%3D",
-   "jerarquia": "Sector Público > ADMINISTRACIÓN GENERAL DEL ESTADO > Ministerio de Defensa > Ejército de Tierra > JAE del Mando de Apoyo Logistico del Ejército de Tierra",
-   "plataforma_agregada": "",
-   "plataforma_agregada_id": "",
-   "valor_estimado": 1157024.8,
-   "presupuesto_sin_iva": 1157024.8,
-   "presupuesto_con_iva": 1400000.0,
-   "tipo_contrato": "2",
-   "subtipo_contrato": "1",
-   "cpv": "50312600",
-   "cpvs": "50312600",
-   "lugar_nuts": "ES30",
-   "lugar_texto": "Comunidad de Madrid",
-   "lugar_ciudad": "",
-   "procedimiento": "1",
-   "tramitacion": "1",
-   "plazo_presentacion": "2026-02-18T12:00:00",
-   "plazo_descripcion": "",
-   "num_lotes": 0,
-   "resultado": "3",
-   "adjudicatario": "",
-   "adjudicatario_nif": "",
-   "importe_adjudicacion": null,
-   "num_licitadores": 0,
-   "pliego_administrativo_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pjxXKbMQhI2llRlVOiZISCl5Vvf4v08xCsYiPBt95pMNuOM6IKjsJUDZXaIlS0NGPLnyH6FvtXORd%2BzvJ6f%2BITtkNKt/xz4JLlCBOvuw68qHAj0WEJrB5sP7amrh2jBD",
-   "pliego_tecnico_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=vdGpTpuCqJK0jwWOQ5LGM8NPyiWN0qdSaqaDiwNkfifD3LW5ThNA9TBW3Werv8i3JBT1f4GZOEeiTI0/TS%2BqaIRr3grphFDFv18eUMePLk33GVhXrFFqN7yFncy7YfRK",
-   "fecha_primera_publicacion": "2026-02-04",
-   "fecha_anuncio_licitacion": "2026-02-04",
-   "ultimo_anuncio": "DOC_CAN_ADJ",
-   "fecha_ultimo_anuncio": "2026-11-07",
-   "anuncios": [
-    {
-     "tipo": "DOC_CN",
-     "medio": "BOE",
-     "fecha": "2026-02-17"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "DOUE",
-     "fecha": "2026-02-04"
-    },
-    {
-     "tipo": "DOC_CAN_ADJ",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-11-07"
-    },
-    {
-     "tipo": "DOC_CD",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-02-04"
-    },
-    {
-     "tipo": "DOC_CN",
-     "medio": "Perfil del contratante",
-     "fecha": "2026-02-04"
-    }
-   ],
-   "first_seen_at": "2026-11-08T06:39:42+00:00",
-   "last_seen_at": "2026-12-03T07:11:14+00:00",
-   "estado_anterior": "",
-   "updated_anterior": "",
-   "baja_fecha": "",
-   "baja_motivo": "",
-   "estado_label": "Resuelta",
-   "tipo_contrato_label": "Servicios",
-   "procedimiento_label": "Abierto",
-   "resultado_label": "Desierto",
-   "ultimo_anuncio_label": "Anuncio de adjudicación",
-   "organo_actividad_label": "Defensa",
-   "sector": "Administración General del Estado",
-   "administracion": "Ministerio de Defensa",
-   "entidad": "Ejército de Tierra › JAE del Mando de Apoyo Logistico del Ejército de Tierra",
-   "novedad": null,
-   "motivos": {
-    "tecnologia": "menciona «sistema de informacion»",
-    "tamano": "1.157.025 €",
-    "cercania": "lugar de ejecución ES30"
    }
   }
  ]

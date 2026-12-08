@@ -1,19 +1,19 @@
 {
- "generado": "2026-12-07T06:54:13+00:00",
- "ultima_actualizacion": "2026-12-07T06:54:13+00:00",
+ "generado": "2026-12-08T06:44:12+00:00",
+ "ultima_actualizacion": "2026-12-08T06:44:12+00:00",
  "base_de_datos": {
-  "total": 89348,
+  "total": 89349,
   "por_fuente": {
-   "agregadas": 26812,
+   "agregadas": 26813,
    "placsp": 62536
   },
   "updated_min": "2026-09-29T15:00:11.557+02:00",
-  "updated_max": "2026-12-03T18:41:56.664+01:00"
+  "updated_max": "2026-12-07T19:12:53.055+01:00"
  },
  "ventana_dias": 30,
- "seleccionadas": 528,
+ "seleccionadas": 526,
  "novedades_ultima_ejecucion": {
-  "nuevo": 0,
+  "nuevo": 1,
   "actualizado": 0,
   "baja": 0
  },
@@ -21,9 +21,9 @@
  "por_administracion": {
   "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES": 157,
   "Comunidad de Madrid": 117,
-  "Ministerio de Defensa": 56,
+  "Ministerio de Defensa": 55,
   "Ministerio de Hacienda": 51,
-  "INSTITUCIONES INDEPENDIENTES": 20,
+  "INSTITUCIONES INDEPENDIENTES": 19,
   "MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL": 16,
   "Ministerio de Economía, Comercio y Empresa": 15,
   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES": 13,
@@ -44,6 +44,26 @@
   "Ministerio de Industria y Turismo": 1
  },
  "ejecuciones": [
+  {
+   "ejecutado_en": "2026-12-08T06:44:12+00:00",
+   "fuente": "agregadas",
+   "periodo": "202612",
+   "entradas": 4781,
+   "expedientes": 4261,
+   "nuevos": 1,
+   "actualizados": 0,
+   "bajas": 0
+  },
+  {
+   "ejecutado_en": "2026-12-08T06:44:00+00:00",
+   "fuente": "placsp",
+   "periodo": "202612",
+   "entradas": 183,
+   "expedientes": 183,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 0
+  },
   {
    "ejecutado_en": "2026-12-07T06:54:13+00:00",
    "fuente": "agregadas",
@@ -223,26 +243,6 @@
    "nuevos": 966,
    "actualizados": 1895,
    "bajas": 4
-  },
-  {
-   "ejecutado_en": "2026-11-30T07:22:31+00:00",
-   "fuente": "agregadas",
-   "periodo": "202611",
-   "entradas": 23131,
-   "expedientes": 14904,
-   "nuevos": 25,
-   "actualizados": 14,
-   "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-11-30T07:19:25+00:00",
-   "fuente": "placsp",
-   "periodo": "202611",
-   "entradas": 57693,
-   "expedientes": 38150,
-   "nuevos": 106,
-   "actualizados": 128,
-   "bajas": 0
   }
  ],
  "feeds": {
