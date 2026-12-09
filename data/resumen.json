@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-08T06:44:12+00:00",
- "ultima_actualizacion": "2026-12-08T06:44:12+00:00",
+ "generado": "2026-12-09T06:50:56+00:00",
+ "ultima_actualizacion": "2026-12-09T06:50:56+00:00",
  "base_de_datos": {
   "total": 89349,
   "por_fuente": {
@@ -13,7 +13,7 @@
  "ventana_dias": 30,
  "seleccionadas": 526,
  "novedades_ultima_ejecucion": {
-  "nuevo": 1,
+  "nuevo": 0,
   "actualizado": 0,
   "baja": 0
  },
@@ -44,6 +44,26 @@
   "Ministerio de Industria y Turismo": 1
  },
  "ejecuciones": [
+  {
+   "ejecutado_en": "2026-12-09T06:50:55+00:00",
+   "fuente": "agregadas",
+   "periodo": "202612",
+   "entradas": 4781,
+   "expedientes": 4261,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 0
+  },
+  {
+   "ejecutado_en": "2026-12-09T06:50:48+00:00",
+   "fuente": "placsp",
+   "periodo": "202612",
+   "entradas": 183,
+   "expedientes": 183,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 0
+  },
   {
    "ejecutado_en": "2026-12-08T06:44:12+00:00",
    "fuente": "agregadas",
@@ -222,26 +242,6 @@
    "expedientes": 39375,
    "nuevos": 0,
    "actualizados": 0,
-   "bajas": 4
-  },
-  {
-   "ejecutado_en": "2026-12-01T08:05:28+00:00",
-   "fuente": "agregadas",
-   "periodo": "202611",
-   "entradas": 24245,
-   "expedientes": 15398,
-   "nuevos": 387,
-   "actualizados": 727,
-   "bajas": 1
-  },
-  {
-   "ejecutado_en": "2026-12-01T07:53:34+00:00",
-   "fuente": "placsp",
-   "periodo": "202611",
-   "entradas": 60554,
-   "expedientes": 39375,
-   "nuevos": 966,
-   "actualizados": 1895,
    "bajas": 4
   }
  ],
