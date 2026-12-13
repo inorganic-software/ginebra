@@ -1,44 +1,44 @@
 {
- "generado": "2026-12-12T06:55:15+00:00",
- "ultima_actualizacion": "2026-12-12T06:55:15+00:00",
+ "generado": "2026-12-13T06:51:19+00:00",
+ "ultima_actualizacion": "2026-12-13T06:51:19+00:00",
  "base_de_datos": {
-  "total": 96847,
+  "total": 96883,
   "por_fuente": {
    "agregadas": 26815,
-   "placsp": 70032
+   "placsp": 70068
   },
   "updated_min": "2026-09-29T15:00:11.557+02:00",
-  "updated_max": "2026-12-11T20:10:50.792+01:00"
+  "updated_max": "2026-12-12T19:59:14.309+01:00"
  },
  "ventana_dias": 30,
- "seleccionadas": 610,
+ "seleccionadas": 586,
  "novedades_ultima_ejecucion": {
-  "nuevo": 1077,
-  "actualizado": 1981,
-  "baja": 6
+  "nuevo": 36,
+  "actualizado": 39,
+  "baja": 0
  },
- "alertas_nube": 495,
+ "alertas_nube": 496,
  "por_administracion": {
-  "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES": 194,
-  "Comunidad de Madrid": 116,
-  "Ministerio de Defensa": 60,
+  "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES": 181,
+  "Comunidad de Madrid": 112,
+  "Ministerio de Defensa": 59,
   "Ministerio de Hacienda": 46,
-  "INSTITUCIONES INDEPENDIENTES": 31,
-  "MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL": 26,
-  "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES": 19,
-  "Ministerio de Economía, Comercio y Empresa": 18,
+  "INSTITUCIONES INDEPENDIENTES": 30,
+  "MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL": 25,
+  "Ministerio de Economía, Comercio y Empresa": 19,
+  "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES": 18,
   "UNIVERSIDADES": 12,
-  "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes": 12,
   "Ministerio para la Transformación Digital y de la Función Pública": 11,
-  "Ministerio del Interior": 11,
+  "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes": 11,
   "Ministerio de Ciencia, Innovación y Universidades": 10,
-  "Ministerio de Inclusión, Seguridad Social y Migraciones": 8,
+  "Ministerio del Interior": 10,
   "Ministerio de Sanidad": 8,
+  "Ministerio de Inclusión, Seguridad Social y Migraciones": 7,
   "Ministerio de Trabajo y Economía Social": 5,
   "Ministerio para la Transición Ecológica y el Reto Demográfico": 5,
   "Ministerio de Transportes y Movilidad Sostenible": 4,
-  "Ministerio de Justicia": 3,
   "Ministerio de Educación, Formación Profesional y Deportes": 3,
+  "Ministerio de Justicia": 2,
   "Ministerio de Vivienda y Agenda Urbana": 2,
   "Ministerio de Agricultura, Pesca y Alimentación": 2,
   "Ministerio de Cultura": 2,
@@ -46,6 +46,26 @@
   "Ministerio de Igualdad": 1
  },
  "ejecuciones": [
+  {
+   "ejecutado_en": "2026-12-13T06:51:19+00:00",
+   "fuente": "agregadas",
+   "periodo": "202612",
+   "entradas": 4783,
+   "expedientes": 4263,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 0
+  },
+  {
+   "ejecutado_en": "2026-12-13T06:51:06+00:00",
+   "fuente": "placsp",
+   "periodo": "202612",
+   "entradas": 21011,
+   "expedientes": 18649,
+   "nuevos": 36,
+   "actualizados": 39,
+   "bajas": 0
+  },
   {
    "ejecutado_en": "2026-12-12T06:55:15+00:00",
    "fuente": "agregadas",
@@ -222,26 +242,6 @@
    "periodo": "202612",
    "entradas": 183,
    "expedientes": 183,
-   "nuevos": 0,
-   "actualizados": 0,
-   "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-12-03T07:13:58+00:00",
-   "fuente": "agregadas",
-   "periodo": "202612",
-   "entradas": 3593,
-   "expedientes": 3272,
-   "nuevos": 369,
-   "actualizados": 813,
-   "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-12-03T07:13:46+00:00",
-   "fuente": "agregadas",
-   "periodo": "202611",
-   "entradas": 24245,
-   "expedientes": 15398,
    "nuevos": 0,
    "actualizados": 0,
    "bajas": 0
