@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-15T06:59:17+00:00",
- "ultima_actualizacion": "2026-12-15T06:59:17+00:00",
+ "generado": "2026-12-16T06:47:01+00:00",
+ "ultima_actualizacion": "2026-12-16T06:47:01+00:00",
  "base_de_datos": {
   "total": 97860,
   "por_fuente": {
@@ -11,10 +11,10 @@
   "updated_max": "2026-12-14T20:09:30.324+01:00"
  },
  "ventana_dias": 30,
- "seleccionadas": 577,
+ "seleccionadas": 574,
  "novedades_ultima_ejecucion": {
-  "nuevo": 908,
-  "actualizado": 2172,
+  "nuevo": 0,
+  "actualizado": 0,
   "baja": 3
  },
  "alertas_nube": 500,
@@ -22,8 +22,8 @@
   "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES": 179,
   "Comunidad de Madrid": 106,
   "Ministerio de Defensa": 59,
-  "Ministerio de Hacienda": 34,
   "INSTITUCIONES INDEPENDIENTES": 32,
+  "Ministerio de Hacienda": 31,
   "MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL": 26,
   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES": 20,
   "Ministerio de Economía, Comercio y Empresa": 19,
@@ -47,6 +47,26 @@
   "Ministerio de Igualdad": 1
  },
  "ejecuciones": [
+  {
+   "ejecutado_en": "2026-12-16T06:47:01+00:00",
+   "fuente": "agregadas",
+   "periodo": "202612",
+   "entradas": 4783,
+   "expedientes": 4263,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 0
+  },
+  {
+   "ejecutado_en": "2026-12-16T06:46:46+00:00",
+   "fuente": "placsp",
+   "periodo": "202612",
+   "entradas": 24248,
+   "expedientes": 20711,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 3
+  },
   {
    "ejecutado_en": "2026-12-15T06:59:17+00:00",
    "fuente": "agregadas",
@@ -219,26 +239,6 @@
   },
   {
    "ejecutado_en": "2026-12-07T06:54:08+00:00",
-   "fuente": "placsp",
-   "periodo": "202612",
-   "entradas": 183,
-   "expedientes": 183,
-   "nuevos": 0,
-   "actualizados": 0,
-   "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-12-06T06:41:45+00:00",
-   "fuente": "agregadas",
-   "periodo": "202612",
-   "entradas": 4780,
-   "expedientes": 4260,
-   "nuevos": 0,
-   "actualizados": 0,
-   "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-12-06T06:41:40+00:00",
    "fuente": "placsp",
    "periodo": "202612",
    "entradas": 183,
