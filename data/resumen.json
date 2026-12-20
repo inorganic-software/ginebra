@@ -1,37 +1,37 @@
 {
- "generado": "2026-12-19T06:43:47+00:00",
- "ultima_actualizacion": "2026-12-19T06:43:47+00:00",
+ "generado": "2026-12-20T18:46:32+00:00",
+ "ultima_actualizacion": "2026-12-20T18:46:32+00:00",
  "base_de_datos": {
-  "total": 99101,
+  "total": 99110,
   "por_fuente": {
-   "agregadas": 28056,
+   "agregadas": 28065,
    "placsp": 71045
   },
   "updated_min": "2026-09-29T15:00:11.557+02:00",
-  "updated_max": "2026-12-19T02:00:02.913+01:00"
+  "updated_max": "2026-12-20T00:00:01.777+01:00"
  },
  "ventana_dias": 30,
- "seleccionadas": 533,
+ "seleccionadas": 504,
  "novedades_ultima_ejecucion": {
-  "nuevo": 1241,
-  "actualizado": 2224,
-  "baja": 0
+  "nuevo": 9,
+  "actualizado": 13,
+  "baja": 1
  },
  "alertas_nube": 507,
  "por_administracion": {
-  "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES": 154,
-  "Comunidad de Madrid": 120,
-  "Ministerio de Defensa": 54,
-  "INSTITUCIONES INDEPENDIENTES": 31,
+  "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES": 143,
+  "Comunidad de Madrid": 115,
+  "Ministerio de Defensa": 51,
+  "INSTITUCIONES INDEPENDIENTES": 30,
   "MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL": 23,
   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES": 20,
-  "Ministerio de Economía, Comercio y Empresa": 17,
-  "Ministerio de Hacienda": 15,
+  "Ministerio de Economía, Comercio y Empresa": 16,
   "UNIVERSIDADES": 14,
   "Ministerio para la Transformación Digital y de la Función Pública": 11,
-  "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes": 11,
   "Ministerio de Ciencia, Innovación y Universidades": 10,
+  "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes": 10,
   "Ministerio del Interior": 10,
+  "Ministerio de Hacienda": 8,
   "Ministerio de Sanidad": 7,
   "Ministerio de Inclusión, Seguridad Social y Migraciones": 6,
   "Ministerio de Trabajo y Economía Social": 6,
@@ -47,6 +47,26 @@
   "Ministerio de Igualdad": 1
  },
  "ejecuciones": [
+  {
+   "ejecutado_en": "2026-12-20T18:46:32+00:00",
+   "fuente": "agregadas",
+   "periodo": "202612",
+   "entradas": 8270,
+   "expedientes": 6932,
+   "nuevos": 9,
+   "actualizados": 13,
+   "bajas": 1
+  },
+  {
+   "ejecutado_en": "2026-12-20T18:46:17+00:00",
+   "fuente": "placsp",
+   "periodo": "202612",
+   "entradas": 24248,
+   "expedientes": 20711,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 0
+  },
   {
    "ejecutado_en": "2026-12-19T06:43:47+00:00",
    "fuente": "agregadas",
@@ -226,26 +246,6 @@
    "nuevos": 1892,
    "actualizados": 3818,
    "bajas": 13
-  },
-  {
-   "ejecutado_en": "2026-12-10T06:59:52+00:00",
-   "fuente": "agregadas",
-   "periodo": "202612",
-   "entradas": 4783,
-   "expedientes": 4263,
-   "nuevos": 2,
-   "actualizados": 0,
-   "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-12-10T06:59:18+00:00",
-   "fuente": "placsp",
-   "periodo": "202612",
-   "entradas": 12168,
-   "expedientes": 12123,
-   "nuevos": 4527,
-   "actualizados": 7458,
-   "bajas": 19
   }
  ],
  "feeds": {
