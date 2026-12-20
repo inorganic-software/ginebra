@@ -45,6 +45,7 @@ def cmd_actualizar(args) -> int:
         res = exportar.exportar_todo(conn, dias=args.dias)
         logging.getLogger("ginebra").info("Exportación: %s", res)
     finally:
+        db.checkpoint(conn)
         conn.close()
     return 0
 
@@ -68,6 +69,7 @@ def cmd_ingerir(args) -> int:
         if not args.sin_exportar:
             exportar.exportar_todo(conn, dias=args.dias)
     finally:
+        db.checkpoint(conn)
         conn.close()
     return 0
 
@@ -89,6 +91,7 @@ def cmd_organos(args) -> int:
         n = organos.cargar_directorio(conn, ruta)
         print(f"{n} órganos cargados desde {ruta}")
     finally:
+        db.checkpoint(conn)
         conn.close()
     return 0
 

@@ -50,8 +50,10 @@ class Criterios:
         "ciberseguridad", "seguridad informatica", "seguridad de la informacion",
         "digitalizaci", "informatiz",
         # IA / datos
-        "inteligencia artificial", "aprendizaje automatico", "machine learning",
-        "modelos de lenguaje", "modelo de lenguaje", "llm", "gpt",
+        "inteligencia artificial", "ia generativa", "inteligencia artificial generativa",
+        "agente de ia", "agentes de ia", "genai", "rag",
+        "aprendizaje automatico", "machine learning",
+        "modelos de lenguaje", "modelo de lenguaje", "llm", "gpt", "claude", "anthropic",
         "procesamiento del lenguaje natural", "lenguaje natural", "pln", "nlp",
         "vision artificial", "vision por computador", "chatbot", "asistente virtual",
         "asistente de voz", "sintesis de voz", "reconocimiento de voz", "voz sintetica",
@@ -60,8 +62,8 @@ class Criterios:
         "almacen de datos", "data warehouse", "pipeline de datos", "etl",
         # nube / partners
         "nube", "cloud computing", "computacion en la nube",
-        "google cloud", "gcp", "google workspace",
-        "clickhouse", "elevenlabs",
+        "google cloud", "gcp", "google workspace", "vertex ai", "bigquery", "looker", "cloud run",
+        "kubernetes", "clickhouse", "elevenlabs",
     )
     importe_min: float = 100_000
     importe_max: float = 5_000_000
@@ -107,7 +109,7 @@ class Criterios:
         "nube corporativa", "nube gubernamental", "centro de datos en la nube",
         "iaas", "paas", "saas", "infraestructura como servicio",
         "plataforma como servicio", "software como servicio",
-        "google cloud", "amazon web services", "aws", "microsoft azure",
+        "google cloud", "vertex ai", "bigquery", "amazon web services", "aws", "microsoft azure",
         "azure", "oracle cloud", "ovhcloud", "ovh cloud", "ibm cloud",
         "alibaba cloud", "vmware cloud", "ionos cloud",
         "clickhouse", "elevenlabs",
@@ -117,6 +119,7 @@ class Criterios:
     # Palabras que, por ser muy cortas, solo cuentan como palabra completa.
     solo_palabra_completa: tuple[str, ...] = (
         "erp", "crm", "etl", "llm", "gpt", "pln", "nlp", "gcp", "aws", "nube", "cloud",
+        "genai", "rag", "claude", "looker",
         "azure", "iaas", "paas", "saas", "inss", "sepe", "aeat", "csic", "cnmc",
         "adif", "aena", "renfe", "ineco", "tragsa", "enaire", "senado", "pinto", "parla",
         "madrid", "getafe", "coslada", "algete", "leganes", "mostoles", "alcorcon",
@@ -201,6 +204,9 @@ def motivo_cercania(lic, c: Criterios = CRITERIOS) -> str:
     lugar = normalizar(_g(lic, "lugar_texto"))
     if lugar and "madrid" in lugar:
         return f"lugar de ejecución {_g(lic, 'lugar_texto')}"
+    lugar_ciudad = normalizar(_g(lic, "lugar_ciudad"))
+    if lugar_ciudad and lugar_ciudad in c.municipios:
+        return f"lugar de ejecución {_g(lic, 'lugar_ciudad')}"
     jerarquia = normalizar(_g(lic, "jerarquia"))
     if jerarquia and any(f"> {p} >" in f"> {jerarquia} >" for p in c.plataformas_cercanas):
         return "administración de la Comunidad de Madrid"

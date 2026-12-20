@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import logging
 import sqlite3
+import zipfile
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -116,8 +117,7 @@ def actualizar(
     """Ejecución completa: directorio de órganos + cada fuente y periodo + poda."""
     cache_dir = cache_dir or config.CACHE_DIR
     sesion = sesion or descarga.nueva_sesion()
-    db.limpiar_novedades(conn)
-    conn.commit()
+    novedades_limpiadas = False
     resultados: list[ResultadoIngesta] = []
 
     if refrescar_organos:
@@ -142,11 +142,23 @@ def actualizar(
                 log.error("No se pudo descargar %s %s: %s", fuente.id, periodo, e)
                 continue
             try:
+                if not novedades_limpiadas:
+                    db.limpiar_novedades(conn)
+                    conn.commit()
+                    novedades_limpiadas = True
                 resultados.append(ingerir_zip(conn, destino, fuente, periodo,
                                               registrar_novedades=not primera_carga))
+            except zipfile.BadZipFile as e:
+                log.error("ZIP corrupto en %s %s: %s", fuente.id, periodo, e)
+                descarga._ruta_meta(destino).unlink(missing_ok=True)
+                destino.unlink(missing_ok=True)
+                continue
             finally:
                 if not conservar_zips:
                     destino.unlink(missing_ok=True)
+
+    if not resultados:
+        return resultados
 
     if retener_meses:
         limite = (hoy or date.today()).replace(day=1)

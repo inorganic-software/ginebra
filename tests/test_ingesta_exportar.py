@@ -129,3 +129,29 @@ def test_clasificar_desde_jerarquia_placsp():
     fila = {"jerarquia": "Sector Público > COMUNIDADES Y CIUDADES AUTÓNOMAS > Castilla y León", "organo": "Consejería de Sanidad"}
     assert exportar.clasificar(fila, None) == {"sector": "Comunidades autónomas", "administracion": "Castilla y León",
                                                "entidad": "Consejería de Sanidad"}
+
+
+def test_fallo_total_de_descarga_no_borra_novedades(entorno, monkeypatch):
+    conn = db.conectar()
+    _sembrar(conn)
+    monkeypatch.setattr("ginebra.descarga.descargar", lambda *a, **kw: (_ for _ in ()).throw(RuntimeError("red caída")))
+    res = ingesta.actualizar(conn, [FUENTES["placsp"]], periodos=["202610"], refrescar_organos=False)
+    assert res == []
+    assert "https://x/1" in db.novedades(conn)
+    assert db.leer_meta(conn, "ultima_actualizacion") == "2026-10-23T06:00:00+00:00"
+
+
+def test_exportar_incluye_licitacion_en_plazo_fuera_de_ventana(entorno):
+    conn = db.conectar()
+    _sembrar(conn)
+    db.guardar(conn, Licitacion(
+        id="https://x/sara", fuente="placsp", expediente="SARA/2026",
+        updated="2026-09-01T10:00:00+02:00", objeto="Servicio de arquitectura cloud y datos",
+        estado="PUB", organo="Ministerio de Hacienda", cpv="72000000",
+        presupuesto_sin_iva=400_000.0, plazo_presentacion="2026-11-15T14:00:00",
+    ), "2026-09-01T10:00:00+00:00")
+    conn.commit()
+    res = exportar.exportar_todo(conn, ahora=AHORA)
+    assert res["seleccionadas"] == 2
+    latest = json.loads((config.DATA_DIR / "latest.json").read_text(encoding="utf-8"))
+    assert {r["id"] for r in latest["licitaciones"]} == {"https://x/1", "https://x/sara"}

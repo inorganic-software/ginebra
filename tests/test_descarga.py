@@ -74,3 +74,30 @@ def test_agota_reintentos(tmp_path):
     with pytest.raises(descarga.DescargaInvalida):
         descarga.descargar("https://x/f.zip", tmp_path / "f.zip", sesion=sesion, reintentos=3, dormir=lambda s: None)
     assert len(sesion.llamadas) == 3
+
+
+def test_reintenta_si_descarga_truncada_por_content_length(tmp_path):
+    zip_ok = b"PK\x03\x04" + b"\x00" * 100
+    sesion = SesionFalsa([
+        RespuestaFalsa(200, zip_ok[:20], {"Content-Type": "application/zip", "Content-Length": str(len(zip_ok))}),
+        RespuestaFalsa(200, zip_ok, {"Content-Type": "application/zip", "Content-Length": str(len(zip_ok))}),
+    ])
+    destino = tmp_path / "f.zip"
+    descarga.descargar("https://x/f.zip", destino, sesion=sesion, dormir=lambda s: None)
+    assert destino.read_bytes() == zip_ok
+    assert not destino.with_name("f.zip.part").exists()
+    assert len(sesion.llamadas) == 2
+
+
+def test_limpia_part_si_falla_stream(tmp_path):
+    class RespuestaRota(RespuestaFalsa):
+        def iter_content(self, chunk_size):
+            yield b"PK\x03\x04" + b"x" * 20
+            raise requests.ReadTimeout("corte a mitad")
+
+    destino = tmp_path / "f.zip"
+    sesion = SesionFalsa([RespuestaRota(200, cabeceras={"Content-Type": "application/zip"})])
+    with pytest.raises(requests.ReadTimeout):
+        descarga.descargar("https://x/f.zip", destino, sesion=sesion, reintentos=1, dormir=lambda s: None)
+    assert not destino.exists()
+    assert not destino.with_name("f.zip.part").exists()

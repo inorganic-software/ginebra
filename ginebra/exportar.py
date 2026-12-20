@@ -159,7 +159,8 @@ def preparar(fila: dict, novedades: dict[str, dict], directorio: Directorio | No
 def seleccionar(conn: sqlite3.Connection, dias: int, criterio, ahora: datetime | None = None) -> list[dict]:
     ahora = ahora or _ahora()
     desde = (ahora - timedelta(days=dias)).strftime("%Y-%m-%dT00:00:00")
-    return [f for f in db.licitaciones_desde(conn, desde) if criterio(f)]
+    hoy = ahora.strftime("%Y-%m-%d")
+    return [f for f in db.licitaciones_en_ventana_o_abiertas(conn, desde, hoy) if criterio(f)]
 
 
 # --- JSON ------------------------------------------------------------------

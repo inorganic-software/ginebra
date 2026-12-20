@@ -14,6 +14,9 @@ def test_tecnologia_por_cpv_o_palabra():
     assert es_tecnologia(lic(cpvs="45000000;48000000"))
     assert es_tecnologia(lic(objeto="Desarrollo de software para la sede"))
     assert es_tecnologia(lic(objeto="Implantación de un ERP"))
+    assert es_tecnologia(lic(objeto="Plataforma de IA generativa y agentes de IA"))
+    assert es_tecnologia(lic(objeto="Sistema RAG documental"))
+    assert not es_tecnologia(lic(objeto="Suministro para la comunidad de Aragón"))  # 'rag' solo palabra completa
     assert not es_tecnologia(lic(objeto="Suministro de pintura y erpoleo"))   # 'erp' solo como palabra
     assert not es_tecnologia(lic(cpv="45000000", objeto="Obras de asfaltado"))
     assert es_tecnologia({"cpv": "72000000", "objeto": ""})                   # también acepta dicts
@@ -34,6 +37,7 @@ def test_cercania_por_senales_estructuradas():
     assert es_cercania(lic(organo_ciudad="Getafe"))
     assert es_cercania(lic(plataforma_agregada="Comunidad de Madrid"))
     assert es_cercania(lic(lugar_texto="Madrid"))
+    assert es_cercania(lic(lugar_ciudad="Alcobendas"))
     assert es_cercania(lic(jerarquia="Ministerio de Hacienda > Subsecretaría", organo="D.G. del Patrimonio"))
     assert es_cercania(lic(organo="Ayuntamiento de Pinto"))
     assert es_cercania(lic(jerarquia="Sector Público > ENTIDADES LOCALES > Comunidad de Madrid > Ayuntamientos > Cenicientos", organo="Alcaldía"))

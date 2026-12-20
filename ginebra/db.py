@@ -155,6 +155,10 @@ def es_mas_reciente(nuevo: str, viejo: str) -> bool:
     a, b = _fecha(nuevo), _fecha(viejo)
     if a is None or b is None:
         return nuevo > viejo
+    if a.tzinfo is None:
+        a = a.replace(tzinfo=timezone.utc)
+    if b.tzinfo is None:
+        b = b.replace(tzinfo=timezone.utc)
     return a > b
 
 
@@ -183,8 +187,9 @@ def guardar(conn: sqlite3.Connection, lic: Licitacion, visto_en: str | None = No
         return "nuevo", ""
 
     if lic.updated == fila["updated"]:
-        resultado = "igual"
-    elif es_mas_reciente(lic.updated, fila["updated"]):
+        conn.execute("UPDATE licitaciones SET last_seen_at = ? WHERE id = ?", (visto_en, lic.id))
+        return "igual", fila["estado"]
+    if es_mas_reciente(lic.updated, fila["updated"]):
         resultado = "actualizado"
         datos.update(estado_anterior=fila["estado"], updated_anterior=fila["updated"])
     else:
@@ -196,8 +201,7 @@ def guardar(conn: sqlite3.Connection, lic: Licitacion, visto_en: str | None = No
     datos.pop("id")
     asignaciones = ", ".join(f"{c} = ?" for c in datos)
     conn.execute(f"UPDATE licitaciones SET {asignaciones} WHERE id = ?", (*datos.values(), lic.id))
-    if resultado == "actualizado":
-        _registrar_cambio(conn, lic, visto_en)
+    _registrar_cambio(conn, lic, visto_en)
     return resultado, fila["estado"]
 
 
@@ -261,6 +265,24 @@ def licitaciones_desde(conn: sqlite3.Connection, desde_iso: str) -> list[dict]:
         "SELECT * FROM licitaciones WHERE updated >= ? ORDER BY updated DESC", (desde_iso,)
     )
     return [dict(r) for r in cur.fetchall()]
+
+
+def licitaciones_en_ventana_o_abiertas(conn: sqlite3.Connection, desde_iso: str, hoy_iso: str) -> list[dict]:
+    """Licitaciones actualizadas desde `desde_iso` o todavía en plazo (`estado='PUB'` con plazo >= `hoy_iso`)."""
+    cur = conn.execute(
+        "SELECT * FROM licitaciones "
+        "WHERE updated >= ? "
+        "   OR (estado = 'PUB' AND plazo_presentacion >= ? AND (baja_fecha IS NULL OR baja_fecha = '')) "
+        "ORDER BY updated DESC",
+        (desde_iso, hoy_iso),
+    )
+    return [dict(r) for r in cur.fetchall()]
+
+
+def checkpoint(conn: sqlite3.Connection) -> None:
+    """Vuelca el WAL en el fichero principal para que la caché de `ginebra.db` no pierda páginas."""
+    conn.commit()
+    conn.execute("PRAGMA wal_checkpoint(TRUNCATE)")
 
 
 def licitaciones_por_ids(conn: sqlite3.Connection, ids: list[str]) -> list[dict]:

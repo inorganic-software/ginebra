@@ -113,40 +113,54 @@ def descargar(
                 return destino
         except (requests.RequestException, DescargaInvalida) as e:
             ultimo_error = e
-            espera = min(ESPERA_BASE * 2 ** (intento - 1), ESPERA_MAXIMA)
-            log.warning("Intento %d falló: %s. Reintento en %ds", intento, e, espera)
+            if hasattr(sesion, "cookies"):
+                sesion.cookies.clear()
+            if hasattr(sesion, "adapters") and hasattr(sesion, "close"):
+                sesion.close()
             if intento < reintentos:
+                espera = min(ESPERA_BASE * 2 ** (intento - 1), ESPERA_MAXIMA)
+                log.warning("Intento %d falló: %s. Reintento en %ds", intento, e, espera)
                 dormir(espera)
+            else:
+                log.warning("Intento %d/%d falló: %s", intento, reintentos, e)
 
     assert ultimo_error is not None
     raise ultimo_error
 
 
 def _volcar(resp: requests.Response, destino: Path) -> None:
-    """Escribe el cuerpo en disco por trozos, validando que empieza como ZIP."""
+    """Escribe el cuerpo en disco por trozos, validando firma ZIP y tamaño completo."""
     temporal = destino.with_name(destino.name + ".part")
     total = 0
     ultimo_log = time.monotonic()
     primero = True
-    with open(temporal, "wb") as f:
-        for trozo in resp.iter_content(chunk_size=1024 * 1024):
-            if not trozo:
-                continue
-            if primero:
-                primero = False
-                if not trozo.startswith(FIRMA_ZIP):
-                    temporal.unlink(missing_ok=True)
-                    muestra = trozo[:160].decode("utf-8", errors="replace").replace("\n", " ")
-                    raise DescargaInvalida(
-                        f"La respuesta no es un ZIP (Content-Type={resp.headers.get('Content-Type')!r}): {muestra!r}"
-                    )
-            f.write(trozo)
-            total += len(trozo)
-            ahora = time.monotonic()
-            if ahora - ultimo_log >= 10:
-                log.info("... %s MB descargados", f"{total / 2**20:,.1f}")
-                ultimo_log = ahora
-    if primero:
+    try:
+        esperado = int(resp.headers.get("Content-Length") or 0)
+    except ValueError:
+        esperado = 0
+    try:
+        with open(temporal, "wb") as f:
+            for trozo in resp.iter_content(chunk_size=1024 * 1024):
+                if not trozo:
+                    continue
+                if primero:
+                    primero = False
+                    if not trozo.startswith(FIRMA_ZIP):
+                        muestra = trozo[:160].decode("utf-8", errors="replace").replace("\n", " ")
+                        raise DescargaInvalida(
+                            f"La respuesta no es un ZIP (Content-Type={resp.headers.get('Content-Type')!r}): {muestra!r}"
+                        )
+                f.write(trozo)
+                total += len(trozo)
+                ahora = time.monotonic()
+                if ahora - ultimo_log >= 10:
+                    log.info("... %s MB descargados", f"{total / 2**20:,.1f}")
+                    ultimo_log = ahora
+        if primero:
+            raise DescargaInvalida("Respuesta vacía")
+        if esperado > 0 and total < esperado:
+            raise DescargaInvalida(f"Descarga truncada ({total} de {esperado} bytes)")
+        temporal.replace(destino)
+    except Exception:
         temporal.unlink(missing_ok=True)
-        raise DescargaInvalida("Respuesta vacía")
-    temporal.replace(destino)
+        raise

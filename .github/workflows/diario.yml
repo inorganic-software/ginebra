@@ -3,9 +3,11 @@ name: Actualización diaria
 on:
   schedule:
     # PLACSP regenera los ZIP de sindicación de madrugada (hacia las 04:00 UTC
-    # para el feed 643). Ejecutamos a las 06:30 UTC (08:30 en verano, 07:30 en
-    # invierno en España), con margen. GitHub puede retrasar el disparo.
+    # para el feed 643). Ejecutamos a las 06:30 UTC (08:30 verano / 07:30
+    # invierno) y añadimos un respaldo a las 14:30 UTC por si Hacienda hace
+    # mantenimiento de madrugada (como los domingos).
     - cron: "30 6 * * *"
+    - cron: "30 14 * * *"
   workflow_dispatch:
     inputs:
       fuentes:
@@ -34,10 +36,10 @@ jobs:
     timeout-minutes: 600
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -46,7 +48,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Restaurar la base de datos de la ejecución anterior
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: data/ginebra.db
           key: ginebra-db-v3-${{ github.run_id }}

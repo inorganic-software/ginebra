@@ -26,6 +26,25 @@ def test_ciclo_de_vida(entorno):
 def test_comparacion_de_fechas_con_zonas_horarias():
     assert db.es_mas_reciente("2026-10-25T02:30:00+01:00", "2026-10-25T03:00:00+02:00")
     assert not db.es_mas_reciente("2026-10-25T02:30:00+02:00", "2026-10-25T03:00:00+02:00")
+    # mezcla de fecha con zona y fecha naive no debe lanzar TypeError
+    assert db.es_mas_reciente("2026-10-25T05:00:00", "2026-10-25T03:00:00+00:00")
+    assert not db.es_mas_reciente("2026-10-25T02:00:00", "2026-10-25T03:00:00+00:00")
+
+
+def test_en_ventana_o_abiertas_y_checkpoint(entorno):
+    conn = db.conectar()
+    db.guardar(conn, Licitacion(id="abierta_antigua", fuente="placsp", updated="2026-08-01T10:00:00+02:00",
+                                estado="PUB", plazo_presentacion="2026-11-15T14:00:00"))
+    db.guardar(conn, Licitacion(id="vencida_antigua", fuente="placsp", updated="2026-08-01T10:00:00+02:00",
+                                estado="PUB", plazo_presentacion="2026-10-01T14:00:00"))
+    db.guardar(conn, Licitacion(id="baja_antigua", fuente="placsp", updated="2026-08-01T10:00:00+02:00",
+                                estado="PUB", plazo_presentacion="2026-11-15T14:00:00"))
+    db.registrar_baja(conn, Baja("baja_antigua", "2026-10-05T00:00:00+02:00", "ANULADA"))
+    db.guardar(conn, Licitacion(id="reciente_adj", fuente="placsp", updated="2026-10-20T10:00:00+02:00",
+                                estado="ADJ"))
+    ids = {r["id"] for r in db.licitaciones_en_ventana_o_abiertas(conn, "2026-10-01T00:00:00", "2026-10-23")}
+    assert ids == {"abierta_antigua", "reciente_adj"}
+    db.checkpoint(conn)
 
 
 def test_novedades_y_consultas(entorno):
