@@ -65,7 +65,7 @@ class Criterios:
         "google cloud", "gcp", "google workspace", "vertex ai", "bigquery", "looker", "cloud run",
         "kubernetes", "clickhouse", "elevenlabs",
     )
-    importe_min: float = 100_000
+    importe_min: float = 60_000
     importe_max: float = 5_000_000
 
     nuts_cercania: tuple[str, ...] = ("ES30",)   # Comunidad de Madrid

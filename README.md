@@ -90,7 +90,7 @@ novedades para no inundar el feed con el histórico.
 
 1. **Tecnología**: CPV que empiece por 72 (servicios TI) o 48 (software), o
    palabras clave de desarrollo, datos, IA y nube en el objeto.
-2. **Tamaño**: presupuesto base sin IVA (o valor estimado) entre 100.000 y
+2. **Tamaño**: presupuesto base sin IVA (o valor estimado) entre 60.000 y
    5.000.000 €.
 3. **Cercanía**: lugar de ejecución NUTS ES30, órgano con código postal 28xxx
    o en un municipio de la Comunidad de Madrid, plataforma o jerarquía de la

@@ -3,10 +3,10 @@ name: Actualización diaria
 on:
   schedule:
     # PLACSP regenera los ZIP de sindicación de madrugada (hacia las 04:00 UTC
-    # para el feed 643). Ejecutamos a las 06:30 UTC (08:30 verano / 07:30
-    # invierno) y añadimos un respaldo a las 14:30 UTC por si Hacienda hace
-    # mantenimiento de madrugada (como los domingos).
-    - cron: "30 6 * * *"
+    # para el feed 643). Ejecutamos a las 05:30 UTC (07:30 verano / 06:30
+    # invierno) para terminar antes del digest diario de las 08:00 Madrid, y
+    # añadimos un respaldo a las 14:30 UTC por si Hacienda hace mantenimiento.
+    - cron: "30 5 * * *"
     - cron: "30 14 * * *"
   workflow_dispatch:
     inputs:

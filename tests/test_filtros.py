@@ -23,9 +23,9 @@ def test_tecnologia_por_cpv_o_palabra():
 
 
 def test_tamano():
-    assert es_tamano_adecuado(lic(presupuesto_sin_iva=100_000))
+    assert es_tamano_adecuado(lic(presupuesto_sin_iva=60_000))
     assert es_tamano_adecuado(lic(presupuesto_sin_iva=5_000_000))
-    assert not es_tamano_adecuado(lic(presupuesto_sin_iva=99_999))
+    assert not es_tamano_adecuado(lic(presupuesto_sin_iva=59_999))
     assert not es_tamano_adecuado(lic(presupuesto_sin_iva=5_000_001))
     assert es_tamano_adecuado(lic(valor_estimado=300_000))                    # sin presupuesto, vale el valor estimado
     assert not es_tamano_adecuado(lic())
