@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T18:46:32+00:00",
+ "generado": "2026-12-20T19:10:52+00:00",
  "ventana_dias": 180,
  "total_nuevas": 0,
  "total_historico": 507,
@@ -65,7 +65,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -140,7 +140,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-02T13:42:09.406+01:00",
    "baja_fecha": "",
@@ -216,7 +216,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -291,7 +291,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-18T15:41:28.425+01:00",
    "baja_fecha": "",
@@ -308,6 +308,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72268000",
+    "tamano": "98.300 €",
     "nube": "saas"
    }
   },
@@ -416,7 +417,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -527,7 +528,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-30T17:11:31.871+01:00",
    "baja_fecha": "",
@@ -544,6 +545,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "81.818 €",
     "nube": "nube"
    }
   },
@@ -637,7 +639,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -718,7 +720,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-03T15:26:09.979+01:00",
    "baja_fecha": "",
@@ -735,6 +737,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "71.208 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "saas"
    }
@@ -829,7 +832,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -911,7 +914,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -928,6 +931,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "77.505 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "saas"
    }
@@ -1012,7 +1016,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-30T14:56:56.365+01:00",
    "baja_fecha": "",
@@ -1093,7 +1097,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1180,7 +1184,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-09-30T14:05:39.944+02:00",
    "baja_fecha": "",
@@ -1261,7 +1265,7 @@
     }
    ],
    "first_seen_at": "2026-11-11T06:47:51+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-30T10:39:41.147+01:00",
    "baja_fecha": "",
@@ -1278,6 +1282,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72200000",
+    "tamano": "90.000 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "nube"
    }
@@ -1342,7 +1347,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-09T15:44:34.313+01:00",
    "baja_fecha": "",
@@ -1428,7 +1433,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-02T12:15:17.268+01:00",
    "baja_fecha": "",
@@ -1509,7 +1514,7 @@
     }
    ],
    "first_seen_at": "2026-12-15T06:58:44+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1589,7 +1594,7 @@
     }
    ],
    "first_seen_at": "2026-12-15T06:58:44+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1674,7 +1679,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-04T10:17:02.894+01:00",
    "baja_fecha": "",
@@ -1753,7 +1758,7 @@
     }
    ],
    "first_seen_at": "2026-12-15T06:58:44+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1843,7 +1848,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:50:50+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-19T20:32:34.224+01:00",
    "baja_fecha": "",
@@ -1924,7 +1929,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-26T09:16:29.469+01:00",
    "baja_fecha": "",
@@ -1941,6 +1946,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "72.000 €",
     "nube": "saas"
    }
   },
@@ -2009,7 +2015,7 @@
     }
    ],
    "first_seen_at": "2026-12-13T06:50:44+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-12T15:26:35.919+01:00",
    "baja_fecha": "",
@@ -2116,7 +2122,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-17T09:28:37.031+01:00",
    "baja_fecha": "",
@@ -2207,7 +2213,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-25T13:12:47.570+01:00",
    "baja_fecha": "",
@@ -2282,7 +2288,7 @@
     }
    ],
    "first_seen_at": "2026-12-15T06:58:44+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -2387,7 +2393,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-10T14:32:10.189+01:00",
    "baja_fecha": "",
@@ -2473,7 +2479,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-30T11:42:31.101+01:00",
    "baja_fecha": "",
@@ -2548,7 +2554,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-02T12:48:58.753+01:00",
    "baja_fecha": "",
@@ -2629,7 +2635,7 @@
     }
    ],
    "first_seen_at": "2026-11-10T06:45:31+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-01T09:11:00.413+01:00",
    "baja_fecha": "",
@@ -2715,7 +2721,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-11T10:03:43.278+01:00",
    "baja_fecha": "",
@@ -2826,7 +2832,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-12-11T09:45:47.333+01:00",
    "baja_fecha": "",
@@ -2913,7 +2919,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:34+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-01T04:13:41.632+01:00",
    "baja_fecha": "",
@@ -2995,7 +3001,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3071,7 +3077,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3151,7 +3157,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T07:52:42+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-30T14:52:44.038+01:00",
    "baja_fecha": "",
@@ -3242,7 +3248,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-10T18:07:43.830+01:00",
    "baja_fecha": "",
@@ -3334,7 +3340,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-11T09:53:23.945+01:00",
    "baja_fecha": "",
@@ -3445,7 +3451,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-09T08:55:39.419+01:00",
    "baja_fecha": "",
@@ -3526,7 +3532,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:50:50+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-09T19:44:19.249+01:00",
    "baja_fecha": "",
@@ -3608,7 +3614,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3693,7 +3699,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-20T11:49:19.306+01:00",
    "baja_fecha": "",
@@ -3774,7 +3780,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-24T15:27:32.613+01:00",
    "baja_fecha": "",
@@ -3855,7 +3861,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-24T14:44:59.449+01:00",
    "baja_fecha": "",
@@ -3872,6 +3878,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48450000",
+    "tamano": "60.450 €",
     "nube": "saas"
    }
   },
@@ -3955,7 +3962,7 @@
     }
    ],
    "first_seen_at": "2026-10-28T07:13:56+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-27T11:20:45.272+01:00",
    "baja_fecha": "",
@@ -4036,7 +4043,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4142,7 +4149,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-10T11:26:35.362+01:00",
    "baja_fecha": "",
@@ -4254,7 +4261,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4341,7 +4348,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4422,7 +4429,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4522,7 +4529,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-07T08:15:50.583+01:00",
    "baja_fecha": "",
@@ -4618,7 +4625,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-04T11:55:28.340+01:00",
    "baja_fecha": "",
@@ -4635,6 +4642,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72500000",
+    "tamano": "89.030 €",
     "nube": "nube"
    }
   },
@@ -4703,7 +4711,7 @@
     }
    ],
    "first_seen_at": "2026-12-11T07:08:10+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4790,7 +4798,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-12T14:12:25.128+01:00",
    "baja_fecha": "",
@@ -4875,7 +4883,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-01T16:43:12.192+02:00",
    "baja_fecha": "",
@@ -4960,7 +4968,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-02T15:25:44.916+01:00",
    "baja_fecha": "",
@@ -5041,7 +5049,7 @@
     }
    ],
    "first_seen_at": "2026-10-29T07:16:31+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-30T12:25:41.664+01:00",
    "baja_fecha": "",
@@ -5121,7 +5129,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-25T15:28:58.073+01:00",
    "baja_fecha": "",
@@ -5202,7 +5210,7 @@
     }
    ],
    "first_seen_at": "2026-12-11T07:08:10+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -5283,7 +5291,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-04T14:26:34.059+01:00",
    "baja_fecha": "",
@@ -5374,7 +5382,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-06T13:14:27.770+01:00",
    "baja_fecha": "",
@@ -5455,7 +5463,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-02T09:40:14.796+01:00",
    "baja_fecha": "",
@@ -5472,6 +5480,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72268000",
+    "tamano": "90.957 €",
     "nube": "saas"
    }
   },
@@ -5555,7 +5564,7 @@
     }
    ],
    "first_seen_at": "2026-12-11T07:08:10+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -5657,7 +5666,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-03T08:37:40.820+01:00",
    "baja_fecha": "",
@@ -5738,7 +5747,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T07:52:42+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-30T09:18:59.455+01:00",
    "baja_fecha": "",
@@ -5755,6 +5764,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "69.700 €",
     "nube": "saas"
    }
   },
@@ -5818,7 +5828,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-26T10:50:11.938+01:00",
    "baja_fecha": "",
@@ -5898,7 +5908,7 @@
     }
    ],
    "first_seen_at": "2026-12-11T07:08:10+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -5989,7 +5999,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-25T14:46:40.257+01:00",
    "baja_fecha": "",
@@ -6006,6 +6016,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72262000",
+    "tamano": "77.830 €",
     "nube": "saas"
    }
   },
@@ -6069,7 +6080,7 @@
     }
    ],
    "first_seen_at": "2026-11-24T06:53:51+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-23T11:55:18.814+01:00",
    "baja_fecha": "",
@@ -6160,7 +6171,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-12-02T09:42:25.729+01:00",
    "baja_fecha": "",
@@ -6177,6 +6188,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48730000",
+    "tamano": "96.980 €",
     "nube": "cloud"
    }
   },
@@ -6240,7 +6252,7 @@
     }
    ],
    "first_seen_at": "2026-11-13T06:48:23+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-30T15:04:54.852+01:00",
    "baja_fecha": "",
@@ -6315,7 +6327,7 @@
     }
    ],
    "first_seen_at": "2026-12-11T07:08:10+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -6332,6 +6344,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "86.292 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "cloud"
    }
@@ -6396,7 +6409,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-12-02T13:09:56.181+01:00",
    "baja_fecha": "",
@@ -6486,7 +6499,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-10T11:15:57.963+01:00",
    "baja_fecha": "",
@@ -6562,7 +6575,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-26T12:42:03.405+01:00",
    "baja_fecha": "",
@@ -6654,7 +6667,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-03T12:41:38.162+01:00",
    "baja_fecha": "",
@@ -6745,7 +6758,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-12-04T14:02:20.848+01:00",
    "baja_fecha": "",
@@ -6842,7 +6855,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-17T11:51:32.573+01:00",
    "baja_fecha": "",
@@ -6922,7 +6935,7 @@
     }
    ],
    "first_seen_at": "2026-12-11T07:08:10+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -7008,7 +7021,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-26T12:46:19.293+01:00",
    "baja_fecha": "",
@@ -7098,7 +7111,7 @@
     }
    ],
    "first_seen_at": "2026-10-30T07:04:43+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-29T15:17:09.082+01:00",
    "baja_fecha": "",
@@ -7174,7 +7187,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -7294,7 +7307,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -7405,7 +7418,7 @@
     }
    ],
    "first_seen_at": "2026-10-24T07:11:19+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-22T21:01:32.394+02:00",
    "baja_fecha": "",
@@ -7482,7 +7495,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -7568,7 +7581,7 @@
     }
    ],
    "first_seen_at": "2026-10-28T07:13:56+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-27T10:46:30.715+01:00",
    "baja_fecha": "",
@@ -7659,7 +7672,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-27T11:06:54.864+01:00",
    "baja_fecha": "",
@@ -7759,7 +7772,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-24T12:26:18.948+01:00",
    "baja_fecha": "",
@@ -7840,7 +7853,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-05T09:45:56.837+01:00",
    "baja_fecha": "",
@@ -7925,7 +7938,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-03T12:17:30.231+01:00",
    "baja_fecha": "",
@@ -8006,7 +8019,7 @@
     }
    ],
    "first_seen_at": "2026-10-30T07:04:43+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-30T12:48:07.208+01:00",
    "baja_fecha": "",
@@ -8081,7 +8094,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -8098,6 +8111,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72500000",
+    "tamano": "78.630 €",
     "nube": "saas"
    }
   },
@@ -8166,7 +8180,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -8257,7 +8271,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-18T08:49:51.872+01:00",
    "baja_fecha": "",
@@ -8337,7 +8351,7 @@
     }
    ],
    "first_seen_at": "2026-11-11T06:47:51+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-30T13:21:08.664+01:00",
    "baja_fecha": "",
@@ -8417,7 +8431,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -8497,7 +8511,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -8587,7 +8601,7 @@
     }
    ],
    "first_seen_at": "2026-10-27T07:17:22+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-27T12:08:02.608+01:00",
    "baja_fecha": "",
@@ -8667,7 +8681,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-13T10:50:54.617+01:00",
    "baja_fecha": "",
@@ -8768,7 +8782,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-24T11:19:02.796+01:00",
    "baja_fecha": "",
@@ -8848,7 +8862,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:55:16+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-17T08:01:55.375+01:00",
    "baja_fecha": "",
@@ -8929,7 +8943,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:17:49+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-01T14:11:31.947+01:00",
    "baja_fecha": "",
@@ -9015,7 +9029,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-19T13:14:22.701+01:00",
    "baja_fecha": "",
@@ -9090,7 +9104,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -9176,7 +9190,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-09T16:11:46.940+02:00",
    "baja_fecha": "",
@@ -9257,7 +9271,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -9274,6 +9288,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72500000",
+    "tamano": "74.940 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "aws"
    }
@@ -9338,7 +9353,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -9419,7 +9434,7 @@
     }
    ],
    "first_seen_at": "2026-11-07T06:40:40+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-20T15:49:09.744+01:00",
    "baja_fecha": "",
@@ -9499,7 +9514,7 @@
     }
    ],
    "first_seen_at": "2026-12-04T06:45:03+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -9576,7 +9591,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -9657,7 +9672,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -9674,6 +9689,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48710000",
+    "tamano": "75.000 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "saas"
    }
@@ -9738,7 +9754,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-10T10:13:45.365+01:00",
    "baja_fecha": "",
@@ -9813,7 +9829,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-26T14:05:27.927+01:00",
    "baja_fecha": "",
@@ -9909,7 +9925,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PRE",
    "updated_anterior": "2026-11-26T09:00:00.000+01:00",
    "baja_fecha": "",
@@ -9995,7 +10011,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-25T09:28:46.336+01:00",
    "baja_fecha": "2026-10-13T08:35:08.087+02:00",
@@ -10076,7 +10092,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-27T08:41:22.340+01:00",
    "baja_fecha": "",
@@ -10193,7 +10209,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -10274,7 +10290,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-30T12:41:22.653+01:00",
    "baja_fecha": "",
@@ -10374,7 +10390,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-05T14:09:25.947+01:00",
    "baja_fecha": "",
@@ -10485,7 +10501,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-11T09:22:29.557+01:00",
    "baja_fecha": "",
@@ -10566,7 +10582,7 @@
     }
    ],
    "first_seen_at": "2026-12-04T06:45:03+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -10652,7 +10668,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-27T13:48:52.948+01:00",
    "baja_fecha": "",
@@ -10733,7 +10749,7 @@
     }
    ],
    "first_seen_at": "2026-12-03T07:13:56+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -10809,7 +10825,7 @@
     }
    ],
    "first_seen_at": "2026-12-03T07:13:56+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -10889,7 +10905,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T07:52:42+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-30T08:31:57.842+01:00",
    "baja_fecha": "",
@@ -10906,6 +10922,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48218000",
+    "tamano": "64.566 €",
     "nube": "cloud"
    }
   },
@@ -10979,7 +10996,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-27T14:16:22.326+01:00",
    "baja_fecha": "",
@@ -11055,7 +11072,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-19T18:00:51.530+01:00",
    "baja_fecha": "",
@@ -11130,7 +11147,7 @@
     }
    ],
    "first_seen_at": "2026-12-03T07:13:56+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11147,6 +11164,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72265000",
+    "tamano": "66.116 €",
     "nube": "saas"
    }
   },
@@ -11220,7 +11238,7 @@
     }
    ],
    "first_seen_at": "2026-11-03T06:47:27+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-23T14:03:49.794+01:00",
    "baja_fecha": "",
@@ -11237,6 +11255,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72910000",
+    "tamano": "96.300 €",
     "nube": "nube"
    }
   },
@@ -11305,7 +11324,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11380,7 +11399,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T07:02:37+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-18T14:09:03.109+01:00",
    "baja_fecha": "",
@@ -11456,7 +11475,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11568,7 +11587,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-22T17:04:47.149+02:00",
    "baja_fecha": "",
@@ -11650,7 +11669,7 @@
     }
    ],
    "first_seen_at": "2026-10-27T07:19:32+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-11T00:25:46.102+01:00",
    "baja_fecha": "",
@@ -11741,7 +11760,7 @@
     }
    ],
    "first_seen_at": "2026-11-13T06:48:23+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-12T10:03:35.573+01:00",
    "baja_fecha": "",
@@ -11820,7 +11839,7 @@
     }
    ],
    "first_seen_at": "2026-11-07T06:40:40+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-06T08:31:07.141+01:00",
    "baja_fecha": "",
@@ -11837,6 +11856,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72267100",
+    "tamano": "93.150 €",
     "nube": "saas"
    }
   },
@@ -11905,7 +11925,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11980,7 +12000,7 @@
     }
    ],
    "first_seen_at": "2026-11-24T06:55:27+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-23T14:08:29.454+01:00",
    "baja_fecha": "",
@@ -11997,6 +12017,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72310000",
+    "tamano": "95.760 €",
     "nube": "saas"
    }
   },
@@ -12065,7 +12086,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-30T15:41:57.284+01:00",
    "baja_fecha": "",
@@ -12146,7 +12167,7 @@
     }
    ],
    "first_seen_at": "2026-10-29T07:16:31+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-25T11:53:24.040+01:00",
    "baja_fecha": "",
@@ -12247,7 +12268,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -12327,7 +12348,7 @@
     }
    ],
    "first_seen_at": "2026-11-03T06:47:27+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-25T14:48:38.067+01:00",
    "baja_fecha": "",
@@ -12344,6 +12365,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72267100",
+    "tamano": "75.600 €",
     "nube": "nube"
    }
   },
@@ -12407,7 +12429,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-17T14:36:50.198+01:00",
    "baja_fecha": "",
@@ -12487,7 +12509,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -12563,7 +12585,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -12644,7 +12666,7 @@
     }
    ],
    "first_seen_at": "2026-11-14T06:43:31+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-27T10:50:56.597+01:00",
    "baja_fecha": "",
@@ -12661,6 +12683,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48450000",
+    "tamano": "64.528 €",
     "nube": "saas"
    }
   },
@@ -12719,7 +12742,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -12736,6 +12759,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48900000",
+    "tamano": "96.000 €",
     "nube": "saas"
    }
   },
@@ -12794,7 +12818,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -12875,7 +12899,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -12986,7 +13010,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T07:52:42+00:00",
-   "last_seen_at": "2026-12-20T18:45:55+00:00",
+   "last_seen_at": "2026-12-20T19:10:08+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-30T14:11:35.862+01:00",
    "baja_fecha": "",
@@ -13067,7 +13091,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-17T16:03:08.026+01:00",
    "baja_fecha": "",
@@ -13142,7 +13166,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T08:05:16+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -13931,7 +13955,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T08:05:16+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -14007,7 +14031,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:52:12+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-20T10:01:46.643+01:00",
    "baja_fecha": "",
@@ -14024,6 +14048,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72268000",
+    "tamano": "93.000 €",
     "nube": "saas"
    }
   },
@@ -14112,7 +14137,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T08:05:16+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -14289,7 +14314,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-20T18:46:27+00:00",
+   "last_seen_at": "2026-12-20T19:10:47+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-17T13:11:33.787+01:00",
    "baja_fecha": "",
@@ -14748,6 +14773,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72267000",
+    "tamano": "83.567 €",
     "nube": "saas"
    }
   },
@@ -14985,6 +15011,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "menciona «nube»",
+    "tamano": "61.500 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "nube"
    }
@@ -15743,6 +15770,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48730000",
+    "tamano": "92.786 €",
     "nube": "saas"
    }
   },
@@ -16373,6 +16401,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72317000",
+    "tamano": "95.000 €",
     "nube": "nube"
    }
   },
@@ -16458,6 +16487,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72267000",
+    "tamano": "95.924 €",
     "nube": "cloud"
    }
   },
@@ -17817,6 +17847,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72260000",
+    "tamano": "82.218 €",
     "nube": "nube"
    }
   },
@@ -18455,6 +18486,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48800000",
+    "tamano": "74.400 €",
     "nube": "saas"
    }
   },
@@ -18878,6 +18910,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "79.200 €",
     "nube": "saas"
    }
   },
@@ -19564,6 +19597,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72227000",
+    "tamano": "66.116 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "cloud"
    }
@@ -19910,6 +19944,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48516000",
+    "tamano": "85.000 €",
     "nube": "aws"
    }
   },
@@ -20090,6 +20125,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48920000",
+    "tamano": "69.300 €",
     "nube": "cloud"
    }
   },
@@ -20365,6 +20401,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48900000",
+    "tamano": "98.860 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "nube"
    }
@@ -22034,6 +22071,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "97.769 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "saas"
    }
@@ -22651,6 +22689,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72000000",
+    "tamano": "90.000 €",
     "cercania": "órgano con CP 28006",
     "nube": "cloud"
    }
@@ -23921,6 +23960,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72212450",
+    "tamano": "69.280 €",
     "nube": "saas"
    }
   },
@@ -26115,6 +26155,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72267000",
+    "tamano": "66.232 €",
     "nube": "cloud"
    }
   },
@@ -26708,6 +26749,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72263000",
+    "tamano": "70.050 €",
     "nube": "saas"
    }
   },
@@ -26958,6 +27000,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72000000",
+    "tamano": "62.200 €",
     "nube": "aws"
    }
   },
@@ -28289,6 +28332,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72500000",
+    "tamano": "73.953 €",
     "nube": "saas"
    }
   },
@@ -28826,6 +28870,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72210000",
+    "tamano": "88.907 €",
     "nube": "saas"
    }
   },
@@ -28926,6 +28971,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48941000",
+    "tamano": "65.471 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "cloud"
    }
@@ -30145,6 +30191,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72262000",
+    "tamano": "63.099 €",
     "cercania": "lugar de ejecución ES30",
     "nube": "saas"
    }
@@ -31743,6 +31790,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72416000",
+    "tamano": "75.000 €",
     "nube": "software como servicio"
    }
   },
@@ -32834,6 +32882,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "64.800 €",
     "nube": "vmware cloud"
    }
   },
@@ -33094,6 +33143,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72222300",
+    "tamano": "60.000 €",
     "nube": "cloud"
    }
   },
@@ -33344,6 +33394,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "82.000 €",
     "nube": "cloud"
    }
   },
@@ -36487,6 +36538,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "94.850 €",
     "nube": "cloud"
    }
   },
@@ -37085,6 +37137,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "60.546 €",
     "nube": "saas"
    }
   },
@@ -37605,6 +37658,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "76.160 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "cloud"
    }
@@ -40130,6 +40184,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72415000",
+    "tamano": "61.200 €",
     "nube": "saas"
    }
   },
@@ -40205,6 +40260,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48450000",
+    "tamano": "66.000 €",
     "nube": "saas"
    }
   },
@@ -40712,6 +40768,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "menciona «nube»",
+    "tamano": "71.000 €",
     "nube": "nube"
    }
   },
@@ -41325,6 +41382,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72268000",
+    "tamano": "98.300 €",
     "nube": "saas"
    }
   },
@@ -41589,6 +41647,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "77.686 €",
     "cercania": "lugar de ejecución ES300",
     "nube": "almacenamiento en la nube"
    }
@@ -42940,6 +42999,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "70.720 €",
     "nube": "microsoft azure"
    }
   },
@@ -43102,6 +43162,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 72267100",
+    "tamano": "77.119 €",
     "nube": "saas"
    }
   },
@@ -43606,6 +43667,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48000000",
+    "tamano": "60.000 €",
     "cercania": "órgano con CP 28043",
     "nube": "nube"
    }
@@ -43803,6 +43865,7 @@
    "novedad": null,
    "motivos": {
     "tecnologia": "CPV 48730000",
+    "tamano": "96.100 €",
     "nube": "cloud"
    }
   },
