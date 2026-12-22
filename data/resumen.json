@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-21T14:40:33+00:00",
- "ultima_actualizacion": "2026-12-21T14:40:33+00:00",
+ "generado": "2026-12-22T05:39:30+00:00",
+ "ultima_actualizacion": "2026-12-22T05:39:30+00:00",
  "base_de_datos": {
-  "total": 99121,
+  "total": 99536,
   "por_fuente": {
-   "agregadas": 28076,
+   "agregadas": 28491,
    "placsp": 71045
   },
   "updated_min": "2026-09-29T15:00:11.557+02:00",
-  "updated_max": "2026-12-21T01:00:08.881+01:00"
+  "updated_max": "2026-12-22T01:00:12.452+01:00"
  },
  "ventana_dias": 30,
- "seleccionadas": 563,
+ "seleccionadas": 561,
  "novedades_ultima_ejecucion": {
-  "nuevo": 0,
-  "actualizado": 0,
+  "nuevo": 415,
+  "actualizado": 790,
   "baja": 0
  },
- "alertas_nube": 507,
+ "alertas_nube": 509,
  "por_administracion": {
-  "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES": 162,
-  "Comunidad de Madrid": 131,
+  "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES": 158,
+  "Comunidad de Madrid": 135,
   "Ministerio de Defensa": 57,
   "INSTITUCIONES INDEPENDIENTES": 32,
   "MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL": 25,
@@ -31,12 +31,12 @@
   "Ministerio para la Transformación Digital y de la Función Pública": 14,
   "Ministerio de Ciencia, Innovación y Universidades": 12,
   "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes": 8,
-  "Ministerio de Transportes y Movilidad Sostenible": 7,
   "Ministerio del Interior": 7,
   "Ministerio para la Transición Ecológica y el Reto Demográfico": 7,
   "Ministerio de Inclusión, Seguridad Social y Migraciones": 6,
   "Ministerio de Sanidad": 6,
   "Ministerio de Trabajo y Economía Social": 5,
+  "Ministerio de Transportes y Movilidad Sostenible": 5,
   "Ministerio de Agricultura, Pesca y Alimentación": 3,
   "Ministerio de Educación, Formación Profesional y Deportes": 3,
   "Ministerio de Cultura": 3,
@@ -48,6 +48,26 @@
   "Ministerio de Igualdad": 1
  },
  "ejecuciones": [
+  {
+   "ejecutado_en": "2026-12-22T05:39:29+00:00",
+   "fuente": "agregadas",
+   "periodo": "202612",
+   "entradas": 9500,
+   "expedientes": 7787,
+   "nuevos": 415,
+   "actualizados": 790,
+   "bajas": 0
+  },
+  {
+   "ejecutado_en": "2026-12-22T05:39:06+00:00",
+   "fuente": "placsp",
+   "periodo": "202612",
+   "entradas": 24248,
+   "expedientes": 20711,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 0
+  },
   {
    "ejecutado_en": "2026-12-21T14:40:33+00:00",
    "fuente": "agregadas",
@@ -227,26 +247,6 @@
    "nuevos": 908,
    "actualizados": 2172,
    "bajas": 3
-  },
-  {
-   "ejecutado_en": "2026-12-14T07:19:07+00:00",
-   "fuente": "agregadas",
-   "periodo": "202612",
-   "entradas": 4783,
-   "expedientes": 4263,
-   "nuevos": 0,
-   "actualizados": 0,
-   "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-12-14T07:18:19+00:00",
-   "fuente": "placsp",
-   "periodo": "202612",
-   "entradas": 21168,
-   "expedientes": 18772,
-   "nuevos": 69,
-   "actualizados": 88,
-   "bajas": 0
   }
  ],
  "feeds": {
