@@ -1,53 +1,74 @@
 {
- "generado": "2026-12-22T14:43:07+00:00",
- "ultima_actualizacion": "2026-12-22T14:43:07+00:00",
+ "generado": "2026-12-23T05:54:58+00:00",
+ "ultima_actualizacion": "2026-12-23T05:54:58+00:00",
  "base_de_datos": {
-  "total": 99536,
+  "total": 104712,
   "por_fuente": {
-   "agregadas": 28491,
-   "placsp": 71045
+   "agregadas": 29042,
+   "placsp": 75670
   },
   "updated_min": "2026-09-29T15:00:11.557+02:00",
-  "updated_max": "2026-12-22T01:00:12.452+01:00"
+  "updated_max": "2026-12-23T02:00:10.966+01:00"
  },
  "ventana_dias": 30,
- "seleccionadas": 561,
+ "seleccionadas": 673,
  "novedades_ultima_ejecucion": {
-  "nuevo": 0,
-  "actualizado": 0,
-  "baja": 0
+  "nuevo": 5176,
+  "actualizado": 9247,
+  "baja": 4
  },
- "alertas_nube": 509,
+ "alertas_nube": 539,
  "por_administracion": {
-  "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES": 158,
-  "Comunidad de Madrid": 135,
-  "Ministerio de Defensa": 57,
-  "INSTITUCIONES INDEPENDIENTES": 32,
-  "MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL": 25,
-  "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES": 22,
-  "Ministerio de Hacienda": 16,
-  "UNIVERSIDADES": 15,
-  "Ministerio de Economía, Comercio y Empresa": 15,
-  "Ministerio para la Transformación Digital y de la Función Pública": 14,
-  "Ministerio de Ciencia, Innovación y Universidades": 12,
-  "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes": 8,
-  "Ministerio del Interior": 7,
-  "Ministerio para la Transición Ecológica y el Reto Demográfico": 7,
-  "Ministerio de Inclusión, Seguridad Social y Migraciones": 6,
-  "Ministerio de Sanidad": 6,
+  "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES": 203,
+  "Comunidad de Madrid": 152,
+  "Ministerio de Defensa": 63,
+  "INSTITUCIONES INDEPENDIENTES": 37,
+  "MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL": 27,
+  "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES": 26,
+  "UNIVERSIDADES": 22,
+  "Ministerio de Economía, Comercio y Empresa": 18,
+  "Ministerio de Hacienda": 17,
+  "Ministerio de Ciencia, Innovación y Universidades": 15,
+  "Ministerio para la Transformación Digital y de la Función Pública": 15,
+  "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes": 12,
+  "Ministerio del Interior": 10,
+  "Ministerio de Sanidad": 9,
+  "Ministerio para la Transición Ecológica y el Reto Demográfico": 8,
+  "Ministerio de Inclusión, Seguridad Social y Migraciones": 7,
   "Ministerio de Trabajo y Economía Social": 5,
   "Ministerio de Transportes y Movilidad Sostenible": 5,
-  "Ministerio de Agricultura, Pesca y Alimentación": 3,
-  "Ministerio de Educación, Formación Profesional y Deportes": 3,
+  "Ministerio de Agricultura, Pesca y Alimentación": 4,
   "Ministerio de Cultura": 3,
+  "Ministerio de Industria y Turismo": 3,
+  "Ministerio de Educación, Formación Profesional y Deportes": 3,
+  "SOCIEDADES, FUNDACIONES Y CONSORCIOS COMUNIDADES AUTÓNOMAS": 2,
+  "Ministerio de Justicia": 2,
   "Ministerio de Vivienda y Agenda Urbana": 2,
-  "SOCIEDADES, FUNDACIONES Y CONSORCIOS COMUNIDADES AUTÓNOMAS": 1,
-  "Ministerio de Industria y Turismo": 1,
+  "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación": 1,
   "Ministerio de Derechos Sociales, Consumo y Agenda 2030": 1,
-  "Ministerio de Justicia": 1,
   "Ministerio de Igualdad": 1
  },
  "ejecuciones": [
+  {
+   "ejecutado_en": "2026-12-23T05:54:58+00:00",
+   "fuente": "agregadas",
+   "periodo": "202612",
+   "entradas": 10972,
+   "expedientes": 8806,
+   "nuevos": 551,
+   "actualizados": 921,
+   "bajas": 0
+  },
+  {
+   "ejecutado_en": "2026-12-23T05:53:59+00:00",
+   "fuente": "placsp",
+   "periodo": "202612",
+   "entradas": 37201,
+   "expedientes": 29431,
+   "nuevos": 4625,
+   "actualizados": 8328,
+   "bajas": 10
+  },
   {
    "ejecutado_en": "2026-12-22T14:43:07+00:00",
    "fuente": "agregadas",
@@ -227,26 +248,6 @@
    "nuevos": 0,
    "actualizados": 0,
    "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-12-16T06:47:01+00:00",
-   "fuente": "agregadas",
-   "periodo": "202612",
-   "entradas": 4783,
-   "expedientes": 4263,
-   "nuevos": 0,
-   "actualizados": 0,
-   "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-12-16T06:46:46+00:00",
-   "fuente": "placsp",
-   "periodo": "202612",
-   "entradas": 24248,
-   "expedientes": 20711,
-   "nuevos": 0,
-   "actualizados": 0,
-   "bajas": 3
   }
  ],
  "feeds": {
