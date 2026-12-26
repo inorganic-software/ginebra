@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T05:41:06+00:00",
+ "generado": "2026-12-26T14:46:52+00:00",
  "ventana_dias": 180,
  "total_nuevas": 0,
  "total_historico": 562,
@@ -65,7 +65,7 @@
     }
    ],
    "first_seen_at": "2026-12-25T05:44:33+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -146,7 +146,7 @@
     }
    ],
    "first_seen_at": "2026-12-25T05:44:33+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -241,7 +241,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-03T14:23:34.626+01:00",
    "baja_fecha": "",
@@ -327,7 +327,7 @@
     }
    ],
    "first_seen_at": "2026-12-25T05:43:58+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -428,7 +428,7 @@
     }
    ],
    "first_seen_at": "2026-11-02T06:53:12+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-19T10:10:46.347+01:00",
    "baja_fecha": "",
@@ -509,7 +509,7 @@
     }
    ],
    "first_seen_at": "2026-12-25T05:44:33+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -595,7 +595,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-12-21T09:52:33.088+01:00",
    "baja_fecha": "",
@@ -677,7 +677,7 @@
     }
    ],
    "first_seen_at": "2026-11-26T06:55:39+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-24T14:09:12.535+01:00",
    "baja_fecha": "",
@@ -762,7 +762,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:54:53+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-22T12:06:22.033+01:00",
    "baja_fecha": "",
@@ -838,7 +838,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -914,7 +914,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1020,7 +1020,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1105,7 +1105,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:54:53+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-22T16:07:30.557+01:00",
    "baja_fecha": "",
@@ -1181,7 +1181,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-03T10:03:26.867+01:00",
    "baja_fecha": "",
@@ -1272,7 +1272,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-20T08:05:53.106+01:00",
    "baja_fecha": "",
@@ -1349,7 +1349,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T07:02:37+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-30T16:02:26.994+01:00",
    "baja_fecha": "",
@@ -1424,7 +1424,7 @@
     }
    ],
    "first_seen_at": "2026-12-03T07:13:56+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-02T14:06:37.710+01:00",
    "baja_fecha": "",
@@ -1499,7 +1499,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:57:04+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1575,7 +1575,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-22T09:42:58.264+01:00",
    "baja_fecha": "",
@@ -1656,7 +1656,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -1762,7 +1762,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-18T13:12:10.924+01:00",
    "baja_fecha": "",
@@ -1843,7 +1843,7 @@
     }
    ],
    "first_seen_at": "2026-11-11T06:47:51+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-04T10:29:09.501+01:00",
    "baja_fecha": "",
@@ -1923,7 +1923,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -2005,7 +2005,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-26T12:45:09.237+01:00",
    "baja_fecha": "",
@@ -2085,7 +2085,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:57:04+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -2166,7 +2166,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-11T14:34:49.365+01:00",
    "baja_fecha": "",
@@ -2251,7 +2251,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -2332,7 +2332,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-26T15:06:19.640+01:00",
    "baja_fecha": "",
@@ -2419,7 +2419,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -2505,7 +2505,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -2587,7 +2587,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-04T08:16:24.085+01:00",
    "baja_fecha": "",
@@ -2672,7 +2672,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ANUL",
    "updated_anterior": "2026-12-21T08:14:46.301+01:00",
    "baja_fecha": "2026-12-21T08:21:34.311+01:00",
@@ -2753,7 +2753,7 @@
     }
    ],
    "first_seen_at": "2026-10-30T07:07:32+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-18T12:04:51.484+01:00",
    "baja_fecha": "",
@@ -2832,7 +2832,7 @@
     }
    ],
    "first_seen_at": "2026-10-29T07:16:31+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-01T15:14:38.503+01:00",
    "baja_fecha": "",
@@ -2913,7 +2913,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3004,7 +3004,7 @@
     }
    ],
    "first_seen_at": "2026-11-03T06:47:27+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-18T11:45:01.890+01:00",
    "baja_fecha": "",
@@ -3090,7 +3090,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-15T12:59:44.297+01:00",
    "baja_fecha": "",
@@ -3166,7 +3166,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:57:04+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3246,7 +3246,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-09T09:23:22.201+01:00",
    "baja_fecha": "",
@@ -3338,7 +3338,7 @@
     }
    ],
    "first_seen_at": "2026-12-13T06:50:44+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-14T11:48:45.990+01:00",
    "baja_fecha": "",
@@ -3430,7 +3430,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-17T10:39:55.439+01:00",
    "baja_fecha": "",
@@ -3522,7 +3522,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-18T10:22:54.456+01:00",
    "baja_fecha": "",
@@ -3604,7 +3604,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:54:53+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3694,7 +3694,7 @@
     }
    ],
    "first_seen_at": "2026-11-12T06:50:33+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-13T09:00:00.000+01:00",
    "baja_fecha": "",
@@ -3775,7 +3775,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -3852,7 +3852,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-18T20:20:01.623+01:00",
    "baja_fecha": "",
@@ -3932,7 +3932,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4012,7 +4012,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4107,7 +4107,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4189,7 +4189,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:54:53+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4270,7 +4270,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-07T11:57:11.816+01:00",
    "baja_fecha": "",
@@ -4360,7 +4360,7 @@
     }
    ],
    "first_seen_at": "2026-12-15T06:58:44+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-15T09:23:21.211+01:00",
    "baja_fecha": "",
@@ -4435,7 +4435,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-18T12:05:51.783+01:00",
    "baja_fecha": "",
@@ -4515,7 +4515,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4606,7 +4606,7 @@
     }
    ],
    "first_seen_at": "2026-11-24T06:53:51+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-12-17T10:10:39.308+01:00",
    "baja_fecha": "",
@@ -4687,7 +4687,7 @@
     }
    ],
    "first_seen_at": "2026-11-14T06:43:31+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-15T08:16:27.494+01:00",
    "baja_fecha": "",
@@ -4768,7 +4768,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4849,7 +4849,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:54:53+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -4929,7 +4929,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-18T14:29:21.408+01:00",
    "baja_fecha": "",
@@ -5011,7 +5011,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-04T21:44:56.914+01:00",
    "baja_fecha": "",
@@ -5097,7 +5097,7 @@
     }
    ],
    "first_seen_at": "2026-12-24T05:55:46+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -5184,7 +5184,7 @@
     }
    ],
    "first_seen_at": "2026-10-29T07:16:31+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-17T12:27:59.851+01:00",
    "baja_fecha": "",
@@ -5284,7 +5284,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-09T16:09:03.799+01:00",
    "baja_fecha": "",
@@ -5400,7 +5400,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-12-20T20:26:34.828+01:00",
    "baja_fecha": "",
@@ -5481,7 +5481,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-16T15:45:16.589+01:00",
    "baja_fecha": "",
@@ -5566,7 +5566,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-20T11:11:49.733+01:00",
    "baja_fecha": "",
@@ -5653,7 +5653,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:50:50+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-11T12:29:45.216+01:00",
    "baja_fecha": "",
@@ -5740,7 +5740,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-23T14:05:08.966+01:00",
    "baja_fecha": "",
@@ -5825,7 +5825,7 @@
     }
    ],
    "first_seen_at": "2026-12-22T05:39:25+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -5906,7 +5906,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-30T14:04:34.607+01:00",
    "baja_fecha": "",
@@ -5981,7 +5981,7 @@
     }
    ],
    "first_seen_at": "2026-12-22T05:39:25+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -6056,7 +6056,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -6132,7 +6132,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -6218,7 +6218,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-23T14:54:49.808+01:00",
    "baja_fecha": "",
@@ -6299,7 +6299,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-02T16:04:14.078+02:00",
    "baja_fecha": "",
@@ -6374,7 +6374,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -6453,7 +6453,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -6539,7 +6539,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-04T11:56:19.847+01:00",
    "baja_fecha": "",
@@ -6624,7 +6624,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-04T10:57:59.421+01:00",
    "baja_fecha": "",
@@ -6705,7 +6705,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-03T12:42:44.892+01:00",
    "baja_fecha": "",
@@ -6781,7 +6781,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -6861,7 +6861,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-16T12:03:58.346+02:00",
    "baja_fecha": "",
@@ -6937,7 +6937,7 @@
     }
    ],
    "first_seen_at": "2026-12-03T07:13:56+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-02T12:03:31.887+01:00",
    "baja_fecha": "",
@@ -7018,7 +7018,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-19T15:42:43.809+01:00",
    "baja_fecha": "",
@@ -7113,7 +7113,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -7204,7 +7204,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-01T13:00:52.069+01:00",
    "baja_fecha": "",
@@ -7279,7 +7279,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -7360,7 +7360,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-11T10:51:03.465+01:00",
    "baja_fecha": "",
@@ -7436,7 +7436,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T07:02:37+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-02T10:08:06.666+01:00",
    "baja_fecha": "",
@@ -7522,7 +7522,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-23T10:45:42.932+01:00",
    "baja_fecha": "",
@@ -7602,7 +7602,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-14T11:58:48.141+01:00",
    "baja_fecha": "",
@@ -7688,7 +7688,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -7799,7 +7799,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -7881,7 +7881,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -7956,7 +7956,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:42+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-02T13:42:09.406+01:00",
    "baja_fecha": "",
@@ -8082,7 +8082,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -8193,7 +8193,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-30T17:11:31.871+01:00",
    "baja_fecha": "",
@@ -8304,7 +8304,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -8385,7 +8385,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-03T15:26:09.979+01:00",
    "baja_fecha": "",
@@ -8497,7 +8497,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -8579,7 +8579,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -8681,7 +8681,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-30T14:56:56.365+01:00",
    "baja_fecha": "",
@@ -8762,7 +8762,7 @@
     }
    ],
    "first_seen_at": "2026-12-19T06:43:42+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -8849,7 +8849,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-09-30T14:05:39.944+02:00",
    "baja_fecha": "",
@@ -8925,7 +8925,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -9011,7 +9011,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-11T11:13:58.553+01:00",
    "baja_fecha": "",
@@ -9091,7 +9091,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-10T14:17:13.588+01:00",
    "baja_fecha": "",
@@ -9182,7 +9182,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-10T11:09:10.532+01:00",
    "baja_fecha": "",
@@ -9263,7 +9263,7 @@
     }
    ],
    "first_seen_at": "2026-11-11T06:47:51+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-14T15:44:50.876+01:00",
    "baja_fecha": "",
@@ -9350,7 +9350,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-23T18:35:42.693+01:00",
    "baja_fecha": "",
@@ -9456,7 +9456,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:50:50+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-30T12:49:15.594+01:00",
    "baja_fecha": "",
@@ -9537,7 +9537,7 @@
     }
    ],
    "first_seen_at": "2026-11-24T06:53:51+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-23T11:42:05.388+01:00",
    "baja_fecha": "",
@@ -9638,7 +9638,7 @@
     }
    ],
    "first_seen_at": "2026-10-30T07:04:43+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-07T13:10:34.866+01:00",
    "baja_fecha": "",
@@ -9719,7 +9719,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-23T10:52:58.214+01:00",
    "baja_fecha": "",
@@ -9830,7 +9830,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -9931,7 +9931,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-09T14:09:45.828+01:00",
    "baja_fecha": "",
@@ -10012,7 +10012,7 @@
     }
    ],
    "first_seen_at": "2026-12-15T06:58:44+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-14T10:58:34.987+01:00",
    "baja_fecha": "",
@@ -10092,7 +10092,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-24T14:54:45.385+01:00",
    "baja_fecha": "",
@@ -10173,7 +10173,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -10253,7 +10253,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -10343,7 +10343,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-11T11:41:52.288+01:00",
    "baja_fecha": "",
@@ -10434,7 +10434,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-10T16:03:25.078+01:00",
    "baja_fecha": "",
@@ -10524,7 +10524,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -10605,7 +10605,7 @@
     }
    ],
    "first_seen_at": "2026-12-15T06:58:44+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-14T13:18:44.004+01:00",
    "baja_fecha": "",
@@ -10690,7 +10690,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-04T11:36:00.730+01:00",
    "baja_fecha": "",
@@ -10766,7 +10766,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -10856,7 +10856,7 @@
     }
    ],
    "first_seen_at": "2026-11-11T06:47:51+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-11T12:29:05.554+01:00",
    "baja_fecha": "",
@@ -10931,7 +10931,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11006,7 +11006,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11110,7 +11110,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-14T10:42:13.354+01:00",
    "baja_fecha": "",
@@ -11201,7 +11201,7 @@
     }
    ],
    "first_seen_at": "2026-10-24T07:11:19+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-23T09:41:31.938+02:00",
    "baja_fecha": "",
@@ -11288,7 +11288,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11373,7 +11373,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-25T17:32:48.764+01:00",
    "baja_fecha": "",
@@ -11464,7 +11464,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-14T10:33:52.899+01:00",
    "baja_fecha": "",
@@ -11549,7 +11549,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-02T14:14:54.566+02:00",
    "baja_fecha": "",
@@ -11641,7 +11641,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-10T17:09:04.913+01:00",
    "baja_fecha": "",
@@ -11731,7 +11731,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -11817,7 +11817,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-14T14:57:08.564+01:00",
    "baja_fecha": "",
@@ -11908,7 +11908,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-12T08:38:00.713+01:00",
    "baja_fecha": "",
@@ -11989,7 +11989,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -12063,7 +12063,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -12149,7 +12149,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:55:16+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-19T08:39:27.836+01:00",
    "baja_fecha": "",
@@ -12236,7 +12236,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:55:16+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-16T12:08:35.775+01:00",
    "baja_fecha": "",
@@ -12317,7 +12317,7 @@
     }
    ],
    "first_seen_at": "2026-12-23T05:53:30+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -12398,7 +12398,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-14T15:05:38.773+01:00",
    "baja_fecha": "",
@@ -12489,7 +12489,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-14T13:28:21.605+01:00",
    "baja_fecha": "",
@@ -12568,7 +12568,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-19T18:37:05.506+01:00",
    "baja_fecha": "",
@@ -12655,7 +12655,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-03T15:09:34.887+01:00",
    "baja_fecha": "",
@@ -12741,7 +12741,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-12-10T13:11:06.725+01:00",
    "baja_fecha": "",
@@ -12822,7 +12822,7 @@
     }
    ],
    "first_seen_at": "2026-12-15T06:58:44+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -12912,7 +12912,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:50:50+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-19T20:32:34.224+01:00",
    "baja_fecha": "",
@@ -13018,7 +13018,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-17T09:28:37.031+01:00",
    "baja_fecha": "",
@@ -13109,7 +13109,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-25T13:12:47.570+01:00",
    "baja_fecha": "",
@@ -13184,7 +13184,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-02T12:48:58.753+01:00",
    "baja_fecha": "",
@@ -13265,7 +13265,7 @@
     }
    ],
    "first_seen_at": "2026-11-10T06:45:31+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-01T09:11:00.413+01:00",
    "baja_fecha": "",
@@ -13376,7 +13376,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-12-11T09:45:47.333+01:00",
    "baja_fecha": "",
@@ -13463,7 +13463,7 @@
     }
    ],
    "first_seen_at": "2026-11-04T06:41:34+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-01T04:13:41.632+01:00",
    "baja_fecha": "",
@@ -13545,7 +13545,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -13626,7 +13626,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T07:52:42+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-30T14:52:44.038+01:00",
    "baja_fecha": "",
@@ -13717,7 +13717,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-10T18:07:43.830+01:00",
    "baja_fecha": "",
@@ -13809,7 +13809,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-11T09:53:23.945+01:00",
    "baja_fecha": "",
@@ -13920,7 +13920,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-09T08:55:39.419+01:00",
    "baja_fecha": "",
@@ -14001,7 +14001,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -14081,7 +14081,7 @@
     }
    ],
    "first_seen_at": "2026-11-06T06:45:10+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-24T15:27:32.613+01:00",
    "baja_fecha": "",
@@ -14182,7 +14182,7 @@
     }
    ],
    "first_seen_at": "2026-10-28T07:13:56+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-27T11:20:45.272+01:00",
    "baja_fecha": "",
@@ -14263,7 +14263,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -14369,7 +14369,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-10T11:26:35.362+01:00",
    "baja_fecha": "",
@@ -14481,7 +14481,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -14568,7 +14568,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -14649,7 +14649,7 @@
     }
    ],
    "first_seen_at": "2026-12-12T06:54:45+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -14749,7 +14749,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-07T08:15:50.583+01:00",
    "baja_fecha": "",
@@ -14845,7 +14845,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-12-04T11:55:28.340+01:00",
    "baja_fecha": "",
@@ -14931,7 +14931,7 @@
     }
    ],
    "first_seen_at": "2026-12-11T07:08:10+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -15018,7 +15018,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-12-02T15:25:44.916+01:00",
    "baja_fecha": "",
@@ -15099,7 +15099,7 @@
     }
    ],
    "first_seen_at": "2026-12-11T07:08:10+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -15190,7 +15190,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-06T13:14:27.770+01:00",
    "baja_fecha": "",
@@ -15291,7 +15291,7 @@
     }
    ],
    "first_seen_at": "2026-12-11T07:08:10+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -15393,7 +15393,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-03T08:37:40.820+01:00",
    "baja_fecha": "",
@@ -15474,7 +15474,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T07:52:42+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-30T09:18:59.455+01:00",
    "baja_fecha": "",
@@ -15555,7 +15555,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-26T10:50:11.938+01:00",
    "baja_fecha": "",
@@ -15635,7 +15635,7 @@
     }
    ],
    "first_seen_at": "2026-12-11T07:08:10+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -15726,7 +15726,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-12-02T09:42:25.729+01:00",
    "baja_fecha": "",
@@ -15807,7 +15807,7 @@
     }
    ],
    "first_seen_at": "2026-11-13T06:48:23+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-30T15:04:54.852+01:00",
    "baja_fecha": "",
@@ -15882,7 +15882,7 @@
     }
    ],
    "first_seen_at": "2026-12-11T07:08:10+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -15964,7 +15964,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-12-02T13:09:56.181+01:00",
    "baja_fecha": "",
@@ -16054,7 +16054,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-10T11:15:57.963+01:00",
    "baja_fecha": "",
@@ -16145,7 +16145,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-03T12:41:38.162+01:00",
    "baja_fecha": "",
@@ -16236,7 +16236,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-12-04T14:02:20.848+01:00",
    "baja_fecha": "",
@@ -16333,7 +16333,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-17T11:51:32.573+01:00",
    "baja_fecha": "",
@@ -16413,7 +16413,7 @@
     }
    ],
    "first_seen_at": "2026-12-11T07:08:10+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -16499,7 +16499,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-26T12:46:19.293+01:00",
    "baja_fecha": "",
@@ -16619,7 +16619,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -16730,7 +16730,7 @@
     }
    ],
    "first_seen_at": "2026-10-24T07:11:19+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-22T21:01:32.394+02:00",
    "baja_fecha": "",
@@ -16817,7 +16817,7 @@
     }
    ],
    "first_seen_at": "2026-10-28T07:13:56+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-27T10:46:30.715+01:00",
    "baja_fecha": "",
@@ -16908,7 +16908,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:52:22+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-27T11:06:54.864+01:00",
    "baja_fecha": "",
@@ -17008,7 +17008,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-24T12:26:18.948+01:00",
    "baja_fecha": "",
@@ -17089,7 +17089,7 @@
     }
    ],
    "first_seen_at": "2026-10-30T07:04:43+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-30T12:48:07.208+01:00",
    "baja_fecha": "",
@@ -17164,7 +17164,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -17255,7 +17255,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-18T08:49:51.872+01:00",
    "baja_fecha": "",
@@ -17335,7 +17335,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -17425,7 +17425,7 @@
     }
    ],
    "first_seen_at": "2026-10-27T07:17:22+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-27T12:08:02.608+01:00",
    "baja_fecha": "",
@@ -17525,7 +17525,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-24T11:19:02.796+01:00",
    "baja_fecha": "",
@@ -17605,7 +17605,7 @@
     }
    ],
    "first_seen_at": "2026-11-18T06:55:16+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-17T08:01:55.375+01:00",
    "baja_fecha": "",
@@ -17686,7 +17686,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:17:49+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-12-01T14:11:31.947+01:00",
    "baja_fecha": "",
@@ -17772,7 +17772,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-19T13:14:22.701+01:00",
    "baja_fecha": "",
@@ -17847,7 +17847,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -17933,7 +17933,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-10-09T16:11:46.940+02:00",
    "baja_fecha": "",
@@ -18014,7 +18014,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -18096,7 +18096,7 @@
     }
    ],
    "first_seen_at": "2026-11-07T06:40:40+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-20T15:49:09.744+01:00",
    "baja_fecha": "",
@@ -18176,7 +18176,7 @@
     }
    ],
    "first_seen_at": "2026-12-04T06:45:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -18253,7 +18253,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -18334,7 +18334,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -18416,7 +18416,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-10T10:13:45.365+01:00",
    "baja_fecha": "",
@@ -18511,7 +18511,7 @@
     }
    ],
    "first_seen_at": "2026-11-27T07:14:33+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PRE",
    "updated_anterior": "2026-11-26T09:00:00.000+01:00",
    "baja_fecha": "",
@@ -18597,7 +18597,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-25T09:28:46.336+01:00",
    "baja_fecha": "2026-10-13T08:35:08.087+02:00",
@@ -18678,7 +18678,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-27T08:41:22.340+01:00",
    "baja_fecha": "",
@@ -18795,7 +18795,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -18876,7 +18876,7 @@
     }
    ],
    "first_seen_at": "2026-10-31T06:59:24+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-30T12:41:22.653+01:00",
    "baja_fecha": "",
@@ -18976,7 +18976,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-05T14:09:25.947+01:00",
    "baja_fecha": "",
@@ -19087,7 +19087,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "RES",
    "updated_anterior": "2026-11-11T09:22:29.557+01:00",
    "baja_fecha": "",
@@ -19168,7 +19168,7 @@
     }
    ],
    "first_seen_at": "2026-12-04T06:45:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -19254,7 +19254,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-10-27T13:48:52.948+01:00",
    "baja_fecha": "",
@@ -19335,7 +19335,7 @@
     }
    ],
    "first_seen_at": "2026-12-03T07:13:56+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -19416,7 +19416,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T07:52:42+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-30T08:31:57.842+01:00",
    "baja_fecha": "",
@@ -19507,7 +19507,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-27T14:16:22.326+01:00",
    "baja_fecha": "",
@@ -19583,7 +19583,7 @@
     }
    ],
    "first_seen_at": "2026-11-20T06:53:21+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-19T18:00:51.530+01:00",
    "baja_fecha": "",
@@ -19673,7 +19673,7 @@
     }
    ],
    "first_seen_at": "2026-11-03T06:47:27+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-23T14:03:49.794+01:00",
    "baja_fecha": "",
@@ -19759,7 +19759,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -19869,7 +19869,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:39:14+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-22T17:04:47.149+02:00",
    "baja_fecha": "",
@@ -19951,7 +19951,7 @@
     }
    ],
    "first_seen_at": "2026-10-27T07:19:32+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-11T00:25:46.102+01:00",
    "baja_fecha": "",
@@ -20042,7 +20042,7 @@
     }
    ],
    "first_seen_at": "2026-11-13T06:48:23+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-12T10:03:35.573+01:00",
    "baja_fecha": "",
@@ -20121,7 +20121,7 @@
     }
    ],
    "first_seen_at": "2026-11-07T06:40:40+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-06T08:31:07.141+01:00",
    "baja_fecha": "",
@@ -20207,7 +20207,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -20282,7 +20282,7 @@
     }
    ],
    "first_seen_at": "2026-11-24T06:55:27+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-23T14:08:29.454+01:00",
    "baja_fecha": "",
@@ -20368,7 +20368,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-10-30T15:41:57.284+01:00",
    "baja_fecha": "",
@@ -20469,7 +20469,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -20549,7 +20549,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -20625,7 +20625,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -20701,7 +20701,7 @@
     }
    ],
    "first_seen_at": "2026-12-10T06:59:05+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -20777,7 +20777,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -20858,7 +20858,7 @@
     }
    ],
    "first_seen_at": "2026-12-02T07:12:15+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -20969,7 +20969,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T07:52:42+00:00",
-   "last_seen_at": "2026-12-26T05:40:20+00:00",
+   "last_seen_at": "2026-12-26T14:45:42+00:00",
    "estado_anterior": "ADJ",
    "updated_anterior": "2026-11-30T14:11:35.862+01:00",
    "baja_fecha": "",
@@ -21050,7 +21050,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-17T16:03:08.026+01:00",
    "baja_fecha": "",
@@ -21125,7 +21125,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T08:05:16+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -21808,7 +21808,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T08:05:16+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -21884,7 +21884,7 @@
     }
    ],
    "first_seen_at": "2026-11-21T06:52:12+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "PUB",
    "updated_anterior": "2026-11-20T10:01:46.643+01:00",
    "baja_fecha": "",
@@ -21990,7 +21990,7 @@
     }
    ],
    "first_seen_at": "2026-12-01T08:05:16+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "",
    "updated_anterior": "",
    "baja_fecha": "",
@@ -22167,7 +22167,7 @@
     }
    ],
    "first_seen_at": "2026-10-23T04:40:03+00:00",
-   "last_seen_at": "2026-12-26T05:41:02+00:00",
+   "last_seen_at": "2026-12-26T14:46:48+00:00",
    "estado_anterior": "EV",
    "updated_anterior": "2026-11-17T13:11:33.787+01:00",
    "baja_fecha": "",
