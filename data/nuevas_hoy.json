@@ -1,6 +1,203 @@
 {
- "generado": "2026-12-26T14:46:52+00:00",
- "total": 0,
- "licitaciones": [],
- "nota": "Sin novedades registradas en la última ejecución (o primera carga de las fuentes: a partir de la siguiente ejecución aparecerán aquí solo las nuevas o actualizadas)."
+ "generado": "2026-12-27T05:41:06+00:00",
+ "total": 2,
+ "licitaciones": [
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20603435",
+   "fuente": "placsp",
+   "expediente": "2027-A-02",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gA2OnRw%2FUwFrSd8H4b2soA%3D%3D",
+   "updated": "2026-12-26T09:56:37.988+01:00",
+   "titulo": "Servicio de mantenimiento de la electrónica de la red cableada y de la infraestructura de ciberseguridad de la Universidad Autónoma de Madrid.",
+   "objeto": "Servicio de mantenimiento de la electrónica de la red cableada y de la infraestructura de ciberseguridad de la Universidad Autónoma de Madrid.",
+   "estado": "ADJ",
+   "organo": "Rectorado de la Universidad Autónoma de Madrid",
+   "organo_nif": "Q2818013A",
+   "organo_dir3": "U02300001",
+   "organo_id_plataforma": "40410210076921",
+   "organo_tipo": "7",
+   "organo_actividad": "9",
+   "organo_ciudad": "Madrid",
+   "organo_cp": "28049",
+   "organo_perfil_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=2S%2Bw20IJp5sQK2TEfXGy%2BA%3D%3D",
+   "jerarquia": "Sector Público > OTRAS ENTIDADES DEL SECTOR PÚBLICO > UNIVERSIDADES > Comunidad de Madrid > Universidad Autónoma de Madrid",
+   "plataforma_agregada": "",
+   "plataforma_agregada_id": "",
+   "valor_estimado": 4555281.7,
+   "presupuesto_sin_iva": 3568304.0,
+   "presupuesto_con_iva": 4317647.84,
+   "tipo_contrato": "2",
+   "subtipo_contrato": "27",
+   "cpv": "50312300",
+   "cpvs": "50312300;72222300",
+   "lugar_nuts": "ES300",
+   "lugar_texto": "Madrid",
+   "lugar_ciudad": "",
+   "procedimiento": "1",
+   "tramitacion": "1",
+   "plazo_presentacion": "2026-10-30T23:59:00",
+   "plazo_descripcion": "",
+   "num_lotes": 2,
+   "resultado": "8",
+   "adjudicatario": "TECNOLOGÍAS PLEXUS S.L.; NTT DATA   (NTT Spain Intelligent Technologies and services, S.L.)",
+   "adjudicatario_nif": "B15726177; B62174842",
+   "importe_adjudicacion": 2509027.5,
+   "num_licitadores": 4,
+   "pliego_administrativo_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P%2Bql539xTwIabMzYYUIJbgkLgV5YpKSAMMhnWZnV3oow2XhwxgT%2Bhf%2BotliAH7jLUlkQQWi9wd2XOXgQfK/CKdFb2hgMvu1jef5lBL0EMXcC1/zDIE0Kw/PWNnLS0Z0z",
+   "pliego_tecnico_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=cG7B%2Bpa2VgJx6Zj2b4RZBbQBeqlYQWinHike3PO0%2BbXfUsF6uj7E9DwjHjzD6iutdt6K7kMR3uqXNB3CV5gYROTdotGkTe62ywqNmA46Em36CYyL7SIrUOBFfNf52ZqA",
+   "fecha_primera_publicacion": "2026-10-01",
+   "fecha_anuncio_licitacion": "2026-10-01",
+   "ultimo_anuncio": "DOC_FORM",
+   "fecha_ultimo_anuncio": "2026-12-26",
+   "anuncios": [
+    {
+     "tipo": "DOC_CN",
+     "medio": "DOUE",
+     "fecha": "2026-10-01"
+    },
+    {
+     "tipo": "DOC_CAN_ADJ",
+     "medio": "Perfil del contratante",
+     "fecha": "2026-11-26"
+    },
+    {
+     "tipo": "DOC_CAN_ADJ",
+     "medio": "Perfil del contratante",
+     "fecha": "2026-12-17"
+    },
+    {
+     "tipo": "DOC_CD",
+     "medio": "Perfil del contratante",
+     "fecha": "2026-10-01"
+    },
+    {
+     "tipo": "DOC_CN",
+     "medio": "Perfil del contratante",
+     "fecha": "2026-10-01"
+    },
+    {
+     "tipo": "DOC_FORM",
+     "medio": "Perfil del contratante",
+     "fecha": "2026-12-26"
+    }
+   ],
+   "first_seen_at": "2026-10-23T04:39:14+00:00",
+   "last_seen_at": "2026-12-27T05:40:15+00:00",
+   "estado_anterior": "ADJ",
+   "updated_anterior": "2026-12-23T16:45:05.595+01:00",
+   "baja_fecha": "",
+   "baja_motivo": "",
+   "estado_label": "Adjudicada",
+   "tipo_contrato_label": "Servicios",
+   "procedimiento_label": "Abierto",
+   "resultado_label": "Adjudicado",
+   "ultimo_anuncio_label": "Anuncio de formalización",
+   "organo_actividad_label": "Desempleo",
+   "sector": "Otras entidades del sector público",
+   "administracion": "UNIVERSIDADES",
+   "entidad": "Comunidad de Madrid › Universidad Autónoma de Madrid",
+   "novedad": "actualizado",
+   "motivos": {
+    "tecnologia": "CPV 72222300",
+    "tamano": "3.568.304 €",
+    "cercania": "lugar de ejecución ES300"
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658252",
+   "fuente": "placsp",
+   "expediente": "DNA 354/2026",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gW1KThxsB1rVGIpKDxgsAQ%3D%3D",
+   "updated": "2026-12-26T04:26:33.040+01:00",
+   "titulo": "Servicio de asistencia técnica especializada para el mantenimiento, soporte y evolución de las herramientas de simulación atc de enaire",
+   "objeto": "Servicio de asistencia técnica especializada para el mantenimiento, soporte y evolución de las herramientas de simulación atc de enaire",
+   "estado": "RES",
+   "organo": "Dirección Económico-Financiera de ENAIRE",
+   "organo_nif": "Q2822001J",
+   "organo_dir3": "EA0002581",
+   "organo_id_plataforma": "50494010087781",
+   "organo_tipo": "6",
+   "organo_actividad": "101",
+   "organo_ciudad": "Madrid",
+   "organo_cp": "28022",
+   "organo_perfil_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=nlGqItpTlKgQK2TEfXGy%2BA%3D%3D",
+   "jerarquia": "Sector Público > OTRAS ENTIDADES DEL SECTOR PÚBLICO > SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES > Ministerio de Transportes y Movilidad Sostenible > ENAIRE",
+   "plataforma_agregada": "",
+   "plataforma_agregada_id": "",
+   "valor_estimado": 2465600.0,
+   "presupuesto_sin_iva": 986240.0,
+   "presupuesto_con_iva": 1193350.4,
+   "tipo_contrato": "2",
+   "subtipo_contrato": "27",
+   "cpv": "72267100",
+   "cpvs": "72267100",
+   "lugar_nuts": "ES300",
+   "lugar_texto": "Madrid",
+   "lugar_ciudad": "",
+   "procedimiento": "1",
+   "tramitacion": "1",
+   "plazo_presentacion": "2026-11-05T23:59:00",
+   "plazo_descripcion": "",
+   "num_lotes": 0,
+   "resultado": "9",
+   "adjudicatario": "SAFETYTUDE",
+   "adjudicatario_nif": "B86980034",
+   "importe_adjudicacion": 986000.0,
+   "num_licitadores": 1,
+   "pliego_administrativo_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7mBrfvxetZzU8oygntjEbf68H3WZL4Bsqa4pa/3Fu3x9kXd4qfI%2B%2B6e2ycXNy67eGeSxk1cPKC97y4jfvPQbN42tTB51UPuP/Qm5GXoEN4LfdyQgZAdTm3EfcUAC7CJ6",
+   "pliego_tecnico_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A8R1Un2bE8%2BtIBP9DEd9Zzkw4nznMmJaDFPLqpRzH8YFn2iqpvYVcYR4qWr2EoQC4uOWQBW4IQuTvQwcZQHurJqveRGiqDK7SX6r3xmWFtr6CYyL7SIrUOBFfNf52ZqA",
+   "fecha_primera_publicacion": "2026-10-07",
+   "fecha_anuncio_licitacion": "2026-10-07",
+   "ultimo_anuncio": "DOC_FORM",
+   "fecha_ultimo_anuncio": "2026-12-26",
+   "anuncios": [
+    {
+     "tipo": "DOC_CN",
+     "medio": "DOUE",
+     "fecha": "2026-10-07"
+    },
+    {
+     "tipo": "DOC_CAN_ADJ",
+     "medio": "Perfil del contratante",
+     "fecha": "2026-12-10"
+    },
+    {
+     "tipo": "DOC_CD",
+     "medio": "Perfil del contratante",
+     "fecha": "2026-10-07"
+    },
+    {
+     "tipo": "DOC_CN",
+     "medio": "Perfil del contratante",
+     "fecha": "2026-10-07"
+    },
+    {
+     "tipo": "DOC_FORM",
+     "medio": "Perfil del contratante",
+     "fecha": "2026-12-26"
+    }
+   ],
+   "first_seen_at": "2026-10-23T04:39:14+00:00",
+   "last_seen_at": "2026-12-27T05:40:15+00:00",
+   "estado_anterior": "ADJ",
+   "updated_anterior": "2026-12-24T04:19:08.235+01:00",
+   "baja_fecha": "",
+   "baja_motivo": "",
+   "estado_label": "Resuelta",
+   "tipo_contrato_label": "Servicios",
+   "procedimiento_label": "Abierto",
+   "resultado_label": "Formalizado",
+   "ultimo_anuncio_label": "Anuncio de formalización",
+   "organo_actividad_label": "Aeropuertos",
+   "sector": "Otras entidades del sector público",
+   "administracion": "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES",
+   "entidad": "Ministerio de Transportes y Movilidad Sostenible › ENAIRE",
+   "novedad": "actualizado",
+   "motivos": {
+    "tecnologia": "CPV 72267100",
+    "tamano": "986.240 €",
+    "cercania": "lugar de ejecución ES300"
+   }
+  }
+ ]
 }
