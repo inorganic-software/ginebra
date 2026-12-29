@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T05:47:45+00:00",
- "ultima_actualizacion": "2026-12-29T05:47:45+00:00",
+ "generado": "2026-12-29T14:45:49+00:00",
+ "ultima_actualizacion": "2026-12-29T14:45:49+00:00",
  "base_de_datos": {
   "total": 108296,
   "por_fuente": {
@@ -13,9 +13,9 @@
  "ventana_dias": 30,
  "seleccionadas": 620,
  "novedades_ultima_ejecucion": {
-  "nuevo": 972,
-  "actualizado": 2198,
-  "baja": 2
+  "nuevo": 0,
+  "actualizado": 0,
+  "baja": 3
  },
  "alertas_nube": 569,
  "por_administracion": {
@@ -49,6 +49,26 @@
   "Ministerio de Igualdad": 1
  },
  "ejecuciones": [
+  {
+   "ejecutado_en": "2026-12-29T14:45:49+00:00",
+   "fuente": "agregadas",
+   "periodo": "202612",
+   "entradas": 13359,
+   "expedientes": 10255,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 0
+  },
+  {
+   "ejecutado_en": "2026-12-29T14:45:18+00:00",
+   "fuente": "placsp",
+   "periodo": "202612",
+   "entradas": 45797,
+   "expedientes": 33943,
+   "nuevos": 0,
+   "actualizados": 0,
+   "bajas": 3
+  },
   {
    "ejecutado_en": "2026-12-29T05:47:45+00:00",
    "fuente": "agregadas",
@@ -228,26 +248,6 @@
    "nuevos": 169,
    "actualizados": 328,
    "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-12-24T14:51:56+00:00",
-   "fuente": "agregadas",
-   "periodo": "202612",
-   "entradas": 12178,
-   "expedientes": 9536,
-   "nuevos": 0,
-   "actualizados": 0,
-   "bajas": 0
-  },
-  {
-   "ejecutado_en": "2026-12-24T14:50:57+00:00",
-   "fuente": "placsp",
-   "periodo": "202612",
-   "entradas": 42812,
-   "expedientes": 32486,
-   "nuevos": 0,
-   "actualizados": 0,
-   "bajas": 9
   }
  ],
  "feeds": {
